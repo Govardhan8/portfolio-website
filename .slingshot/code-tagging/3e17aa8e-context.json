@@ -1,0 +1,15 @@
+{
+  "filename": "ContactForm.tsx",
+  "path": "app/components/ContactForm.tsx",
+  "version": "1.1",
+  "files": {},
+  "promptMessage": {
+    "c2d26787": {
+      "value": "start with this now\nResponsive Design - Mobile-first layouts\nContact Form - Email functionality to send you messages"
+    }
+  },
+  "localPrompts": {},
+  "remotePrompts": {},
+  "figma": {},
+  "jira": {}
+}

@@ -1,0 +1,85 @@
+.skillsSection {
+  padding: 3rem 1rem;
+
+  background-color: #1e3a5f; // Deep winter blue
+
+  @media (min-width: 640px) {
+    padding: 4rem 1.5rem;
+  }
+
+  @media (min-width: 1024px) {
+    padding: 5rem 2rem;
+  }
+}
+
+.container {
+  max-width: 72rem;
+  margin: 0 auto;
+}
+
+.title {
+  font-size: 1.875rem;
+  font-weight: 700;
+  background: linear-gradient(to right, #93c5fd, #60a5fa); // Winter blue gradient
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  margin-bottom: 2rem;
+  text-align: center;
+
+  @media (min-width: 640px) {
+    font-size: 2.25rem;
+    margin-bottom: 3rem;
+  }
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+
+  @media (min-width: 640px) {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+  }
+
+  @media (min-width: 1024px) {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.skillCard {
+  padding: 1rem;
+
+  background-color: #0f172a; // Deep midnight blue
+  border: 1px solid rgba(147, 197, 253, 0.3); // Icy blue border
+  border-radius: 0.5rem;
+  box-shadow: 0 0 15px rgba(147, 197, 253, 0.2); // Frosty glow
+  transition: all 0.3s ease;
+  text-align: center;
+
+  @media (min-width: 640px) {
+    padding: 1.5rem;
+  }
+
+  &:hover {
+    box-shadow: 0 0 25px rgba(147, 197, 253, 0.4); // Brighter frosty glow
+    border-color: #60a5fa; // Brighter blue
+    transform: scale(1.05);
+
+    .skillName {
+      color: #bae6fd; // Light icy blue
+    }
+  }
+}
+
+.skillName {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #93c5fd; // Winter blue
+  transition: color 0.3s ease;
+
+  @media (min-width: 640px) {
+    font-size: 1rem;
+  }
+}

@@ -1,0 +1,316 @@
+{
+  "components/ProjectsSection.tsx": {
+    "filename": "ProjectsSection.tsx",
+    "path": "components/ProjectsSection.tsx",
+    "version": "1.2",
+    "contextFile": null,
+    "chunks": {
+      "935543": {
+        "user": "Govardhan N",
+        "model": "claude-sonnet-4-5@20250929",
+        "timestamp": 1775214191,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.3.1",
+        "source": "agent",
+        "type": "agentEditTool",
+        "extraContext": {
+          "promptMessage": "b8820b35",
+          "files": "4e75d4c7"
+        },
+        "hash": "bc0b34a2",
+        "messageId": "system_7e2d6440-2f4c-11f1-8aa4-3548ffd01d1d",
+        "codeBlockId": null,
+        "isActive": false
+      },
+      "2a15c4": {
+        "user": "Govardhan N",
+        "model": "claude-sonnet-4-5@20250929",
+        "timestamp": 1775212890,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.3.1",
+        "source": "agent",
+        "type": "agentWriteTool",
+        "extraContext": {
+          "promptMessage": "5ec6c635",
+          "files": "cdd92a59"
+        },
+        "hash": "337a1b2b",
+        "messageId": "system_fd988ce0-2f48-11f1-8aa4-3548ffd01d1d",
+        "codeBlockId": null,
+        "isActive": false
+      },
+      "c0642a": {
+        "user": "Govardhan N",
+        "model": "claude-sonnet-4-5@20250929",
+        "timestamp": 1775214191,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.3.1",
+        "source": "agent",
+        "type": "agentEditTool",
+        "extraContext": {
+          "promptMessage": "b8820b35",
+          "files": "4e75d4c7"
+        },
+        "hash": "9dc43ac5",
+        "messageId": "system_7e2d6440-2f4c-11f1-8aa4-3548ffd01d1d",
+        "codeBlockId": null,
+        "isActive": false
+      },
+      "74298a": {
+        "user": "Govardhan N",
+        "model": "claude-sonnet-4-5@20250929",
+        "timestamp": 1775214191,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.3.1",
+        "source": "agent",
+        "type": "agentEditTool",
+        "extraContext": {
+          "promptMessage": "b8820b35",
+          "files": "4e75d4c7"
+        },
+        "hash": "eabf7079",
+        "messageId": "system_7e2d6440-2f4c-11f1-8aa4-3548ffd01d1d",
+        "codeBlockId": null,
+        "isActive": false
+      },
+      "14d055": {
+        "user": "Govardhan N",
+        "model": "claude-sonnet-4-5@20250929",
+        "timestamp": 1775217082,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.3.1",
+        "source": "agent",
+        "type": "agentEditTool",
+        "extraContext": {
+          "promptMessage": "b7f0825c",
+          "files": "c89e07e2"
+        },
+        "hash": "1e38451b",
+        "messageId": "system_c38d7f10-2f52-11f1-8aa4-3548ffd01d1d",
+        "codeBlockId": null,
+        "isActive": true
+      }
+    },
+    "lines": {
+      "5": {
+        "chunkId": "14d055",
+        "hash": "cb5315fd",
+        "encoded": "export%20default%20function%20ProjectsSection()%20%7B",
+        "prevChunkIds": [
+          "74298a"
+        ]
+      },
+      "6": {
+        "chunkId": "14d055",
+        "hash": "d0fafc8a",
+        "encoded": "return%20(",
+        "prevChunkIds": [
+          "2a15c4"
+        ]
+      },
+      "8": {
+        "chunkId": "14d055",
+        "hash": "de8914b7",
+        "encoded": "%3Cdiv%20className=%7Bstyles.container%7D%3E",
+        "prevChunkIds": []
+      },
+      "9": {
+        "chunkId": "14d055",
+        "hash": "43d4a455",
+        "encoded": "%3Ch2%20className=%7Bstyles.title%7D%3EFeatured%20Projects%3C/h2%3E",
+        "prevChunkIds": []
+      },
+      "10": {
+        "chunkId": "14d055",
+        "hash": "4b9b707d",
+        "encoded": "%3Cdiv%20className=%7Bstyles.grid%7D%3E",
+        "prevChunkIds": []
+      },
+      "11": {
+        "chunkId": "14d055",
+        "hash": "071b0be4",
+        "encoded": "%7Bprojects.map((project)%20=%3E%20(",
+        "prevChunkIds": [
+          "2a15c4"
+        ]
+      },
+      "12": {
+        "chunkId": "14d055",
+        "hash": "095864d5",
+        "encoded": "%3Cdiv%20key=%7Bproject.id%7D%20className=%7Bstyles.projectCard%7D%3E",
+        "prevChunkIds": []
+      },
+      "13": {
+        "chunkId": "14d055",
+        "hash": "48ea5a9b",
+        "encoded": "%3Ch3%20className=%7Bstyles.projectTitle%7D%3E%7Bproject.title%7D%3C/h3%3E",
+        "prevChunkIds": []
+      },
+      "14": {
+        "chunkId": "14d055",
+        "hash": "0e30b3e8",
+        "encoded": "%3Cp%20className=%7Bstyles.projectDescription%7D%3E%7Bproject.description%7D%3C/p%3E",
+        "prevChunkIds": []
+      },
+      "15": {
+        "chunkId": "14d055",
+        "hash": "c99bd544",
+        "encoded": "%3Cdiv%20className=%7Bstyles.techTags%7D%3E",
+        "prevChunkIds": []
+      },
+      "16": {
+        "chunkId": "14d055",
+        "hash": "3a863b77",
+        "encoded": "%7Bproject.technologies.map((tech)%20=%3E%20(",
+        "prevChunkIds": [
+          "2a15c4"
+        ]
+      },
+      "20": {
+        "chunkId": "14d055",
+        "hash": "cfb98089",
+        "encoded": "))%7D",
+        "prevChunkIds": []
+      },
+      "21": {
+        "chunkId": "14d055",
+        "hash": "42876b59",
+        "encoded": "%3C/div%3E",
+        "prevChunkIds": [
+          "c0642a"
+        ]
+      },
+      "23": {
+        "chunkId": "14d055",
+        "hash": "a2b1c0ca",
+        "encoded": "%3Cdiv%20className=%7Bstyles.projectLinks%7D%3E",
+        "prevChunkIds": []
+      },
+      "24": {
+        "chunkId": "14d055",
+        "hash": "654420c6",
+        "encoded": "%7Bproject.githubUrl%20&&%20(",
+        "prevChunkIds": [
+          "c0642a"
+        ]
+      },
+      "31": {
+        "chunkId": "14d055",
+        "hash": "b34c4837",
+        "encoded": "%3CFaGithub%20className=%7Bstyles.linkIcon%7D%20/%3E",
+        "prevChunkIds": [
+          "2a15c4"
+        ]
+      },
+      "32": {
+        "chunkId": "14d055",
+        "hash": "937d248b",
+        "encoded": "Code",
+        "prevChunkIds": [
+          "2a15c4"
+        ]
+      },
+      "33": {
+        "chunkId": "14d055",
+        "hash": "cef57a41",
+        "encoded": "%3C/a%3E",
+        "prevChunkIds": [
+          "2a15c4"
+        ]
+      },
+      "34": {
+        "chunkId": "14d055",
+        "hash": "29ecd3a0",
+        "encoded": ")%7D",
+        "prevChunkIds": [
+          "2a15c4"
+        ]
+      },
+      "35": {
+        "chunkId": "14d055",
+        "hash": "ad5ef44f",
+        "encoded": "%7Bproject.liveUrl%20&&%20(",
+        "prevChunkIds": [
+          "2a15c4"
+        ]
+      },
+      "42": {
+        "chunkId": "14d055",
+        "hash": "74c749f9",
+        "encoded": "%3CFiExternalLink%20className=%7Bstyles.linkIcon%7D%20/%3E",
+        "prevChunkIds": []
+      },
+      "43": {
+        "chunkId": "14d055",
+        "hash": "b9fa8d5b",
+        "encoded": "Live%20Demo",
+        "prevChunkIds": []
+      },
+      "44": {
+        "chunkId": "14d055",
+        "hash": "dc93d0ce",
+        "encoded": "%3C/a%3E",
+        "prevChunkIds": []
+      },
+      "45": {
+        "chunkId": "14d055",
+        "hash": "b86e0e95",
+        "encoded": ")%7D",
+        "prevChunkIds": []
+      },
+      "46": {
+        "chunkId": "14d055",
+        "hash": "88d2ce22",
+        "encoded": "%3C/div%3E",
+        "prevChunkIds": []
+      },
+      "47": {
+        "chunkId": "14d055",
+        "hash": "cd26ea9b",
+        "encoded": "%3C/div%3E",
+        "prevChunkIds": []
+      },
+      "48": {
+        "chunkId": "14d055",
+        "hash": "256da4c1",
+        "encoded": "))%7D",
+        "prevChunkIds": []
+      },
+      "49": {
+        "chunkId": "14d055",
+        "hash": "2be728bd",
+        "encoded": "%3C/div%3E",
+        "prevChunkIds": []
+      },
+      "50": {
+        "chunkId": "14d055",
+        "hash": "0915f7af",
+        "encoded": "%3C/div%3E",
+        "prevChunkIds": []
+      },
+      "51": {
+        "chunkId": "14d055",
+        "hash": "6edfe296",
+        "encoded": "%3C/section%3E",
+        "prevChunkIds": []
+      },
+      "52": {
+        "chunkId": "14d055",
+        "hash": "977fc674",
+        "encoded": ");",
+        "prevChunkIds": []
+      },
+      "53": {
+        "chunkId": "14d055",
+        "hash": "e392f376",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      }
+    }
+  }
+}

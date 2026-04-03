@@ -1,0 +1,91 @@
+{
+  "filename": "page.tsx",
+  "path": "app/page.tsx",
+  "version": "1.1",
+  "files": {
+    "cdd92a59": {
+      "value": [
+        {
+          "programming_language": "TypeScript",
+          "fileName": "page.tsx",
+          "relativeFilePath": "app/page.tsx",
+          "startLine": [
+            1
+          ],
+          "endLine": [
+            137
+          ]
+        }
+      ]
+    },
+    "0fb054d9": {
+      "value": [
+        {
+          "programming_language": "TypeScript",
+          "fileName": "page.tsx",
+          "relativeFilePath": "app/page.tsx",
+          "startLine": [
+            1
+          ],
+          "endLine": [
+            20
+          ]
+        }
+      ]
+    },
+    "01e8fa19": {
+      "value": [
+        {
+          "programming_language": "TypeScript",
+          "fileName": "page.tsx",
+          "relativeFilePath": "app/page.tsx",
+          "startLine": [
+            1
+          ],
+          "endLine": [
+            21
+          ]
+        }
+      ]
+    }
+  },
+  "promptMessage": {
+    "c2d26787": {
+      "value": "start with this now\nResponsive Design - Mobile-first layouts\nContact Form - Email functionality to send you messages"
+    },
+    "3da4639a": {
+      "value": "this website has my details\nhttps://govardhan-portfolio.netlify.app/"
+    },
+    "45e7e575": {
+      "value": "Fix the corrupted page.tsx file (I can help with this)"
+    },
+    "3219ed8e": {
+      "value": "the page.tsx looks fine no need to fix anything in that, just add download resume button at the top right of the page"
+    },
+    "01ceced5": {
+      "value": "i am thinking of changing the theme of the website to robotic, can you do the changes for it"
+    },
+    "bf4aea59": {
+      "value": "i reverted to the working version of page.tsx now only change the download resume and send message button to be less bright"
+    },
+    "0d5b3a0f": {
+      "value": "can you format the files now to remove the unwanted line gaps"
+    },
+    "844a02fd": {
+      "value": "nope i can still see them in playwrite"
+    },
+    "5ec6c635": {
+      "value": "can split the code in this file per section into different components"
+    },
+    "e739210d": {
+      "value": "can you also migrate the page.tsx and layout,tsx file"
+    },
+    "f54e3076": {
+      "value": "its not added can you do it again at page.tsx level"
+    }
+  },
+  "localPrompts": {},
+  "remotePrompts": {},
+  "figma": {},
+  "jira": {}
+}

@@ -1,0 +1,85 @@
+{
+  "filename": "page.module.scss",
+  "path": "app/page.module.scss",
+  "version": "1.1",
+  "files": {
+    "0fb054d9": {
+      "value": [
+        {
+          "programming_language": "TypeScript",
+          "fileName": "page.tsx",
+          "relativeFilePath": "app/page.tsx",
+          "startLine": [
+            1
+          ],
+          "endLine": [
+            20
+          ]
+        }
+      ]
+    },
+    "e3a76630": {
+      "value": [
+        {
+          "programming_language": "Sass",
+          "fileName": "page.module.scss",
+          "relativeFilePath": "app/page.module.scss",
+          "startLine": [
+            1
+          ],
+          "endLine": [
+            1
+          ]
+        }
+      ]
+    },
+    "e7f403b9": {
+      "value": [
+        {
+          "programming_language": "TypeScript",
+          "fileName": "page.tsx",
+          "relativeFilePath": "app/page.tsx",
+          "startLine": [
+            1
+          ],
+          "endLine": [
+            23
+          ]
+        }
+      ]
+    },
+    "4fc83234": {
+      "value": [
+        {
+          "programming_language": "Sass",
+          "fileName": "AnimatedVines.module.scss",
+          "relativeFilePath": "components/AnimatedVines.module.scss",
+          "startLine": [
+            1
+          ],
+          "endLine": [
+            44
+          ]
+        }
+      ]
+    }
+  },
+  "promptMessage": {
+    "e739210d": {
+      "value": "can you also migrate the page.tsx and layout,tsx file"
+    },
+    "63bfad09": {
+      "value": "can you add the sass here"
+    },
+    "fcd73607": {
+      "value": "its not working for the entire page"
+    },
+    "ce70fb48": {
+      "value": "nope still doesnt work, maybe you need to make main of the page.tsx like a container which has the animation as the backdrop and that can be visible then"
+    }
+  },
+  "localPrompts": {},
+  "remotePrompts": {},
+  "figma": {},
+  "jira": {}
+}

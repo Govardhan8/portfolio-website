@@ -1,0 +1,85 @@
+{
+  "filename": "ContactForm.module.scss",
+  "path": "components/ContactForm.module.scss",
+  "version": "1.1",
+  "files": {
+    "c89e07e2": {
+      "value": [
+        {
+          "programming_language": "TypeScript",
+          "fileName": "AboutSection.tsx",
+          "relativeFilePath": "components/AboutSection.tsx",
+          "startLine": [
+            1
+          ],
+          "endLine": [
+            27
+          ]
+        }
+      ]
+    },
+    "32a5ef99": {
+      "value": [
+        {
+          "programming_language": "Sass",
+          "fileName": "SocialLinks.module.scss",
+          "relativeFilePath": "components/SocialLinks.module.scss",
+          "startLine": [
+            1
+          ],
+          "endLine": [
+            16
+          ]
+        }
+      ]
+    },
+    "d4506731": {
+      "value": [
+        {
+          "programming_language": "Sass",
+          "fileName": "ContactForm.module.scss",
+          "relativeFilePath": "components/ContactForm.module.scss",
+          "startLine": [
+            1
+          ],
+          "endLine": [
+            65
+          ]
+        }
+      ]
+    },
+    "cb5b293b": {
+      "value": [
+        {
+          "programming_language": "Sass",
+          "fileName": "ContactForm.module.scss",
+          "relativeFilePath": "components/ContactForm.module.scss",
+          "startLine": [
+            1
+          ],
+          "endLine": [
+            66
+          ]
+        }
+      ]
+    }
+  },
+  "promptMessage": {
+    "b7f0825c": {
+      "value": "can you migrate the remaining components also to sass"
+    },
+    "f92784c7": {
+      "value": "can you migrate the rest of the files too to the same winter theme"
+    },
+    "4716598d": {
+      "value": "can you change the button background color in this file"
+    },
+    "5f34ef2f": {
+      "value": "instead of linear make it a circular gradient"
+    }
+  },
+  "localPrompts": {},
+  "remotePrompts": {},
+  "figma": {},
+  "jira": {}
+}

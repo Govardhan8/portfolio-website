@@ -1,0 +1,128 @@
+.projectsSection {
+  padding: 3rem 1rem;
+  background-color: #0f172a; // Deep midnight blue
+  border-top: 1px solid rgba(147, 197, 253, 0.3); // Icy blue border
+
+  @media (min-width: 640px) {
+    padding: 4rem 1.5rem;
+  }
+
+  @media (min-width: 1024px) {
+    padding: 5rem 2rem;
+  }
+}
+
+.container {
+  max-width: 72rem;
+  margin: 0 auto;
+}
+
+.title {
+  font-size: 1.875rem;
+  font-weight: 700;
+  background: linear-gradient(to right, #93c5fd, #60a5fa); // Winter blue gradient
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  margin-bottom: 2rem;
+  text-align: center;
+
+  @media (min-width: 640px) {
+    font-size: 2.25rem;
+    margin-bottom: 3rem;
+  }
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+
+  @media (min-width: 768px) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @media (min-width: 640px) {
+    gap: 2rem;
+  }
+}
+
+.projectCard {
+  padding: 1.5rem;
+  background-color: #1e3a5f; // Deep winter blue
+  border: 2px solid rgba(147, 197, 253, 0.4); // Icy blue border
+  border-radius: 0.5rem;
+  box-shadow: 0 0 20px rgba(147, 197, 253, 0.3); // Frosty glow
+  transition: all 0.3s ease;
+
+  &:hover {
+    box-shadow: 0 0 35px rgba(147, 197, 253, 0.5); // Brighter frosty glow
+    border-color: #60a5fa; // Brighter blue
+    transform: scale(1.02);
+
+    .projectTitle {
+      color: #bae6fd; // Light icy blue
+    }
+  }
+}
+
+.projectTitle {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #93c5fd; // Winter blue
+  margin-bottom: 0.75rem;
+  transition: color 0.3s ease;
+}
+
+.projectDescription {
+  font-size: 0.875rem;
+  color: #e0f2fe; // Icy white text
+  margin-bottom: 1rem;
+  line-height: 1.625;
+
+  @media (min-width: 640px) {
+    font-size: 1rem;
+  }
+}
+
+.techTags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.techTag {
+  padding: 0.25rem 0.75rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  background-color: rgba(147, 197, 253, 0.2); // Frosty background
+  border: 1px solid #93c5fd; // Winter blue border
+  color: #93c5fd; // Winter blue text
+  border-radius: 9999px;
+}
+
+.projectLinks {
+  display: flex;
+  gap: 0.75rem;
+  padding-top: 0.5rem;
+}
+
+.projectLink {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #93c5fd; // Winter blue
+  transition: color 0.3s ease;
+
+  &:hover {
+    color: #bae6fd; // Light icy blue
+  }
+}
+
+.linkIcon {
+  width: 1rem;
+  height: 1rem;
+}

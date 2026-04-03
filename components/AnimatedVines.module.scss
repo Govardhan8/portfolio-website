@@ -1,0 +1,32 @@
+.animatedSnow {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 500vh;
+  pointer-events: none;
+  overflow: visible;
+  opacity: 0.7;
+  z-index: 5;
+}
+
+.snowflake {
+  position: absolute;
+  color: #dbeafe;
+  filter: drop-shadow(0 0 3px rgba(219, 234, 254, 0.5));
+  animation: fall linear infinite;
+}
+
+@keyframes fall {
+  0% {
+    transform: translateY(-10%) rotate(0deg);
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(500vh) rotate(360deg);
+    opacity: 1;
+  }
+}

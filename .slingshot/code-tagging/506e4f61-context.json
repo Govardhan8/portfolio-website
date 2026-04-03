@@ -1,0 +1,49 @@
+{
+  "filename": "globals.css",
+  "path": "app/globals.css",
+  "version": "1.1",
+  "files": {
+    "f6ab0065": {
+      "value": [
+        {
+          "programming_language": "TypeScript",
+          "fileName": "ContactForm.tsx",
+          "relativeFilePath": "components/ContactForm.tsx",
+          "startLine": [
+            1
+          ],
+          "endLine": [
+            132
+          ]
+        }
+      ]
+    }
+  },
+  "promptMessage": {
+    "334a0e07": {
+      "value": "can you use google fonts poppins  as the font style"
+    },
+    "e210412b": {
+      "value": "can you change it to Saira Stencil, i want to see how it looks"
+    },
+    "01ceced5": {
+      "value": "i am thinking of changing the theme of the website to robotic, can you do the changes for it"
+    },
+    "28f8640e": {
+      "value": "My Name looks too bright and blurry"
+    },
+    "082f2cd0": {
+      "value": "Govardhan N still looks the same bright and blurred"
+    },
+    "844a02fd": {
+      "value": "nope i can still see them in playwrite"
+    },
+    "b524f27e": {
+      "value": "Fix both files together - Complete repair in one go"
+    }
+  },
+  "localPrompts": {},
+  "remotePrompts": {},
+  "figma": {},
+  "jira": {}
+}

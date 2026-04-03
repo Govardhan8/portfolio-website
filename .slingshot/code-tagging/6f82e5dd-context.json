@@ -1,0 +1,49 @@
+{
+  "filename": "HeroSection.module.scss",
+  "path": "components/HeroSection.module.scss",
+  "version": "1.1",
+  "files": {
+    "c89e07e2": {
+      "value": [
+        {
+          "programming_language": "TypeScript",
+          "fileName": "AboutSection.tsx",
+          "relativeFilePath": "components/AboutSection.tsx",
+          "startLine": [
+            1
+          ],
+          "endLine": [
+            27
+          ]
+        }
+      ]
+    },
+    "8f910faa": {
+      "value": [
+        {
+          "programming_language": "TypeScript",
+          "fileName": "HeroSection.tsx",
+          "relativeFilePath": "components/HeroSection.tsx",
+          "startLine": [
+            1
+          ],
+          "endLine": [
+            38
+          ]
+        }
+      ]
+    }
+  },
+  "promptMessage": {
+    "b7f0825c": {
+      "value": "can you migrate the remaining components also to sass"
+    },
+    "6c9dbbfb": {
+      "value": "can you migrate the AnimatedVines into falling snow crystals theme instead of vines, just start with hero section and animated vines part only touch the sass since we dont have anything css in tsx files, convert into winter theme"
+    }
+  },
+  "localPrompts": {},
+  "remotePrompts": {},
+  "figma": {},
+  "jira": {}
+}

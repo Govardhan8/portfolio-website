@@ -1,0 +1,118 @@
+{
+  "filename": "AnimatedVines.module.scss",
+  "path": "components/AnimatedVines.module.scss",
+  "version": "1.1",
+  "files": {
+    "3b0b2689": {
+      "value": [
+        {
+          "programming_language": "TypeScript",
+          "fileName": "SocialLinks.tsx",
+          "relativeFilePath": "components/SocialLinks.tsx",
+          "startLine": [
+            1
+          ],
+          "endLine": [
+            33
+          ]
+        }
+      ]
+    },
+    "8f910faa": {
+      "value": [
+        {
+          "programming_language": "TypeScript",
+          "fileName": "HeroSection.tsx",
+          "relativeFilePath": "components/HeroSection.tsx",
+          "startLine": [
+            1
+          ],
+          "endLine": [
+            38
+          ]
+        }
+      ]
+    },
+    "ccb33a46": {
+      "value": [
+        {
+          "programming_language": "Sass",
+          "fileName": "page.module.scss",
+          "relativeFilePath": "app/page.module.scss",
+          "startLine": [
+            1
+          ],
+          "endLine": [
+            40
+          ]
+        }
+      ]
+    },
+    "4fc83234": {
+      "value": [
+        {
+          "programming_language": "Sass",
+          "fileName": "AnimatedVines.module.scss",
+          "relativeFilePath": "components/AnimatedVines.module.scss",
+          "startLine": [
+            1
+          ],
+          "endLine": [
+            44
+          ]
+        }
+      ]
+    },
+    "b9d287c7": {
+      "value": [
+        {
+          "programming_language": "Sass",
+          "fileName": "AnimatedVines.module.scss",
+          "relativeFilePath": "components/AnimatedVines.module.scss",
+          "startLine": [
+            1
+          ],
+          "endLine": [
+            45
+          ]
+        }
+      ]
+    }
+  },
+  "promptMessage": {
+    "f70ae872": {
+      "value": "sociallink/s both files need to be migrated and formfield, animatedvines too"
+    },
+    "6c9dbbfb": {
+      "value": "can you migrate the AnimatedVines into falling snow crystals theme instead of vines, just start with hero section and animated vines part only touch the sass since we dont have anything css in tsx files, convert into winter theme"
+    },
+    "4d52f019": {
+      "value": "it create a section on top of hero section and its showing over there only not even in the hero section"
+    },
+    "e46931a0": {
+      "value": "no this just made it have section for itself on top of hero section"
+    },
+    "ce70fb48": {
+      "value": "nope still doesnt work, maybe you need to make main of the page.tsx like a container which has the animation as the backdrop and that can be visible then"
+    },
+    "38ecee21": {
+      "value": "the animation is working now but its only lasting till the about me heading"
+    },
+    "55adf895": {
+      "value": "now it is going through the entire page but  it stops at 100vh doesnt go till footer"
+    },
+    "57e8d95d": {
+      "value": "it is vanishing mid way through the about me section"
+    },
+    "8850ca98": {
+      "value": "still same behaviour"
+    },
+    "6a79708e": {
+      "value": "no still same behaviour it disappears"
+    }
+  },
+  "localPrompts": {},
+  "remotePrompts": {},
+  "figma": {},
+  "jira": {}
+}

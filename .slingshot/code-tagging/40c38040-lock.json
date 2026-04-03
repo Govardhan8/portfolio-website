@@ -1,0 +1,722 @@
+{
+  "components/AnimatedVines.tsx": {
+    "filename": "AnimatedVines.tsx",
+    "path": "components/AnimatedVines.tsx",
+    "version": "1.2",
+    "contextFile": null,
+    "chunks": {
+      "42b3bf": {
+        "user": "Govardhan N",
+        "model": "claude-sonnet-4-5@20250929",
+        "timestamp": 1775215791,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.3.1",
+        "source": "agent",
+        "type": "agentWriteTool",
+        "extraContext": {
+          "promptMessage": "99de5aa6",
+          "files": "ec6f0727"
+        },
+        "hash": "b730b4d4",
+        "messageId": "system_1b8e0f20-2f50-11f1-8aa4-3548ffd01d1d",
+        "codeBlockId": null,
+        "isActive": false
+      },
+      "1e776a": {
+        "user": "Govardhan N",
+        "model": "claude-sonnet-4-5@20250929",
+        "timestamp": 1775216128,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.3.1",
+        "source": "agent",
+        "type": "agentEditTool",
+        "extraContext": {
+          "promptMessage": "b5450920",
+          "files": "846cb77f"
+        },
+        "hash": "b37f9cf3",
+        "messageId": "system_f29339a0-2f50-11f1-8aa4-3548ffd01d1d",
+        "codeBlockId": null,
+        "isActive": false
+      },
+      "3573cd": {
+        "user": "Govardhan N",
+        "model": "claude-sonnet-4-5@20250929",
+        "timestamp": 1775216128,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.3.1",
+        "source": "agent",
+        "type": "agentEditTool",
+        "extraContext": {
+          "promptMessage": "b5450920",
+          "files": "846cb77f"
+        },
+        "hash": "e219ae0e",
+        "messageId": "system_f29339a0-2f50-11f1-8aa4-3548ffd01d1d",
+        "codeBlockId": null,
+        "isActive": false
+      },
+      "1871b0": {
+        "user": "Govardhan N",
+        "model": "claude-sonnet-4-5@20250929",
+        "timestamp": 1775216128,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.3.1",
+        "source": "agent",
+        "type": "agentEditTool",
+        "extraContext": {
+          "promptMessage": "b5450920",
+          "files": "846cb77f"
+        },
+        "hash": "f709d534",
+        "messageId": "system_f29339a0-2f50-11f1-8aa4-3548ffd01d1d",
+        "codeBlockId": null,
+        "isActive": false
+      },
+      "441d82": {
+        "user": "Govardhan N",
+        "model": "claude-sonnet-4-5@20250929",
+        "timestamp": 1775216128,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.3.1",
+        "source": "agent",
+        "type": "agentEditTool",
+        "extraContext": {
+          "promptMessage": "b5450920",
+          "files": "846cb77f"
+        },
+        "hash": "871b2773",
+        "messageId": "system_f29339a0-2f50-11f1-8aa4-3548ffd01d1d",
+        "codeBlockId": null,
+        "isActive": false
+      },
+      "d6bb5c": {
+        "user": "Govardhan N",
+        "model": "claude-sonnet-4-5@20250929",
+        "timestamp": 1775217432,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.3.1",
+        "source": "agent",
+        "type": "agentWriteTool",
+        "extraContext": {
+          "promptMessage": "f70ae872",
+          "files": "3b0b2689"
+        },
+        "hash": "4c172893",
+        "messageId": "system_b6fd2330-2f53-11f1-8aa4-3548ffd01d1d",
+        "codeBlockId": null,
+        "isActive": false
+      },
+      "8521d6": {
+        "user": "Govardhan N",
+        "model": "claude-sonnet-4-5@20250929",
+        "timestamp": 1775218472,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.3.1",
+        "source": "agent",
+        "type": "agentEditTool",
+        "extraContext": {
+          "promptMessage": "6c9dbbfb",
+          "files": "8f910faa"
+        },
+        "hash": "0e01cfd4",
+        "messageId": "system_30bbe830-2f56-11f1-8aa4-3548ffd01d1d",
+        "codeBlockId": null,
+        "isActive": false
+      },
+      "c617f1": {
+        "user": "Govardhan N",
+        "model": "claude-sonnet-4-5@20250929",
+        "timestamp": 1775222367,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.3.1",
+        "source": "agent",
+        "type": "agentEditTool",
+        "extraContext": {
+          "promptMessage": "32032a64",
+          "files": "13d1b537"
+        },
+        "hash": "a50f53ae",
+        "messageId": "system_291d4a20-2f5f-11f1-8aa4-3548ffd01d1d",
+        "codeBlockId": null,
+        "isActive": true
+      }
+    },
+    "lines": {
+      "0": {
+        "chunkId": "c617f1",
+        "hash": "b766d727",
+        "encoded": "%22use%20client%22;",
+        "prevChunkIds": [
+          "8521d6"
+        ]
+      },
+      "2": {
+        "chunkId": "c617f1",
+        "hash": "43c2e0ae",
+        "encoded": "import%20%7B%20useState,%20useEffect%20%7D%20from%20%22react%22;",
+        "prevChunkIds": []
+      },
+      "3": {
+        "chunkId": "c617f1",
+        "hash": "22192e9c",
+        "encoded": "import%20%7B%20motion%20%7D%20from%20%22framer-motion%22;",
+        "prevChunkIds": [
+          "8521d6"
+        ]
+      },
+      "4": {
+        "chunkId": "c617f1",
+        "hash": "2363a4de",
+        "encoded": "import%20styles%20from%20%22./AnimatedVines.module.scss%22;",
+        "prevChunkIds": [
+          "8521d6"
+        ]
+      },
+      "6": {
+        "chunkId": "c617f1",
+        "hash": "74dce1e1",
+        "encoded": "interface%20SnowflakeProps%20%7B",
+        "prevChunkIds": []
+      },
+      "7": {
+        "chunkId": "c617f1",
+        "hash": "b876f0c9",
+        "encoded": "left:%20string;",
+        "prevChunkIds": []
+      },
+      "8": {
+        "chunkId": "c617f1",
+        "hash": "e112a650",
+        "encoded": "size:%20number;",
+        "prevChunkIds": []
+      },
+      "9": {
+        "chunkId": "c617f1",
+        "hash": "2e2c1b20",
+        "encoded": "duration:%20number;",
+        "prevChunkIds": []
+      },
+      "10": {
+        "chunkId": "c617f1",
+        "hash": "e15703fa",
+        "encoded": "delay:%20number;",
+        "prevChunkIds": []
+      },
+      "11": {
+        "chunkId": "c617f1",
+        "hash": "e9a9f96c",
+        "encoded": "%7D",
+        "prevChunkIds": [
+          "8521d6"
+        ]
+      },
+      "13": {
+        "chunkId": "c617f1",
+        "hash": "73dd7fc5",
+        "encoded": "const%20Snowflake%20=%20(%7B%20left,%20size,%20duration,%20delay%20%7D:%20SnowflakeProps)%20=%3E%20%7B",
+        "prevChunkIds": [
+          "8521d6"
+        ]
+      },
+      "14": {
+        "chunkId": "c617f1",
+        "hash": "d904b33f",
+        "encoded": "//%20Snowflake%20SVG%20path%20-%206-pointed%20crystal",
+        "prevChunkIds": [
+          "8521d6"
+        ]
+      },
+      "15": {
+        "chunkId": "c617f1",
+        "hash": "c0f4c0da",
+        "encoded": "const%20snowflakePath%20=%20(",
+        "prevChunkIds": [
+          "8521d6"
+        ]
+      },
+      "16": {
+        "chunkId": "c617f1",
+        "hash": "1bb9c978",
+        "encoded": "%3Csvg",
+        "prevChunkIds": [
+          "8521d6"
+        ]
+      },
+      "17": {
+        "chunkId": "c617f1",
+        "hash": "11823990",
+        "encoded": "width=%7Bsize%7D",
+        "prevChunkIds": [
+          "8521d6"
+        ]
+      },
+      "18": {
+        "chunkId": "c617f1",
+        "hash": "f6702158",
+        "encoded": "height=%7Bsize%7D",
+        "prevChunkIds": [
+          "8521d6"
+        ]
+      },
+      "19": {
+        "chunkId": "c617f1",
+        "hash": "d68a6d9c",
+        "encoded": "viewBox='0%200%2024%2024'",
+        "prevChunkIds": []
+      },
+      "20": {
+        "chunkId": "c617f1",
+        "hash": "71443f89",
+        "encoded": "fill='none'",
+        "prevChunkIds": []
+      },
+      "21": {
+        "chunkId": "c617f1",
+        "hash": "af776641",
+        "encoded": "xmlns='http://www.w3.org/2000/svg'",
+        "prevChunkIds": []
+      },
+      "22": {
+        "chunkId": "c617f1",
+        "hash": "cfd0f4ad",
+        "encoded": "%3E",
+        "prevChunkIds": []
+      },
+      "23": {
+        "chunkId": "c617f1",
+        "hash": "edef8846",
+        "encoded": "%3Cpath",
+        "prevChunkIds": []
+      },
+      "24": {
+        "chunkId": "c617f1",
+        "hash": "5c1169a5",
+        "encoded": "d='M12%202L12%2022M12%202L8%206M12%202L16%206M12%2022L8%2018M12%2022L16%2018M2%2012L22%2012M2%2012L6%208M2%2012L6%2016M22%2012L18%208M22%2012L18%2016M6%206L18%2018M6%206L4%204M6%206L8%204M18%2018L20%2020M18%2018L16%2020M18%206L6%2018M18%206L20%204M18%206L16%204M6%2018L4%2020M6%2018L8%2020'",
+        "prevChunkIds": []
+      },
+      "25": {
+        "chunkId": "c617f1",
+        "hash": "186b1067",
+        "encoded": "stroke='currentColor'",
+        "prevChunkIds": []
+      },
+      "26": {
+        "chunkId": "c617f1",
+        "hash": "b0be374a",
+        "encoded": "strokeWidth='1.5'",
+        "prevChunkIds": []
+      },
+      "27": {
+        "chunkId": "c617f1",
+        "hash": "1462e92b",
+        "encoded": "strokeLinecap='round'",
+        "prevChunkIds": []
+      },
+      "28": {
+        "chunkId": "c617f1",
+        "hash": "b41938d6",
+        "encoded": "strokeLinejoin='round'",
+        "prevChunkIds": []
+      },
+      "29": {
+        "chunkId": "c617f1",
+        "hash": "84d1a349",
+        "encoded": "/%3E",
+        "prevChunkIds": [
+          "8521d6"
+        ]
+      },
+      "30": {
+        "chunkId": "c617f1",
+        "hash": "a0b2cdb7",
+        "encoded": "%3C/svg%3E",
+        "prevChunkIds": []
+      },
+      "31": {
+        "chunkId": "c617f1",
+        "hash": "070912cb",
+        "encoded": ");",
+        "prevChunkIds": [
+          "8521d6"
+        ]
+      },
+      "33": {
+        "chunkId": "c617f1",
+        "hash": "514250c9",
+        "encoded": "return%20(",
+        "prevChunkIds": []
+      },
+      "34": {
+        "chunkId": "c617f1",
+        "hash": "de5de4b6",
+        "encoded": "%3Cmotion.div",
+        "prevChunkIds": [
+          "8521d6"
+        ]
+      },
+      "35": {
+        "chunkId": "c617f1",
+        "hash": "b10d40ea",
+        "encoded": "className=%7Bstyles.snowflake%7D",
+        "prevChunkIds": []
+      },
+      "36": {
+        "chunkId": "c617f1",
+        "hash": "b15433c6",
+        "encoded": "style=%7B%7B",
+        "prevChunkIds": []
+      },
+      "37": {
+        "chunkId": "c617f1",
+        "hash": "224bfc98",
+        "encoded": "left,",
+        "prevChunkIds": []
+      },
+      "38": {
+        "chunkId": "c617f1",
+        "hash": "6f2bbbf4",
+        "encoded": "fontSize:%20%60$%7Bsize%7Dpx%60,",
+        "prevChunkIds": []
+      },
+      "39": {
+        "chunkId": "c617f1",
+        "hash": "42f6a804",
+        "encoded": "%7D%7D",
+        "prevChunkIds": [
+          "8521d6"
+        ]
+      },
+      "40": {
+        "chunkId": "c617f1",
+        "hash": "21fbed84",
+        "encoded": "initial=%7B%7B%20y:%20-20,%20opacity:%200%20%7D%7D",
+        "prevChunkIds": []
+      },
+      "41": {
+        "chunkId": "c617f1",
+        "hash": "eefa2255",
+        "encoded": "animate=%7B%7B",
+        "prevChunkIds": []
+      },
+      "42": {
+        "chunkId": "c617f1",
+        "hash": "708c43b3",
+        "encoded": "y:%20%22110vh%22,",
+        "prevChunkIds": []
+      },
+      "43": {
+        "chunkId": "c617f1",
+        "hash": "031248f7",
+        "encoded": "x:%20%5B0,%2020,%20-20,%200%5D,",
+        "prevChunkIds": []
+      },
+      "44": {
+        "chunkId": "c617f1",
+        "hash": "55287693",
+        "encoded": "rotate:%20%5B0,%20360%5D,",
+        "prevChunkIds": []
+      },
+      "45": {
+        "chunkId": "c617f1",
+        "hash": "89f341c7",
+        "encoded": "opacity:%20%5B0,%201,%201,%200%5D,",
+        "prevChunkIds": []
+      },
+      "46": {
+        "chunkId": "c617f1",
+        "hash": "3607dd14",
+        "encoded": "%7D%7D",
+        "prevChunkIds": []
+      },
+      "47": {
+        "chunkId": "c617f1",
+        "hash": "93ab67ee",
+        "encoded": "transition=%7B%7B",
+        "prevChunkIds": []
+      },
+      "48": {
+        "chunkId": "c617f1",
+        "hash": "401abe01",
+        "encoded": "duration,",
+        "prevChunkIds": [
+          "8521d6"
+        ]
+      },
+      "49": {
+        "chunkId": "c617f1",
+        "hash": "dc0a1900",
+        "encoded": "delay,",
+        "prevChunkIds": [
+          "8521d6"
+        ]
+      },
+      "50": {
+        "chunkId": "c617f1",
+        "hash": "cbf9e5e6",
+        "encoded": "repeat:%20Infinity,",
+        "prevChunkIds": [
+          "8521d6"
+        ]
+      },
+      "51": {
+        "chunkId": "c617f1",
+        "hash": "9b0c6ca4",
+        "encoded": "ease:%20%22linear%22,",
+        "prevChunkIds": [
+          "8521d6"
+        ]
+      },
+      "52": {
+        "chunkId": "c617f1",
+        "hash": "81377d4b",
+        "encoded": "%7D%7D",
+        "prevChunkIds": []
+      },
+      "53": {
+        "chunkId": "c617f1",
+        "hash": "e5d39fad",
+        "encoded": "%3E",
+        "prevChunkIds": []
+      },
+      "54": {
+        "chunkId": "c617f1",
+        "hash": "9928c674",
+        "encoded": "%7BsnowflakePath%7D",
+        "prevChunkIds": []
+      },
+      "55": {
+        "chunkId": "c617f1",
+        "hash": "87c28256",
+        "encoded": "%3C/motion.div%3E",
+        "prevChunkIds": []
+      },
+      "56": {
+        "chunkId": "c617f1",
+        "hash": "8d1059e7",
+        "encoded": ");",
+        "prevChunkIds": []
+      },
+      "57": {
+        "chunkId": "c617f1",
+        "hash": "7930ae6f",
+        "encoded": "%7D;",
+        "prevChunkIds": []
+      },
+      "59": {
+        "chunkId": "c617f1",
+        "hash": "77bafa81",
+        "encoded": "export%20default%20function%20AnimatedVines()%20%7B",
+        "prevChunkIds": []
+      },
+      "62": {
+        "chunkId": "c617f1",
+        "hash": "d19d5cc0",
+        "encoded": "id:%20number;",
+        "prevChunkIds": []
+      },
+      "63": {
+        "chunkId": "c617f1",
+        "hash": "1cf81678",
+        "encoded": "left:%20string;",
+        "prevChunkIds": []
+      },
+      "64": {
+        "chunkId": "c617f1",
+        "hash": "ee1f7263",
+        "encoded": "size:%20number;",
+        "prevChunkIds": []
+      },
+      "65": {
+        "chunkId": "c617f1",
+        "hash": "b5817ee2",
+        "encoded": "duration:%20number;",
+        "prevChunkIds": []
+      },
+      "66": {
+        "chunkId": "c617f1",
+        "hash": "f66a7e93",
+        "encoded": "delay:%20number;",
+        "prevChunkIds": []
+      },
+      "70": {
+        "chunkId": "c617f1",
+        "hash": "3facc141",
+        "encoded": "//%20Generate%20snowflakes%20only%20on%20client%20side%20to%20avoid%20hydration%20mismatch",
+        "prevChunkIds": []
+      },
+      "71": {
+        "chunkId": "c617f1",
+        "hash": "29ab1f7d",
+        "encoded": "useEffect(()%20=%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "72": {
+        "chunkId": "c617f1",
+        "hash": "2b30d42b",
+        "encoded": "const%20flakes%20=%20Array.from(%7B%20length:%2030%20%7D,%20(_,%20i)%20=%3E%20(%7B",
+        "prevChunkIds": []
+      },
+      "73": {
+        "chunkId": "c617f1",
+        "hash": "73475c26",
+        "encoded": "id:%20i,",
+        "prevChunkIds": []
+      },
+      "74": {
+        "chunkId": "c617f1",
+        "hash": "13cc8c92",
+        "encoded": "left:%20%60$%7BMath.random()%20*%20100%7D%25%60,",
+        "prevChunkIds": []
+      },
+      "75": {
+        "chunkId": "c617f1",
+        "hash": "7ce6f9cc",
+        "encoded": "size:%20Math.random()%20*%2020%20+%2015,%20//%2015-35px",
+        "prevChunkIds": []
+      },
+      "76": {
+        "chunkId": "c617f1",
+        "hash": "8126d4b0",
+        "encoded": "duration:%20Math.random()%20*%2010%20+%2010,%20//%2010-20s",
+        "prevChunkIds": []
+      },
+      "77": {
+        "chunkId": "c617f1",
+        "hash": "884ca70d",
+        "encoded": "delay:%20Math.random()%20*%205,%20//%200-5s",
+        "prevChunkIds": []
+      },
+      "78": {
+        "chunkId": "c617f1",
+        "hash": "94046080",
+        "encoded": "%7D));",
+        "prevChunkIds": []
+      },
+      "79": {
+        "chunkId": "c617f1",
+        "hash": "9cd81a90",
+        "encoded": "setSnowflakes(flakes);",
+        "prevChunkIds": []
+      },
+      "80": {
+        "chunkId": "c617f1",
+        "hash": "540f8033",
+        "encoded": "%7D,%20%5B%5D);",
+        "prevChunkIds": []
+      },
+      "82": {
+        "chunkId": "c617f1",
+        "hash": "23838b8a",
+        "encoded": "return%20(",
+        "prevChunkIds": []
+      },
+      "83": {
+        "chunkId": "c617f1",
+        "hash": "3d6a8189",
+        "encoded": "%3Cdiv%20className=%7Bstyles.animatedSnow%7D%3E",
+        "prevChunkIds": [
+          "8521d6"
+        ]
+      },
+      "84": {
+        "chunkId": "c617f1",
+        "hash": "992f4686",
+        "encoded": "%7Bsnowflakes.map((flake)%20=%3E%20(",
+        "prevChunkIds": [
+          "8521d6"
+        ]
+      },
+      "85": {
+        "chunkId": "c617f1",
+        "hash": "328ac34f",
+        "encoded": "%3CSnowflake",
+        "prevChunkIds": [
+          "8521d6"
+        ]
+      },
+      "86": {
+        "chunkId": "c617f1",
+        "hash": "10263cca",
+        "encoded": "key=%7Bflake.id%7D",
+        "prevChunkIds": [
+          "8521d6"
+        ]
+      },
+      "87": {
+        "chunkId": "c617f1",
+        "hash": "ee3ecca2",
+        "encoded": "left=%7Bflake.left%7D",
+        "prevChunkIds": [
+          "8521d6"
+        ]
+      },
+      "88": {
+        "chunkId": "c617f1",
+        "hash": "c4a13b46",
+        "encoded": "size=%7Bflake.size%7D",
+        "prevChunkIds": [
+          "8521d6"
+        ]
+      },
+      "89": {
+        "chunkId": "c617f1",
+        "hash": "8f1d8dab",
+        "encoded": "duration=%7Bflake.duration%7D",
+        "prevChunkIds": [
+          "8521d6"
+        ]
+      },
+      "90": {
+        "chunkId": "c617f1",
+        "hash": "6c1cd4a0",
+        "encoded": "delay=%7Bflake.delay%7D",
+        "prevChunkIds": [
+          "8521d6"
+        ]
+      },
+      "91": {
+        "chunkId": "c617f1",
+        "hash": "d27301f8",
+        "encoded": "/%3E",
+        "prevChunkIds": []
+      },
+      "92": {
+        "chunkId": "c617f1",
+        "hash": "441c5c41",
+        "encoded": "))%7D",
+        "prevChunkIds": [
+          "8521d6"
+        ]
+      },
+      "93": {
+        "chunkId": "c617f1",
+        "hash": "fafe2e1c",
+        "encoded": "%3C/div%3E",
+        "prevChunkIds": [
+          "8521d6"
+        ]
+      },
+      "94": {
+        "chunkId": "c617f1",
+        "hash": "0cce519e",
+        "encoded": ");",
+        "prevChunkIds": []
+      },
+      "95": {
+        "chunkId": "c617f1",
+        "hash": "4cb4c387",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      }
+    }
+  }
+}

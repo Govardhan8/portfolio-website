@@ -1,0 +1,67 @@
+{
+  "filename": "AboutSection.module.scss",
+  "path": "components/AboutSection.module.scss",
+  "version": "1.1",
+  "files": {
+    "4e08ace8": {
+      "value": [
+        {
+          "programming_language": "TypeScript",
+          "fileName": "AboutSection.tsx",
+          "relativeFilePath": "components/AboutSection.tsx",
+          "startLine": [
+            1
+          ],
+          "endLine": [
+            26
+          ]
+        }
+      ]
+    },
+    "32a5ef99": {
+      "value": [
+        {
+          "programming_language": "Sass",
+          "fileName": "SocialLinks.module.scss",
+          "relativeFilePath": "components/SocialLinks.module.scss",
+          "startLine": [
+            1
+          ],
+          "endLine": [
+            16
+          ]
+        }
+      ]
+    },
+    "1ff8f962": {
+      "value": [
+        {
+          "programming_language": "Sass",
+          "fileName": "AboutSection.module.scss",
+          "relativeFilePath": "components/AboutSection.module.scss",
+          "startLine": [
+            1
+          ],
+          "endLine": [
+            88
+          ]
+        }
+      ]
+    }
+  },
+  "promptMessage": {
+    "b39462d0": {
+      "value": "can you migrate this file now to sass"
+    },
+    "f92784c7": {
+      "value": "can you migrate the rest of the files too to the same winter theme"
+    },
+    "ff0912f8": {
+      "value": "can you also do it for footer"
+    }
+  },
+  "localPrompts": {},
+  "remotePrompts": {},
+  "figma": {},
+  "jira": {}
+}

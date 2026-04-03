@@ -1,0 +1,16 @@
+.socialLinks {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.icon {
+  width: 1.5rem;
+  height: 1.5rem;
+  color: #93c5fd; // Winter blue for icons
+  transition: color 0.3s ease;
+  
+  &:hover {
+    color: #60a5fa; // Brighter blue on hover
+  }
+}

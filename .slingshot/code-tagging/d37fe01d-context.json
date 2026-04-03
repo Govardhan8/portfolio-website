@@ -1,0 +1,49 @@
+{
+  "filename": "AboutSection.tsx",
+  "path": "components/AboutSection.tsx",
+  "version": "1.1",
+  "files": {
+    "cdd92a59": {
+      "value": [
+        {
+          "programming_language": "TypeScript",
+          "fileName": "page.tsx",
+          "relativeFilePath": "app/page.tsx",
+          "startLine": [
+            1
+          ],
+          "endLine": [
+            137
+          ]
+        }
+      ]
+    },
+    "4e08ace8": {
+      "value": [
+        {
+          "programming_language": "TypeScript",
+          "fileName": "AboutSection.tsx",
+          "relativeFilePath": "components/AboutSection.tsx",
+          "startLine": [
+            1
+          ],
+          "endLine": [
+            26
+          ]
+        }
+      ]
+    }
+  },
+  "promptMessage": {
+    "5ec6c635": {
+      "value": "can split the code in this file per section into different components"
+    },
+    "b39462d0": {
+      "value": "can you migrate this file now to sass"
+    }
+  },
+  "localPrompts": {},
+  "remotePrompts": {},
+  "figma": {},
+  "jira": {}
+}

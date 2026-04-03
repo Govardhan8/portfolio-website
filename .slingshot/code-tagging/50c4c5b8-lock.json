@@ -1,0 +1,474 @@
+{
+  "components/AnimatedVines.module.scss": {
+    "filename": "AnimatedVines.module.scss",
+    "path": "components/AnimatedVines.module.scss",
+    "version": "1.2",
+    "contextFile": null,
+    "chunks": {
+      "320828": {
+        "user": "Govardhan N",
+        "model": "claude-sonnet-4-5@20250929",
+        "timestamp": 1775217432,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.3.1",
+        "source": "agent",
+        "type": "agentWriteTool",
+        "extraContext": {
+          "promptMessage": "f70ae872",
+          "files": "3b0b2689"
+        },
+        "hash": "84816e6d",
+        "messageId": "system_b6fd2330-2f53-11f1-8aa4-3548ffd01d1d",
+        "codeBlockId": null,
+        "isActive": false
+      },
+      "455551": {
+        "user": "Govardhan N",
+        "model": "claude-sonnet-4-5@20250929",
+        "timestamp": 1775221394,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.3.1",
+        "source": "agent",
+        "type": "agentEditTool",
+        "extraContext": {
+          "promptMessage": "e46931a0",
+          "files": "4fc83234"
+        },
+        "hash": "b50f694a",
+        "messageId": "system_42f8ed70-2f5d-11f1-8aa4-3548ffd01d1d",
+        "codeBlockId": null,
+        "isActive": false
+      },
+      "760583": {
+        "user": "Govardhan N",
+        "model": "claude-sonnet-4-5@20250929",
+        "timestamp": 1775218471,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.3.1",
+        "source": "agent",
+        "type": "agentEditTool",
+        "extraContext": {
+          "promptMessage": "6c9dbbfb",
+          "files": "8f910faa"
+        },
+        "hash": "5d20dc2b",
+        "messageId": "system_30bbe830-2f56-11f1-8aa4-3548ffd01d1d",
+        "codeBlockId": null,
+        "isActive": false
+      },
+      "807248": {
+        "user": "Govardhan N",
+        "model": "claude-sonnet-4-5@20250929",
+        "timestamp": 1775222546,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.3.1",
+        "source": "agent",
+        "type": "agentEditTool",
+        "extraContext": {
+          "promptMessage": "38ecee21",
+          "files": "4fc83234"
+        },
+        "hash": "a1c35b94",
+        "messageId": "system_fcf68910-2f5f-11f1-8aa4-3548ffd01d1d",
+        "codeBlockId": null,
+        "isActive": false
+      },
+      "455d15": {
+        "user": "Govardhan N",
+        "model": "claude-sonnet-4-5@20250929",
+        "timestamp": 1775220986,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.3.1",
+        "source": "agent",
+        "type": "agentEditTool",
+        "extraContext": {
+          "promptMessage": "4d52f019",
+          "files": "ccb33a46"
+        },
+        "hash": "a26d0f8f",
+        "messageId": "system_4895ce70-2f5c-11f1-8aa4-3548ffd01d1d",
+        "codeBlockId": null,
+        "isActive": false
+      },
+      "632c0a": {
+        "user": "Govardhan N",
+        "model": "claude-sonnet-4-5@20250929",
+        "timestamp": 1775220986,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.3.1",
+        "source": "agent",
+        "type": "agentEditTool",
+        "extraContext": {
+          "promptMessage": "4d52f019",
+          "files": "ccb33a46"
+        },
+        "hash": "1be2bd6e",
+        "messageId": "system_4895ce70-2f5c-11f1-8aa4-3548ffd01d1d",
+        "codeBlockId": null,
+        "isActive": false
+      },
+      "5ed8f5": {
+        "user": "Govardhan N",
+        "model": "claude-sonnet-4-5@20250929",
+        "timestamp": 1775221394,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.3.1",
+        "source": "agent",
+        "type": "agentEditTool",
+        "extraContext": {
+          "promptMessage": "e46931a0",
+          "files": "4fc83234"
+        },
+        "hash": "e9a5ccf2",
+        "messageId": "system_42f8ed70-2f5d-11f1-8aa4-3548ffd01d1d",
+        "codeBlockId": null,
+        "isActive": false
+      },
+      "5caba7": {
+        "user": "Govardhan N",
+        "model": "claude-sonnet-4-5@20250929",
+        "timestamp": 1775221394,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.3.1",
+        "source": "agent",
+        "type": "agentEditTool",
+        "extraContext": {
+          "promptMessage": "e46931a0",
+          "files": "4fc83234"
+        },
+        "hash": "6f6d930e",
+        "messageId": "system_42f8ed70-2f5d-11f1-8aa4-3548ffd01d1d",
+        "codeBlockId": null,
+        "isActive": false
+      },
+      "c7480f": {
+        "user": "Govardhan N",
+        "model": "claude-sonnet-4-5@20250929",
+        "timestamp": 1775221394,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.3.1",
+        "source": "agent",
+        "type": "agentWriteTool",
+        "extraContext": {
+          "promptMessage": "e46931a0",
+          "files": "4fc83234"
+        },
+        "hash": "b78574f6",
+        "messageId": "system_42f8ed70-2f5d-11f1-8aa4-3548ffd01d1d",
+        "codeBlockId": null,
+        "isActive": false
+      },
+      "91eb54": {
+        "user": "Govardhan N",
+        "model": "claude-sonnet-4-5@20250929",
+        "timestamp": 1775221601,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.3.1",
+        "source": "agent",
+        "type": "agentEditTool",
+        "extraContext": {
+          "promptMessage": "ce70fb48",
+          "files": "4fc83234"
+        },
+        "hash": "6700164d",
+        "messageId": "system_9f2349b0-2f5d-11f1-8aa4-3548ffd01d1d",
+        "codeBlockId": null,
+        "isActive": false
+      },
+      "e0b876": {
+        "user": "Govardhan N",
+        "model": "claude-sonnet-4-5@20250929",
+        "timestamp": 1775222787,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.3.1",
+        "source": "agent",
+        "type": "agentEditTool",
+        "extraContext": {
+          "promptMessage": "55adf895",
+          "files": "4fc83234"
+        },
+        "hash": "6cc91e0d",
+        "messageId": "system_746814a0-2f60-11f1-8aa4-3548ffd01d1d",
+        "codeBlockId": null,
+        "isActive": false
+      },
+      "e2d702": {
+        "user": "Govardhan N",
+        "model": "claude-sonnet-4-5@20250929",
+        "timestamp": 1775222870,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.3.1",
+        "source": "agent",
+        "type": "agentEditTool",
+        "extraContext": {
+          "promptMessage": "57e8d95d",
+          "files": "4fc83234"
+        },
+        "hash": "4bb0b3b8",
+        "messageId": "system_c7fda210-2f60-11f1-8aa4-3548ffd01d1d",
+        "codeBlockId": null,
+        "isActive": false
+      },
+      "5882d1": {
+        "user": "Govardhan N",
+        "model": "claude-sonnet-4-5@20250929",
+        "timestamp": 1775223024,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.3.1",
+        "source": "agent",
+        "type": "agentEditTool",
+        "extraContext": {
+          "promptMessage": "8850ca98",
+          "files": "4fc83234"
+        },
+        "hash": "d08b63c2",
+        "messageId": "system_03072890-2f61-11f1-8aa4-3548ffd01d1d",
+        "codeBlockId": null,
+        "isActive": true
+      },
+      "0dff9b": {
+        "user": "Govardhan N",
+        "model": "claude-sonnet-4-5@20250929",
+        "timestamp": 1775223902,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.3.1",
+        "source": "agent",
+        "type": "agentEditTool",
+        "extraContext": {
+          "promptMessage": "6a79708e",
+          "files": "b9d287c7"
+        },
+        "hash": "3f9d1f0a",
+        "messageId": "system_62fd32d0-2f61-11f1-8aa4-3548ffd01d1d",
+        "codeBlockId": null,
+        "isActive": true
+      }
+    },
+    "lines": {
+      "2": {
+        "chunkId": "5882d1",
+        "hash": "e0027930",
+        "encoded": "top:%200;",
+        "prevChunkIds": [
+          "5882d1",
+          "e2d702"
+        ]
+      },
+      "3": {
+        "chunkId": "5882d1",
+        "hash": "6013e7ff",
+        "encoded": "left:%200;",
+        "prevChunkIds": [
+          "5882d1",
+          "e2d702"
+        ]
+      },
+      "4": {
+        "chunkId": "5882d1",
+        "hash": "59a6a6e8",
+        "encoded": "width:%20100%25;",
+        "prevChunkIds": [
+          "5882d1",
+          "e2d702"
+        ]
+      },
+      "6": {
+        "chunkId": "5882d1",
+        "hash": "064ea95a",
+        "encoded": "pointer-events:%20none;",
+        "prevChunkIds": [
+          "5882d1",
+          "e2d702"
+        ]
+      },
+      "7": {
+        "chunkId": "5882d1",
+        "hash": "3e4053fd",
+        "encoded": "overflow:%20visible;",
+        "prevChunkIds": [
+          "5882d1",
+          "e2d702"
+        ]
+      },
+      "10": {
+        "chunkId": "5882d1",
+        "hash": "c2f1edd6",
+        "encoded": "%7D",
+        "prevChunkIds": [
+          "5882d1",
+          "e2d702"
+        ]
+      },
+      "12": {
+        "chunkId": "5882d1",
+        "hash": "89db7f12",
+        "encoded": ".snowflake%20%7B",
+        "prevChunkIds": [
+          "5882d1",
+          "c7480f"
+        ]
+      },
+      "13": {
+        "chunkId": "5882d1",
+        "hash": "dcd7cc9a",
+        "encoded": "position:%20absolute;",
+        "prevChunkIds": [
+          "5882d1",
+          "e2d702"
+        ]
+      },
+      "14": {
+        "chunkId": "5882d1",
+        "hash": "2f354a1d",
+        "encoded": "color:%20#dbeafe;",
+        "prevChunkIds": [
+          "5882d1",
+          "c7480f"
+        ]
+      },
+      "15": {
+        "chunkId": "5882d1",
+        "hash": "31780dba",
+        "encoded": "filter:%20drop-shadow(0%200%203px%20rgba(219,%20234,%20254,%200.5));",
+        "prevChunkIds": [
+          "5882d1",
+          "c7480f"
+        ]
+      },
+      "16": {
+        "chunkId": "5882d1",
+        "hash": "f17ec94c",
+        "encoded": "animation:%20fall%20linear%20infinite;",
+        "prevChunkIds": [
+          "5882d1",
+          "c7480f"
+        ]
+      },
+      "17": {
+        "chunkId": "5882d1",
+        "hash": "76477189",
+        "encoded": "%7D",
+        "prevChunkIds": [
+          "5882d1",
+          "91eb54"
+        ]
+      },
+      "19": {
+        "chunkId": "0dff9b",
+        "hash": "8852ffff",
+        "encoded": "@keyframes%20fall%20%7B",
+        "prevChunkIds": [
+          "5882d1"
+        ]
+      },
+      "20": {
+        "chunkId": "0dff9b",
+        "hash": "90c45c65",
+        "encoded": "0%25%20%7B",
+        "prevChunkIds": [
+          "5882d1"
+        ]
+      },
+      "21": {
+        "chunkId": "0dff9b",
+        "hash": "05c0a400",
+        "encoded": "transform:%20translateY(-10%25)%20rotate(0deg);",
+        "prevChunkIds": [
+          "5882d1"
+        ]
+      },
+      "22": {
+        "chunkId": "0dff9b",
+        "hash": "7264f3ca",
+        "encoded": "opacity:%200;",
+        "prevChunkIds": [
+          "5882d1"
+        ]
+      },
+      "23": {
+        "chunkId": "0dff9b",
+        "hash": "7b3531ab",
+        "encoded": "%7D",
+        "prevChunkIds": [
+          "5882d1"
+        ]
+      },
+      "24": {
+        "chunkId": "0dff9b",
+        "hash": "a5cc8db8",
+        "encoded": "10%25%20%7B",
+        "prevChunkIds": [
+          "5882d1"
+        ]
+      },
+      "25": {
+        "chunkId": "0dff9b",
+        "hash": "902c69a1",
+        "encoded": "opacity:%201;",
+        "prevChunkIds": [
+          "5882d1"
+        ]
+      },
+      "26": {
+        "chunkId": "0dff9b",
+        "hash": "e256b81a",
+        "encoded": "%7D",
+        "prevChunkIds": [
+          "5882d1"
+        ]
+      },
+      "27": {
+        "chunkId": "0dff9b",
+        "hash": "c2b4f515",
+        "encoded": "100%25%20%7B",
+        "prevChunkIds": [
+          "5882d1"
+        ]
+      },
+      "28": {
+        "chunkId": "0dff9b",
+        "hash": "8d92dc2b",
+        "encoded": "transform:%20translateY(500vh)%20rotate(360deg);",
+        "prevChunkIds": []
+      },
+      "29": {
+        "chunkId": "0dff9b",
+        "hash": "e3b19613",
+        "encoded": "opacity:%201;",
+        "prevChunkIds": [
+          "5882d1"
+        ]
+      },
+      "30": {
+        "chunkId": "0dff9b",
+        "hash": "cfdac52c",
+        "encoded": "%7D",
+        "prevChunkIds": [
+          "5882d1"
+        ]
+      },
+      "31": {
+        "chunkId": "0dff9b",
+        "hash": "43353d17",
+        "encoded": "%7D",
+        "prevChunkIds": [
+          "5882d1"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,1505 @@
+{
+  "EMAIL_SETUP.md": {
+    "filename": "EMAIL_SETUP.md",
+    "path": "EMAIL_SETUP.md",
+    "version": "1.2",
+    "contextFile": "93211e5f-context.json",
+    "chunks": {
+      "e935fd": {
+        "user": "Govardhan N",
+        "model": "claude-sonnet-4-5@20250929",
+        "timestamp": 1775201290,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.3.1",
+        "source": "agent",
+        "type": "agentWriteTool",
+        "extraContext": {
+          "promptMessage": "c2d26787"
+        },
+        "hash": "8fb16c5b",
+        "messageId": "system_ddd5dbd0-2f2d-11f1-8aa4-3548ffd01d1d",
+        "codeBlockId": null,
+        "isActive": true
+      }
+    },
+    "lines": {
+      "0": {
+        "chunkId": "e935fd",
+        "hash": "caadb503",
+        "encoded": "#%20Email%20Setup%20Guide%20for%20Contact%20Form",
+        "prevChunkIds": []
+      },
+      "2": {
+        "chunkId": "e935fd",
+        "hash": "be65df61",
+        "encoded": "The%20contact%20form%20is%20ready%20to%20use,%20but%20you%20need%20to%20configure%20an%20email%20service%20to%20actually%20send%20emails.%20Here%20are%20the%20most%20popular%20options:",
+        "prevChunkIds": []
+      },
+      "4": {
+        "chunkId": "e935fd",
+        "hash": "b0a9e1d1",
+        "encoded": "##%20Option%201:%20SendGrid%20(Recommended%20for%20Beginners)",
+        "prevChunkIds": []
+      },
+      "6": {
+        "chunkId": "e935fd",
+        "hash": "01ce53ef",
+        "encoded": "###%20Setup%20Steps:",
+        "prevChunkIds": []
+      },
+      "8": {
+        "chunkId": "e935fd",
+        "hash": "f5e75e09",
+        "encoded": "1.%20**Create%20a%20SendGrid%20Account**",
+        "prevChunkIds": []
+      },
+      "9": {
+        "chunkId": "e935fd",
+        "hash": "187cef91",
+        "encoded": "-%20Go%20to%20%5Bsendgrid.com%5D(https://sendgrid.com)",
+        "prevChunkIds": []
+      },
+      "10": {
+        "chunkId": "e935fd",
+        "hash": "49142015",
+        "encoded": "-%20Sign%20up%20for%20a%20free%20account%20(100%20emails/day%20free%20tier)",
+        "prevChunkIds": []
+      },
+      "12": {
+        "chunkId": "e935fd",
+        "hash": "bce21657",
+        "encoded": "2.%20**Get%20API%20Key**",
+        "prevChunkIds": []
+      },
+      "13": {
+        "chunkId": "e935fd",
+        "hash": "3929614a",
+        "encoded": "-%20Navigate%20to%20Settings%20%3E%20API%20Keys",
+        "prevChunkIds": []
+      },
+      "14": {
+        "chunkId": "e935fd",
+        "hash": "f74336b1",
+        "encoded": "-%20Create%20a%20new%20API%20key%20with%20%22Full%20Access%22",
+        "prevChunkIds": []
+      },
+      "15": {
+        "chunkId": "e935fd",
+        "hash": "a4593f8f",
+        "encoded": "-%20Copy%20the%20API%20key%20(you'll%20only%20see%20it%20once!)",
+        "prevChunkIds": []
+      },
+      "17": {
+        "chunkId": "e935fd",
+        "hash": "054a2760",
+        "encoded": "3.%20**Verify%20Sender%20Email**",
+        "prevChunkIds": []
+      },
+      "18": {
+        "chunkId": "e935fd",
+        "hash": "dfa6dce0",
+        "encoded": "-%20Go%20to%20Settings%20%3E%20Sender%20Authentication",
+        "prevChunkIds": []
+      },
+      "19": {
+        "chunkId": "e935fd",
+        "hash": "6cc139b6",
+        "encoded": "-%20Verify%20a%20single%20sender%20email%20address",
+        "prevChunkIds": []
+      },
+      "20": {
+        "chunkId": "e935fd",
+        "hash": "a5ece668",
+        "encoded": "-%20This%20will%20be%20your%20%22from%22%20email",
+        "prevChunkIds": []
+      },
+      "22": {
+        "chunkId": "e935fd",
+        "hash": "c01da483",
+        "encoded": "4.%20**Install%20SendGrid%20Package**",
+        "prevChunkIds": []
+      },
+      "23": {
+        "chunkId": "e935fd",
+        "hash": "6ca7e8c1",
+        "encoded": "%60%60%60bash",
+        "prevChunkIds": []
+      },
+      "24": {
+        "chunkId": "e935fd",
+        "hash": "9549d910",
+        "encoded": "npm%20install%20@sendgrid/mail",
+        "prevChunkIds": []
+      },
+      "25": {
+        "chunkId": "e935fd",
+        "hash": "7cae3a01",
+        "encoded": "%60%60%60",
+        "prevChunkIds": []
+      },
+      "27": {
+        "chunkId": "e935fd",
+        "hash": "be1d81d7",
+        "encoded": "5.%20**Create%20Environment%20Variables**",
+        "prevChunkIds": []
+      },
+      "28": {
+        "chunkId": "e935fd",
+        "hash": "3d28b152",
+        "encoded": "Create%20a%20%60.env.local%60%20file%20in%20your%20project%20root:",
+        "prevChunkIds": []
+      },
+      "29": {
+        "chunkId": "e935fd",
+        "hash": "5a55304c",
+        "encoded": "%60%60%60env",
+        "prevChunkIds": []
+      },
+      "30": {
+        "chunkId": "e935fd",
+        "hash": "9c158d82",
+        "encoded": "SENDGRID_API_KEY=your_api_key_here",
+        "prevChunkIds": []
+      },
+      "31": {
+        "chunkId": "e935fd",
+        "hash": "159ed451",
+        "encoded": "CONTACT_EMAIL=your-email@example.com",
+        "prevChunkIds": []
+      },
+      "32": {
+        "chunkId": "e935fd",
+        "hash": "25952029",
+        "encoded": "VERIFIED_SENDER_EMAIL=verified-sender@example.com",
+        "prevChunkIds": []
+      },
+      "33": {
+        "chunkId": "e935fd",
+        "hash": "b8d32770",
+        "encoded": "%60%60%60",
+        "prevChunkIds": []
+      },
+      "35": {
+        "chunkId": "e935fd",
+        "hash": "643334b5",
+        "encoded": "6.%20**Update%20API%20Route**",
+        "prevChunkIds": []
+      },
+      "36": {
+        "chunkId": "e935fd",
+        "hash": "d13a01c1",
+        "encoded": "Replace%20the%20TODO%20section%20in%20%60/app/api/contact/route.ts%60%20with:",
+        "prevChunkIds": []
+      },
+      "38": {
+        "chunkId": "e935fd",
+        "hash": "c1614246",
+        "encoded": "%60%60%60typescript",
+        "prevChunkIds": []
+      },
+      "39": {
+        "chunkId": "e935fd",
+        "hash": "6f2213c5",
+        "encoded": "import%20sgMail%20from%20'@sendgrid/mail';",
+        "prevChunkIds": []
+      },
+      "41": {
+        "chunkId": "e935fd",
+        "hash": "62585f98",
+        "encoded": "sgMail.setApiKey(process.env.SENDGRID_API_KEY!);",
+        "prevChunkIds": []
+      },
+      "43": {
+        "chunkId": "e935fd",
+        "hash": "ad0ba631",
+        "encoded": "const%20msg%20=%20%7B",
+        "prevChunkIds": []
+      },
+      "44": {
+        "chunkId": "e935fd",
+        "hash": "44be6385",
+        "encoded": "to:%20process.env.CONTACT_EMAIL!,",
+        "prevChunkIds": []
+      },
+      "45": {
+        "chunkId": "e935fd",
+        "hash": "b985b8f5",
+        "encoded": "from:%20process.env.VERIFIED_SENDER_EMAIL!,",
+        "prevChunkIds": []
+      },
+      "46": {
+        "chunkId": "e935fd",
+        "hash": "b41e3971",
+        "encoded": "replyTo:%20email,",
+        "prevChunkIds": []
+      },
+      "47": {
+        "chunkId": "e935fd",
+        "hash": "e9fd4d62",
+        "encoded": "subject:%20%60Portfolio%20Contact:%20$%7Bsubject%7D%60,",
+        "prevChunkIds": []
+      },
+      "48": {
+        "chunkId": "e935fd",
+        "hash": "eb395f7f",
+        "encoded": "text:%20%60Name:%20$%7Bname%7D%5CnEmail:%20$%7Bemail%7D%5Cn%5CnMessage:%5Cn$%7Bmessage%7D%60,",
+        "prevChunkIds": []
+      },
+      "49": {
+        "chunkId": "e935fd",
+        "hash": "0a47b9a5",
+        "encoded": "html:%20%60",
+        "prevChunkIds": []
+      },
+      "50": {
+        "chunkId": "e935fd",
+        "hash": "24a92804",
+        "encoded": "%3Cdiv%20style=%22font-family:%20Arial,%20sans-serif;%20max-width:%20600px;%20margin:%200%20auto;%22%3E",
+        "prevChunkIds": []
+      },
+      "51": {
+        "chunkId": "e935fd",
+        "hash": "b6ec92c6",
+        "encoded": "%3Ch2%20style=%22color:%20#333;%22%3ENew%20Contact%20Form%20Submission%3C/h2%3E",
+        "prevChunkIds": []
+      },
+      "52": {
+        "chunkId": "e935fd",
+        "hash": "c69dbd62",
+        "encoded": "%3Cdiv%20style=%22background:%20#f5f5f5;%20padding:%2020px;%20border-radius:%205px;%22%3E",
+        "prevChunkIds": []
+      },
+      "53": {
+        "chunkId": "e935fd",
+        "hash": "31f48a61",
+        "encoded": "%3Cp%3E%3Cstrong%3EName:%3C/strong%3E%20$%7Bname%7D%3C/p%3E",
+        "prevChunkIds": []
+      },
+      "54": {
+        "chunkId": "e935fd",
+        "hash": "96b3600f",
+        "encoded": "%3Cp%3E%3Cstrong%3EEmail:%3C/strong%3E%20$%7Bemail%7D%3C/p%3E",
+        "prevChunkIds": []
+      },
+      "55": {
+        "chunkId": "e935fd",
+        "hash": "094465fb",
+        "encoded": "%3Cp%3E%3Cstrong%3ESubject:%3C/strong%3E%20$%7Bsubject%7D%3C/p%3E",
+        "prevChunkIds": []
+      },
+      "56": {
+        "chunkId": "e935fd",
+        "hash": "40024668",
+        "encoded": "%3Chr%20style=%22border:%201px%20solid%20#ddd;%22%3E",
+        "prevChunkIds": []
+      },
+      "57": {
+        "chunkId": "e935fd",
+        "hash": "8f7949f7",
+        "encoded": "%3Cp%3E%3Cstrong%3EMessage:%3C/strong%3E%3C/p%3E",
+        "prevChunkIds": []
+      },
+      "58": {
+        "chunkId": "e935fd",
+        "hash": "aabf6bfd",
+        "encoded": "%3Cp%20style=%22white-space:%20pre-wrap;%22%3E$%7Bmessage%7D%3C/p%3E",
+        "prevChunkIds": []
+      },
+      "59": {
+        "chunkId": "e935fd",
+        "hash": "dd4b8b3b",
+        "encoded": "%3C/div%3E",
+        "prevChunkIds": []
+      },
+      "60": {
+        "chunkId": "e935fd",
+        "hash": "e1df0d13",
+        "encoded": "%3C/div%3E",
+        "prevChunkIds": []
+      },
+      "61": {
+        "chunkId": "e935fd",
+        "hash": "89dbc9a0",
+        "encoded": "%60",
+        "prevChunkIds": []
+      },
+      "62": {
+        "chunkId": "e935fd",
+        "hash": "d9e6891f",
+        "encoded": "%7D;",
+        "prevChunkIds": []
+      },
+      "64": {
+        "chunkId": "e935fd",
+        "hash": "ef02bcc4",
+        "encoded": "await%20sgMail.send(msg);",
+        "prevChunkIds": []
+      },
+      "65": {
+        "chunkId": "e935fd",
+        "hash": "9bea3682",
+        "encoded": "%60%60%60",
+        "prevChunkIds": []
+      },
+      "67": {
+        "chunkId": "e935fd",
+        "hash": "ef991053",
+        "encoded": "---",
+        "prevChunkIds": []
+      },
+      "69": {
+        "chunkId": "e935fd",
+        "hash": "002f308a",
+        "encoded": "##%20Option%202:%20Resend%20(Modern%20Alternative)",
+        "prevChunkIds": []
+      },
+      "71": {
+        "chunkId": "e935fd",
+        "hash": "0f9af23a",
+        "encoded": "###%20Setup%20Steps:",
+        "prevChunkIds": []
+      },
+      "73": {
+        "chunkId": "e935fd",
+        "hash": "459b7af0",
+        "encoded": "1.%20**Create%20Account**",
+        "prevChunkIds": []
+      },
+      "74": {
+        "chunkId": "e935fd",
+        "hash": "0312f647",
+        "encoded": "-%20Go%20to%20%5Bresend.com%5D(https://resend.com)",
+        "prevChunkIds": []
+      },
+      "75": {
+        "chunkId": "e935fd",
+        "hash": "3beab76f",
+        "encoded": "-%20Sign%20up%20(3,000%20emails/month%20free)",
+        "prevChunkIds": []
+      },
+      "77": {
+        "chunkId": "e935fd",
+        "hash": "80080ec3",
+        "encoded": "2.%20**Get%20API%20Key**",
+        "prevChunkIds": []
+      },
+      "78": {
+        "chunkId": "e935fd",
+        "hash": "5e03c00b",
+        "encoded": "-%20Go%20to%20API%20Keys%20section",
+        "prevChunkIds": []
+      },
+      "79": {
+        "chunkId": "e935fd",
+        "hash": "69b4e0c3",
+        "encoded": "-%20Create%20a%20new%20API%20key",
+        "prevChunkIds": []
+      },
+      "81": {
+        "chunkId": "e935fd",
+        "hash": "46248f02",
+        "encoded": "3.%20**Install%20Resend**",
+        "prevChunkIds": []
+      },
+      "82": {
+        "chunkId": "e935fd",
+        "hash": "1831addd",
+        "encoded": "%60%60%60bash",
+        "prevChunkIds": []
+      },
+      "83": {
+        "chunkId": "e935fd",
+        "hash": "850bf776",
+        "encoded": "npm%20install%20resend",
+        "prevChunkIds": []
+      },
+      "84": {
+        "chunkId": "e935fd",
+        "hash": "a9cec825",
+        "encoded": "%60%60%60",
+        "prevChunkIds": []
+      },
+      "86": {
+        "chunkId": "e935fd",
+        "hash": "cd92cda9",
+        "encoded": "4.%20**Environment%20Variables**",
+        "prevChunkIds": []
+      },
+      "87": {
+        "chunkId": "e935fd",
+        "hash": "c73b37dd",
+        "encoded": "%60%60%60env",
+        "prevChunkIds": []
+      },
+      "88": {
+        "chunkId": "e935fd",
+        "hash": "535e8cdd",
+        "encoded": "RESEND_API_KEY=your_api_key_here",
+        "prevChunkIds": []
+      },
+      "89": {
+        "chunkId": "e935fd",
+        "hash": "2133e741",
+        "encoded": "CONTACT_EMAIL=your-email@example.com",
+        "prevChunkIds": []
+      },
+      "90": {
+        "chunkId": "e935fd",
+        "hash": "772559c5",
+        "encoded": "%60%60%60",
+        "prevChunkIds": []
+      },
+      "92": {
+        "chunkId": "e935fd",
+        "hash": "f0799e32",
+        "encoded": "5.%20**Update%20API%20Route**",
+        "prevChunkIds": []
+      },
+      "93": {
+        "chunkId": "e935fd",
+        "hash": "2a0a8994",
+        "encoded": "%60%60%60typescript",
+        "prevChunkIds": []
+      },
+      "94": {
+        "chunkId": "e935fd",
+        "hash": "d6469c9a",
+        "encoded": "import%20%7B%20Resend%20%7D%20from%20'resend';",
+        "prevChunkIds": []
+      },
+      "96": {
+        "chunkId": "e935fd",
+        "hash": "5b3dc3c8",
+        "encoded": "const%20resend%20=%20new%20Resend(process.env.RESEND_API_KEY);",
+        "prevChunkIds": []
+      },
+      "98": {
+        "chunkId": "e935fd",
+        "hash": "254dfd9a",
+        "encoded": "await%20resend.emails.send(%7B",
+        "prevChunkIds": []
+      },
+      "99": {
+        "chunkId": "e935fd",
+        "hash": "433dd878",
+        "encoded": "from:%20'Portfolio%20%3Conboarding@resend.dev%3E',",
+        "prevChunkIds": []
+      },
+      "100": {
+        "chunkId": "e935fd",
+        "hash": "6d4d90cc",
+        "encoded": "to:%20process.env.CONTACT_EMAIL!,",
+        "prevChunkIds": []
+      },
+      "101": {
+        "chunkId": "e935fd",
+        "hash": "1f6bfcda",
+        "encoded": "replyTo:%20email,",
+        "prevChunkIds": []
+      },
+      "102": {
+        "chunkId": "e935fd",
+        "hash": "767f2308",
+        "encoded": "subject:%20%60Portfolio%20Contact:%20$%7Bsubject%7D%60,",
+        "prevChunkIds": []
+      },
+      "103": {
+        "chunkId": "e935fd",
+        "hash": "a824f32f",
+        "encoded": "html:%20%60",
+        "prevChunkIds": []
+      },
+      "104": {
+        "chunkId": "e935fd",
+        "hash": "f6cd7ca2",
+        "encoded": "%3Ch2%3ENew%20Contact%20Form%20Submission%3C/h2%3E",
+        "prevChunkIds": []
+      },
+      "105": {
+        "chunkId": "e935fd",
+        "hash": "ceabc225",
+        "encoded": "%3Cp%3E%3Cstrong%3EName:%3C/strong%3E%20$%7Bname%7D%3C/p%3E",
+        "prevChunkIds": []
+      },
+      "106": {
+        "chunkId": "e935fd",
+        "hash": "d69138f4",
+        "encoded": "%3Cp%3E%3Cstrong%3EEmail:%3C/strong%3E%20$%7Bemail%7D%3C/p%3E",
+        "prevChunkIds": []
+      },
+      "107": {
+        "chunkId": "e935fd",
+        "hash": "40493282",
+        "encoded": "%3Cp%3E%3Cstrong%3ESubject:%3C/strong%3E%20$%7Bsubject%7D%3C/p%3E",
+        "prevChunkIds": []
+      },
+      "108": {
+        "chunkId": "e935fd",
+        "hash": "a8d5dd31",
+        "encoded": "%3Chr%3E",
+        "prevChunkIds": []
+      },
+      "109": {
+        "chunkId": "e935fd",
+        "hash": "121b7d44",
+        "encoded": "%3Cp%3E%3Cstrong%3EMessage:%3C/strong%3E%3C/p%3E",
+        "prevChunkIds": []
+      },
+      "110": {
+        "chunkId": "e935fd",
+        "hash": "ae46fa4b",
+        "encoded": "%3Cp%3E$%7Bmessage.replace(/%5Cn/g,%20'%3Cbr%3E')%7D%3C/p%3E",
+        "prevChunkIds": []
+      },
+      "111": {
+        "chunkId": "e935fd",
+        "hash": "1a2ba00b",
+        "encoded": "%60",
+        "prevChunkIds": []
+      },
+      "112": {
+        "chunkId": "e935fd",
+        "hash": "dd6b3e73",
+        "encoded": "%7D);",
+        "prevChunkIds": []
+      },
+      "113": {
+        "chunkId": "e935fd",
+        "hash": "61900443",
+        "encoded": "%60%60%60",
+        "prevChunkIds": []
+      },
+      "115": {
+        "chunkId": "e935fd",
+        "hash": "a6cc2884",
+        "encoded": "---",
+        "prevChunkIds": []
+      },
+      "117": {
+        "chunkId": "e935fd",
+        "hash": "07518721",
+        "encoded": "##%20Option%203:%20Nodemailer%20with%20Gmail",
+        "prevChunkIds": []
+      },
+      "119": {
+        "chunkId": "e935fd",
+        "hash": "3bbfe92f",
+        "encoded": "###%20Setup%20Steps:",
+        "prevChunkIds": []
+      },
+      "121": {
+        "chunkId": "e935fd",
+        "hash": "49c9fcc4",
+        "encoded": "1.%20**Enable%202-Factor%20Authentication%20on%20Gmail**",
+        "prevChunkIds": []
+      },
+      "122": {
+        "chunkId": "e935fd",
+        "hash": "f86eb7e4",
+        "encoded": "-%20Go%20to%20your%20Google%20Account%20settings",
+        "prevChunkIds": []
+      },
+      "123": {
+        "chunkId": "e935fd",
+        "hash": "4e39d63f",
+        "encoded": "-%20Enable%202FA",
+        "prevChunkIds": []
+      },
+      "125": {
+        "chunkId": "e935fd",
+        "hash": "5266f2d2",
+        "encoded": "2.%20**Create%20App%20Password**",
+        "prevChunkIds": []
+      },
+      "126": {
+        "chunkId": "e935fd",
+        "hash": "056ec3f6",
+        "encoded": "-%20Go%20to%20Security%20%3E%20App%20passwords",
+        "prevChunkIds": []
+      },
+      "127": {
+        "chunkId": "e935fd",
+        "hash": "29b9a1ca",
+        "encoded": "-%20Generate%20a%20new%20app%20password%20for%20%22Mail%22",
+        "prevChunkIds": []
+      },
+      "128": {
+        "chunkId": "e935fd",
+        "hash": "516a5ffd",
+        "encoded": "-%20Copy%20the%2016-character%20password",
+        "prevChunkIds": []
+      },
+      "130": {
+        "chunkId": "e935fd",
+        "hash": "82d232e5",
+        "encoded": "3.%20**Install%20Nodemailer**",
+        "prevChunkIds": []
+      },
+      "131": {
+        "chunkId": "e935fd",
+        "hash": "1ba233d6",
+        "encoded": "%60%60%60bash",
+        "prevChunkIds": []
+      },
+      "132": {
+        "chunkId": "e935fd",
+        "hash": "c638d8a7",
+        "encoded": "npm%20install%20nodemailer",
+        "prevChunkIds": []
+      },
+      "133": {
+        "chunkId": "e935fd",
+        "hash": "2a386988",
+        "encoded": "npm%20install%20--save-dev%20@types/nodemailer",
+        "prevChunkIds": []
+      },
+      "134": {
+        "chunkId": "e935fd",
+        "hash": "9ac252c6",
+        "encoded": "%60%60%60",
+        "prevChunkIds": []
+      },
+      "136": {
+        "chunkId": "e935fd",
+        "hash": "7bdf5b82",
+        "encoded": "4.%20**Environment%20Variables**",
+        "prevChunkIds": []
+      },
+      "137": {
+        "chunkId": "e935fd",
+        "hash": "548887ec",
+        "encoded": "%60%60%60env",
+        "prevChunkIds": []
+      },
+      "138": {
+        "chunkId": "e935fd",
+        "hash": "84a593ed",
+        "encoded": "GMAIL_USER=your-email@gmail.com",
+        "prevChunkIds": []
+      },
+      "139": {
+        "chunkId": "e935fd",
+        "hash": "1a39b8a0",
+        "encoded": "GMAIL_APP_PASSWORD=your_16_char_app_password",
+        "prevChunkIds": []
+      },
+      "140": {
+        "chunkId": "e935fd",
+        "hash": "136bcac2",
+        "encoded": "CONTACT_EMAIL=your-email@gmail.com",
+        "prevChunkIds": []
+      },
+      "141": {
+        "chunkId": "e935fd",
+        "hash": "44b70e7b",
+        "encoded": "%60%60%60",
+        "prevChunkIds": []
+      },
+      "143": {
+        "chunkId": "e935fd",
+        "hash": "3fcb9691",
+        "encoded": "5.%20**Update%20API%20Route**",
+        "prevChunkIds": []
+      },
+      "144": {
+        "chunkId": "e935fd",
+        "hash": "ff580316",
+        "encoded": "%60%60%60typescript",
+        "prevChunkIds": []
+      },
+      "145": {
+        "chunkId": "e935fd",
+        "hash": "4c41262c",
+        "encoded": "import%20nodemailer%20from%20'nodemailer';",
+        "prevChunkIds": []
+      },
+      "147": {
+        "chunkId": "e935fd",
+        "hash": "8e17ffdd",
+        "encoded": "const%20transporter%20=%20nodemailer.createTransport(%7B",
+        "prevChunkIds": []
+      },
+      "148": {
+        "chunkId": "e935fd",
+        "hash": "05c43880",
+        "encoded": "service:%20'gmail',",
+        "prevChunkIds": []
+      },
+      "149": {
+        "chunkId": "e935fd",
+        "hash": "84825e62",
+        "encoded": "auth:%20%7B",
+        "prevChunkIds": []
+      },
+      "150": {
+        "chunkId": "e935fd",
+        "hash": "e449f9aa",
+        "encoded": "user:%20process.env.GMAIL_USER,",
+        "prevChunkIds": []
+      },
+      "151": {
+        "chunkId": "e935fd",
+        "hash": "c9590508",
+        "encoded": "pass:%20process.env.GMAIL_APP_PASSWORD",
+        "prevChunkIds": []
+      },
+      "152": {
+        "chunkId": "e935fd",
+        "hash": "bbf48fdf",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "153": {
+        "chunkId": "e935fd",
+        "hash": "ef195dc5",
+        "encoded": "%7D);",
+        "prevChunkIds": []
+      },
+      "155": {
+        "chunkId": "e935fd",
+        "hash": "fcab2666",
+        "encoded": "await%20transporter.sendMail(%7B",
+        "prevChunkIds": []
+      },
+      "156": {
+        "chunkId": "e935fd",
+        "hash": "9327fe3a",
+        "encoded": "from:%20process.env.GMAIL_USER,",
+        "prevChunkIds": []
+      },
+      "157": {
+        "chunkId": "e935fd",
+        "hash": "04a75eb8",
+        "encoded": "to:%20process.env.CONTACT_EMAIL,",
+        "prevChunkIds": []
+      },
+      "158": {
+        "chunkId": "e935fd",
+        "hash": "7dde2fda",
+        "encoded": "replyTo:%20email,",
+        "prevChunkIds": []
+      },
+      "159": {
+        "chunkId": "e935fd",
+        "hash": "d07f1d43",
+        "encoded": "subject:%20%60Portfolio%20Contact:%20$%7Bsubject%7D%60,",
+        "prevChunkIds": []
+      },
+      "160": {
+        "chunkId": "e935fd",
+        "hash": "6574cd20",
+        "encoded": "text:%20%60Name:%20$%7Bname%7D%5CnEmail:%20$%7Bemail%7D%5Cn%5CnMessage:%5Cn$%7Bmessage%7D%60,",
+        "prevChunkIds": []
+      },
+      "161": {
+        "chunkId": "e935fd",
+        "hash": "96bdd56c",
+        "encoded": "html:%20%60",
+        "prevChunkIds": []
+      },
+      "162": {
+        "chunkId": "e935fd",
+        "hash": "0226a76c",
+        "encoded": "%3Ch2%3ENew%20Contact%20Form%20Submission%3C/h2%3E",
+        "prevChunkIds": []
+      },
+      "163": {
+        "chunkId": "e935fd",
+        "hash": "b50cf39a",
+        "encoded": "%3Cp%3E%3Cstrong%3EName:%3C/strong%3E%20$%7Bname%7D%3C/p%3E",
+        "prevChunkIds": []
+      },
+      "164": {
+        "chunkId": "e935fd",
+        "hash": "6d763f5a",
+        "encoded": "%3Cp%3E%3Cstrong%3EEmail:%3C/strong%3E%20$%7Bemail%7D%3C/p%3E",
+        "prevChunkIds": []
+      },
+      "165": {
+        "chunkId": "e935fd",
+        "hash": "9a216c1a",
+        "encoded": "%3Cp%3E%3Cstrong%3ESubject:%3C/strong%3E%20$%7Bsubject%7D%3C/p%3E",
+        "prevChunkIds": []
+      },
+      "166": {
+        "chunkId": "e935fd",
+        "hash": "edb39ffe",
+        "encoded": "%3Chr%3E",
+        "prevChunkIds": []
+      },
+      "167": {
+        "chunkId": "e935fd",
+        "hash": "7bad6049",
+        "encoded": "%3Cp%3E%3Cstrong%3EMessage:%3C/strong%3E%3C/p%3E",
+        "prevChunkIds": []
+      },
+      "168": {
+        "chunkId": "e935fd",
+        "hash": "29484c56",
+        "encoded": "%3Cp%3E$%7Bmessage.replace(/%5Cn/g,%20'%3Cbr%3E')%7D%3C/p%3E",
+        "prevChunkIds": []
+      },
+      "169": {
+        "chunkId": "e935fd",
+        "hash": "99900d8d",
+        "encoded": "%60",
+        "prevChunkIds": []
+      },
+      "170": {
+        "chunkId": "e935fd",
+        "hash": "4e22e99a",
+        "encoded": "%7D);",
+        "prevChunkIds": []
+      },
+      "171": {
+        "chunkId": "e935fd",
+        "hash": "cea911cf",
+        "encoded": "%60%60%60",
+        "prevChunkIds": []
+      },
+      "173": {
+        "chunkId": "e935fd",
+        "hash": "52cf705c",
+        "encoded": "---",
+        "prevChunkIds": []
+      },
+      "175": {
+        "chunkId": "e935fd",
+        "hash": "e727bbe6",
+        "encoded": "##%20Option%204:%20AWS%20SES%20(For%20Production)",
+        "prevChunkIds": []
+      },
+      "177": {
+        "chunkId": "e935fd",
+        "hash": "cd9b340f",
+        "encoded": "###%20Setup%20Steps:",
+        "prevChunkIds": []
+      },
+      "179": {
+        "chunkId": "e935fd",
+        "hash": "bfbcd6df",
+        "encoded": "1.%20**Create%20AWS%20Account**",
+        "prevChunkIds": []
+      },
+      "180": {
+        "chunkId": "e935fd",
+        "hash": "d94f173d",
+        "encoded": "-%20Sign%20up%20at%20%5Baws.amazon.com%5D(https://aws.amazon.com)",
+        "prevChunkIds": []
+      },
+      "182": {
+        "chunkId": "e935fd",
+        "hash": "34811b8d",
+        "encoded": "2.%20**Set%20up%20SES**",
+        "prevChunkIds": []
+      },
+      "183": {
+        "chunkId": "e935fd",
+        "hash": "5be26ae8",
+        "encoded": "-%20Go%20to%20Amazon%20SES%20in%20AWS%20Console",
+        "prevChunkIds": []
+      },
+      "184": {
+        "chunkId": "e935fd",
+        "hash": "f9d34431",
+        "encoded": "-%20Verify%20your%20domain%20or%20email",
+        "prevChunkIds": []
+      },
+      "185": {
+        "chunkId": "e935fd",
+        "hash": "2a465eab",
+        "encoded": "-%20Request%20production%20access%20(starts%20in%20sandbox%20mode)",
+        "prevChunkIds": []
+      },
+      "187": {
+        "chunkId": "e935fd",
+        "hash": "62c9015f",
+        "encoded": "3.%20**Get%20Credentials**",
+        "prevChunkIds": []
+      },
+      "188": {
+        "chunkId": "e935fd",
+        "hash": "93ef5aae",
+        "encoded": "-%20Create%20IAM%20user%20with%20SES%20permissions",
+        "prevChunkIds": []
+      },
+      "189": {
+        "chunkId": "e935fd",
+        "hash": "5d86f27d",
+        "encoded": "-%20Get%20Access%20Key%20ID%20and%20Secret%20Access%20Key",
+        "prevChunkIds": []
+      },
+      "191": {
+        "chunkId": "e935fd",
+        "hash": "7af6f3c5",
+        "encoded": "4.%20**Install%20AWS%20SDK**",
+        "prevChunkIds": []
+      },
+      "192": {
+        "chunkId": "e935fd",
+        "hash": "198a0718",
+        "encoded": "%60%60%60bash",
+        "prevChunkIds": []
+      },
+      "193": {
+        "chunkId": "e935fd",
+        "hash": "9feda8c5",
+        "encoded": "npm%20install%20@aws-sdk/client-ses",
+        "prevChunkIds": []
+      },
+      "194": {
+        "chunkId": "e935fd",
+        "hash": "cf0ca1be",
+        "encoded": "%60%60%60",
+        "prevChunkIds": []
+      },
+      "196": {
+        "chunkId": "e935fd",
+        "hash": "064b5a3b",
+        "encoded": "5.%20**Environment%20Variables**",
+        "prevChunkIds": []
+      },
+      "197": {
+        "chunkId": "e935fd",
+        "hash": "51cd054a",
+        "encoded": "%60%60%60env",
+        "prevChunkIds": []
+      },
+      "198": {
+        "chunkId": "e935fd",
+        "hash": "c55cd38b",
+        "encoded": "AWS_REGION=us-east-1",
+        "prevChunkIds": []
+      },
+      "199": {
+        "chunkId": "e935fd",
+        "hash": "477cfa44",
+        "encoded": "AWS_ACCESS_KEY_ID=your_access_key",
+        "prevChunkIds": []
+      },
+      "200": {
+        "chunkId": "e935fd",
+        "hash": "401ffd2f",
+        "encoded": "AWS_SECRET_ACCESS_KEY=your_secret_key",
+        "prevChunkIds": []
+      },
+      "201": {
+        "chunkId": "e935fd",
+        "hash": "93255ddc",
+        "encoded": "CONTACT_EMAIL=your-email@example.com",
+        "prevChunkIds": []
+      },
+      "202": {
+        "chunkId": "e935fd",
+        "hash": "5e4df77d",
+        "encoded": "VERIFIED_SENDER_EMAIL=verified@yourdomain.com",
+        "prevChunkIds": []
+      },
+      "203": {
+        "chunkId": "e935fd",
+        "hash": "230d5995",
+        "encoded": "%60%60%60",
+        "prevChunkIds": []
+      },
+      "205": {
+        "chunkId": "e935fd",
+        "hash": "e880a2da",
+        "encoded": "---",
+        "prevChunkIds": []
+      },
+      "207": {
+        "chunkId": "e935fd",
+        "hash": "3b546480",
+        "encoded": "##%20Testing%20Your%20Setup",
+        "prevChunkIds": []
+      },
+      "209": {
+        "chunkId": "e935fd",
+        "hash": "c19b39cb",
+        "encoded": "1.%20**Start%20the%20development%20server**",
+        "prevChunkIds": []
+      },
+      "210": {
+        "chunkId": "e935fd",
+        "hash": "e15a9cf0",
+        "encoded": "%60%60%60bash",
+        "prevChunkIds": []
+      },
+      "211": {
+        "chunkId": "e935fd",
+        "hash": "699c2cec",
+        "encoded": "npm%20run%20dev",
+        "prevChunkIds": []
+      },
+      "212": {
+        "chunkId": "e935fd",
+        "hash": "b76731c7",
+        "encoded": "%60%60%60",
+        "prevChunkIds": []
+      },
+      "214": {
+        "chunkId": "e935fd",
+        "hash": "763a63f8",
+        "encoded": "2.%20**Navigate%20to%20the%20contact%20form**",
+        "prevChunkIds": []
+      },
+      "215": {
+        "chunkId": "e935fd",
+        "hash": "f05e9138",
+        "encoded": "-%20Go%20to%20%60http://localhost:3000%60",
+        "prevChunkIds": []
+      },
+      "216": {
+        "chunkId": "e935fd",
+        "hash": "a91b21cb",
+        "encoded": "-%20Scroll%20to%20the%20contact%20section",
+        "prevChunkIds": []
+      },
+      "218": {
+        "chunkId": "e935fd",
+        "hash": "4ab20a59",
+        "encoded": "3.%20**Submit%20a%20test%20message**",
+        "prevChunkIds": []
+      },
+      "219": {
+        "chunkId": "e935fd",
+        "hash": "7714fd85",
+        "encoded": "-%20Fill%20out%20all%20fields",
+        "prevChunkIds": []
+      },
+      "220": {
+        "chunkId": "e935fd",
+        "hash": "6a0a76c7",
+        "encoded": "-%20Click%20%22Send%20Message%22",
+        "prevChunkIds": []
+      },
+      "221": {
+        "chunkId": "e935fd",
+        "hash": "63ad1eaf",
+        "encoded": "-%20Check%20your%20email%20inbox",
+        "prevChunkIds": []
+      },
+      "223": {
+        "chunkId": "e935fd",
+        "hash": "6b0d99a1",
+        "encoded": "4.%20**Check%20for%20errors**",
+        "prevChunkIds": []
+      },
+      "224": {
+        "chunkId": "e935fd",
+        "hash": "7219dae8",
+        "encoded": "-%20Open%20browser%20console%20(F12)",
+        "prevChunkIds": []
+      },
+      "225": {
+        "chunkId": "e935fd",
+        "hash": "a47dd90d",
+        "encoded": "-%20Check%20terminal%20for%20server%20logs",
+        "prevChunkIds": []
+      },
+      "226": {
+        "chunkId": "e935fd",
+        "hash": "340c9a6a",
+        "encoded": "-%20Look%20for%20any%20error%20messages",
+        "prevChunkIds": []
+      },
+      "228": {
+        "chunkId": "e935fd",
+        "hash": "8f3c26a5",
+        "encoded": "---",
+        "prevChunkIds": []
+      },
+      "230": {
+        "chunkId": "e935fd",
+        "hash": "adde39ec",
+        "encoded": "##%20Security%20Best%20Practices",
+        "prevChunkIds": []
+      },
+      "232": {
+        "chunkId": "e935fd",
+        "hash": "dfbeb818",
+        "encoded": "1.%20**Never%20commit%20%60.env.local%60%20to%20Git**",
+        "prevChunkIds": []
+      },
+      "233": {
+        "chunkId": "e935fd",
+        "hash": "ce965064",
+        "encoded": "-%20It's%20already%20in%20%60.gitignore%60",
+        "prevChunkIds": []
+      },
+      "234": {
+        "chunkId": "e935fd",
+        "hash": "7c561a3e",
+        "encoded": "-%20Keep%20API%20keys%20secret",
+        "prevChunkIds": []
+      },
+      "236": {
+        "chunkId": "e935fd",
+        "hash": "cf03e5d6",
+        "encoded": "2.%20**Use%20environment%20variables**",
+        "prevChunkIds": []
+      },
+      "237": {
+        "chunkId": "e935fd",
+        "hash": "090cfb32",
+        "encoded": "-%20Never%20hardcode%20API%20keys%20in%20code",
+        "prevChunkIds": []
+      },
+      "238": {
+        "chunkId": "e935fd",
+        "hash": "2b9b1147",
+        "encoded": "-%20Use%20different%20keys%20for%20development/production",
+        "prevChunkIds": []
+      },
+      "240": {
+        "chunkId": "e935fd",
+        "hash": "67f46f70",
+        "encoded": "3.%20**Rate%20limiting**%20(Optional%20but%20recommended)",
+        "prevChunkIds": []
+      },
+      "241": {
+        "chunkId": "e935fd",
+        "hash": "e7c1efed",
+        "encoded": "Install%20and%20configure%20rate%20limiting:",
+        "prevChunkIds": []
+      },
+      "242": {
+        "chunkId": "e935fd",
+        "hash": "47ccdd74",
+        "encoded": "%60%60%60bash",
+        "prevChunkIds": []
+      },
+      "243": {
+        "chunkId": "e935fd",
+        "hash": "53f1993b",
+        "encoded": "npm%20install%20express-rate-limit",
+        "prevChunkIds": []
+      },
+      "244": {
+        "chunkId": "e935fd",
+        "hash": "a07905f8",
+        "encoded": "%60%60%60",
+        "prevChunkIds": []
+      },
+      "246": {
+        "chunkId": "e935fd",
+        "hash": "cc011fdd",
+        "encoded": "4.%20**CORS%20Configuration**",
+        "prevChunkIds": []
+      },
+      "247": {
+        "chunkId": "e935fd",
+        "hash": "95da7fd7",
+        "encoded": "-%20The%20API%20route%20is%20already%20configured%20for%20same-origin%20requests",
+        "prevChunkIds": []
+      },
+      "248": {
+        "chunkId": "e935fd",
+        "hash": "de23012d",
+        "encoded": "-%20Add%20CORS%20headers%20if%20needed%20for%20external%20domains",
+        "prevChunkIds": []
+      },
+      "250": {
+        "chunkId": "e935fd",
+        "hash": "70410873",
+        "encoded": "---",
+        "prevChunkIds": []
+      },
+      "252": {
+        "chunkId": "e935fd",
+        "hash": "d1d44597",
+        "encoded": "##%20Troubleshooting",
+        "prevChunkIds": []
+      },
+      "254": {
+        "chunkId": "e935fd",
+        "hash": "4761f7b7",
+        "encoded": "###%20Email%20not%20sending?",
+        "prevChunkIds": []
+      },
+      "256": {
+        "chunkId": "e935fd",
+        "hash": "f8633d16",
+        "encoded": "1.%20**Check%20environment%20variables**",
+        "prevChunkIds": []
+      },
+      "257": {
+        "chunkId": "e935fd",
+        "hash": "f17e2cda",
+        "encoded": "-%20Make%20sure%20%60.env.local%60%20exists",
+        "prevChunkIds": []
+      },
+      "258": {
+        "chunkId": "e935fd",
+        "hash": "e1077d80",
+        "encoded": "-%20Verify%20all%20required%20variables%20are%20set",
+        "prevChunkIds": []
+      },
+      "259": {
+        "chunkId": "e935fd",
+        "hash": "9a1a4d85",
+        "encoded": "-%20Restart%20dev%20server%20after%20changing%20%60.env.local%60",
+        "prevChunkIds": []
+      },
+      "261": {
+        "chunkId": "e935fd",
+        "hash": "23be66ad",
+        "encoded": "2.%20**Check%20API%20logs**",
+        "prevChunkIds": []
+      },
+      "262": {
+        "chunkId": "e935fd",
+        "hash": "92a761e1",
+        "encoded": "-%20Look%20at%20terminal%20output",
+        "prevChunkIds": []
+      },
+      "263": {
+        "chunkId": "e935fd",
+        "hash": "328ffd29",
+        "encoded": "-%20Check%20for%20error%20messages",
+        "prevChunkIds": []
+      },
+      "265": {
+        "chunkId": "e935fd",
+        "hash": "9c8f2b71",
+        "encoded": "3.%20**Verify%20email%20service**",
+        "prevChunkIds": []
+      },
+      "266": {
+        "chunkId": "e935fd",
+        "hash": "9107722f",
+        "encoded": "-%20Confirm%20API%20key%20is%20valid",
+        "prevChunkIds": []
+      },
+      "267": {
+        "chunkId": "e935fd",
+        "hash": "7a1b515d",
+        "encoded": "-%20Check%20sender%20email%20is%20verified",
+        "prevChunkIds": []
+      },
+      "268": {
+        "chunkId": "e935fd",
+        "hash": "5b67f0d3",
+        "encoded": "-%20Ensure%20you%20haven't%20exceeded%20free%20tier%20limits",
+        "prevChunkIds": []
+      },
+      "270": {
+        "chunkId": "e935fd",
+        "hash": "0c8a3b5c",
+        "encoded": "4.%20**Check%20spam%20folder**",
+        "prevChunkIds": []
+      },
+      "271": {
+        "chunkId": "e935fd",
+        "hash": "e756dc40",
+        "encoded": "-%20Test%20emails%20might%20go%20to%20spam",
+        "prevChunkIds": []
+      },
+      "272": {
+        "chunkId": "e935fd",
+        "hash": "18173919",
+        "encoded": "-%20Mark%20as%20%22Not%20Spam%22%20if%20found",
+        "prevChunkIds": []
+      },
+      "274": {
+        "chunkId": "e935fd",
+        "hash": "ccc58128",
+        "encoded": "###%20Form%20validation%20errors?",
+        "prevChunkIds": []
+      },
+      "276": {
+        "chunkId": "e935fd",
+        "hash": "3e7e10ce",
+        "encoded": "-%20Check%20browser%20console%20for%20client-side%20errors",
+        "prevChunkIds": []
+      },
+      "277": {
+        "chunkId": "e935fd",
+        "hash": "f146124e",
+        "encoded": "-%20Verify%20all%20required%20fields%20are%20filled",
+        "prevChunkIds": []
+      },
+      "278": {
+        "chunkId": "e935fd",
+        "hash": "d3510dbb",
+        "encoded": "-%20Ensure%20email%20format%20is%20valid",
+        "prevChunkIds": []
+      },
+      "280": {
+        "chunkId": "e935fd",
+        "hash": "fdd3114e",
+        "encoded": "---",
+        "prevChunkIds": []
+      },
+      "282": {
+        "chunkId": "e935fd",
+        "hash": "79b50020",
+        "encoded": "##%20Production%20Deployment",
+        "prevChunkIds": []
+      },
+      "284": {
+        "chunkId": "e935fd",
+        "hash": "c9dab502",
+        "encoded": "When%20deploying%20to%20Vercel,%20Netlify,%20or%20other%20platforms:",
+        "prevChunkIds": []
+      },
+      "286": {
+        "chunkId": "e935fd",
+        "hash": "447de948",
+        "encoded": "1.%20**Add%20environment%20variables%20in%20platform%20dashboard**",
+        "prevChunkIds": []
+      },
+      "287": {
+        "chunkId": "e935fd",
+        "hash": "a64f0cf0",
+        "encoded": "-%20Don't%20rely%20on%20%60.env.local%60%20in%20production",
+        "prevChunkIds": []
+      },
+      "288": {
+        "chunkId": "e935fd",
+        "hash": "f54ff7ae",
+        "encoded": "-%20Add%20all%20required%20env%20vars%20in%20platform%20settings",
+        "prevChunkIds": []
+      },
+      "290": {
+        "chunkId": "e935fd",
+        "hash": "0db0d6b1",
+        "encoded": "2.%20**Use%20production%20API%20keys**",
+        "prevChunkIds": []
+      },
+      "291": {
+        "chunkId": "e935fd",
+        "hash": "ca4277da",
+        "encoded": "-%20Use%20separate%20keys%20for%20production",
+        "prevChunkIds": []
+      },
+      "292": {
+        "chunkId": "e935fd",
+        "hash": "bed539f1",
+        "encoded": "-%20Never%20use%20development%20keys%20in%20production",
+        "prevChunkIds": []
+      },
+      "294": {
+        "chunkId": "e935fd",
+        "hash": "b47529b1",
+        "encoded": "3.%20**Monitor%20email%20delivery**",
+        "prevChunkIds": []
+      },
+      "295": {
+        "chunkId": "e935fd",
+        "hash": "43cbe79c",
+        "encoded": "-%20Check%20email%20service%20dashboard",
+        "prevChunkIds": []
+      },
+      "296": {
+        "chunkId": "e935fd",
+        "hash": "4d6cff90",
+        "encoded": "-%20Set%20up%20alerts%20for%20failures",
+        "prevChunkIds": []
+      },
+      "298": {
+        "chunkId": "e935fd",
+        "hash": "4ae7325f",
+        "encoded": "4.%20**Consider%20upgrading%20email%20service%20plan**",
+        "prevChunkIds": []
+      },
+      "299": {
+        "chunkId": "e935fd",
+        "hash": "899523ad",
+        "encoded": "-%20Free%20tiers%20have%20sending%20limits",
+        "prevChunkIds": []
+      },
+      "300": {
+        "chunkId": "e935fd",
+        "hash": "edf7d45b",
+        "encoded": "-%20Upgrade%20if%20you%20expect%20high%20traffic",
+        "prevChunkIds": []
+      },
+      "302": {
+        "chunkId": "e935fd",
+        "hash": "2c3b2036",
+        "encoded": "---",
+        "prevChunkIds": []
+      },
+      "304": {
+        "chunkId": "e935fd",
+        "hash": "e4ad0ba2",
+        "encoded": "##%20Recommended:%20SendGrid%20for%20Most%20Users",
+        "prevChunkIds": []
+      },
+      "306": {
+        "chunkId": "e935fd",
+        "hash": "6d5a4e1b",
+        "encoded": "**Why%20SendGrid?**",
+        "prevChunkIds": []
+      },
+      "307": {
+        "chunkId": "e935fd",
+        "hash": "0e67a0e4",
+        "encoded": "-%20%E2%9C%85%20Easy%20setup",
+        "prevChunkIds": []
+      },
+      "308": {
+        "chunkId": "e935fd",
+        "hash": "ba84610e",
+        "encoded": "-%20%E2%9C%85%20Generous%20free%20tier%20(100%20emails/day)",
+        "prevChunkIds": []
+      },
+      "309": {
+        "chunkId": "e935fd",
+        "hash": "ac53cbcd",
+        "encoded": "-%20%E2%9C%85%20Reliable%20delivery",
+        "prevChunkIds": []
+      },
+      "310": {
+        "chunkId": "e935fd",
+        "hash": "94c87d2b",
+        "encoded": "-%20%E2%9C%85%20Good%20documentation",
+        "prevChunkIds": []
+      },
+      "311": {
+        "chunkId": "e935fd",
+        "hash": "9a48878c",
+        "encoded": "-%20%E2%9C%85%20Email%20analytics",
+        "prevChunkIds": []
+      },
+      "312": {
+        "chunkId": "e935fd",
+        "hash": "5715812c",
+        "encoded": "-%20%E2%9C%85%20No%20credit%20card%20required%20for%20free%20tier",
+        "prevChunkIds": []
+      },
+      "314": {
+        "chunkId": "e935fd",
+        "hash": "af887d6c",
+        "encoded": "**Quick%20Start:**",
+        "prevChunkIds": []
+      },
+      "315": {
+        "chunkId": "e935fd",
+        "hash": "20e02ab1",
+        "encoded": "%60%60%60bash",
+        "prevChunkIds": []
+      },
+      "316": {
+        "chunkId": "e935fd",
+        "hash": "13ede9c9",
+        "encoded": "npm%20install%20@sendgrid/mail",
+        "prevChunkIds": []
+      },
+      "317": {
+        "chunkId": "e935fd",
+        "hash": "2a3f3cab",
+        "encoded": "%60%60%60",
+        "prevChunkIds": []
+      },
+      "319": {
+        "chunkId": "e935fd",
+        "hash": "61d3d590",
+        "encoded": "Then%20follow%20the%20SendGrid%20setup%20steps%20above!",
+        "prevChunkIds": []
+      }
+    }
+  }
+}

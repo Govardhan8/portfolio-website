@@ -1,0 +1,96 @@
+{
+  "components/Footer.tsx": {
+    "filename": "Footer.tsx",
+    "path": "components/Footer.tsx",
+    "version": "1.2",
+    "contextFile": null,
+    "chunks": {
+      "edf35b": {
+        "user": "Govardhan N",
+        "model": "claude-sonnet-4-5@20250929",
+        "timestamp": 1775212890,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.3.1",
+        "source": "agent",
+        "type": "agentWriteTool",
+        "extraContext": {
+          "promptMessage": "5ec6c635",
+          "files": "cdd92a59"
+        },
+        "hash": "7cf71d30",
+        "messageId": "system_fd988ce0-2f48-11f1-8aa4-3548ffd01d1d",
+        "codeBlockId": null,
+        "isActive": false
+      },
+      "a76eb4": {
+        "user": "Govardhan N",
+        "model": "claude-sonnet-4-5@20250929",
+        "timestamp": 1775216356,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.3.1",
+        "source": "agent",
+        "type": "agentEditTool",
+        "extraContext": {
+          "promptMessage": "10785a02",
+          "files": "8f910faa"
+        },
+        "hash": "2e58e8d0",
+        "messageId": "system_67a81080-2f51-11f1-8aa4-3548ffd01d1d",
+        "codeBlockId": null,
+        "isActive": true
+      }
+    },
+    "lines": {
+      "3": {
+        "chunkId": "a76eb4",
+        "hash": "4c0354f0",
+        "encoded": "export%20default%20function%20Footer()%20%7B",
+        "prevChunkIds": [
+          "edf35b"
+        ]
+      },
+      "4": {
+        "chunkId": "a76eb4",
+        "hash": "4cf3ee79",
+        "encoded": "return%20(",
+        "prevChunkIds": [
+          "edf35b"
+        ]
+      },
+      "11": {
+        "chunkId": "a76eb4",
+        "hash": "b7a0d7a9",
+        "encoded": "%3C/div%3E",
+        "prevChunkIds": [
+          "edf35b"
+        ]
+      },
+      "12": {
+        "chunkId": "a76eb4",
+        "hash": "a733f539",
+        "encoded": "%3C/footer%3E",
+        "prevChunkIds": [
+          "edf35b"
+        ]
+      },
+      "13": {
+        "chunkId": "a76eb4",
+        "hash": "15d9ead7",
+        "encoded": ");",
+        "prevChunkIds": [
+          "edf35b"
+        ]
+      },
+      "14": {
+        "chunkId": "a76eb4",
+        "hash": "66d45cc1",
+        "encoded": "%7D",
+        "prevChunkIds": [
+          "edf35b"
+        ]
+      }
+    }
+  }
+}

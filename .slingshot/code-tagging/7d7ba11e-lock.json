@@ -1,0 +1,1151 @@
+{
+  "README.md": {
+    "filename": "README.md",
+    "path": "README.md",
+    "version": "1.2",
+    "contextFile": "7d7ba11e-context.json",
+    "chunks": {
+      "4824a5": {
+        "user": "Govardhan N",
+        "model": "claude-sonnet-4-5@20250929",
+        "timestamp": 1775201310,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.3.1",
+        "source": "agent",
+        "type": "agentEditTool",
+        "extraContext": {
+          "promptMessage": "c2d26787"
+        },
+        "hash": "4a91f5ac",
+        "messageId": "system_ddd5dbd0-2f2d-11f1-8aa4-3548ffd01d1d",
+        "codeBlockId": null,
+        "isActive": true
+      }
+    },
+    "lines": {
+      "0": {
+        "chunkId": "4824a5",
+        "hash": "83ed26f9",
+        "encoded": "#%20Portfolio%20Website",
+        "prevChunkIds": []
+      },
+      "2": {
+        "chunkId": "4824a5",
+        "hash": "5cb1ba0e",
+        "encoded": "A%20modern,%20responsive%20portfolio%20website%20built%20with%20Next.js%2016,%20TypeScript,%20and%20Tailwind%20CSS.%20Features%20a%20mobile-first%20design%20with%20a%20fully%20functional%20contact%20form.",
+        "prevChunkIds": []
+      },
+      "5": {
+        "chunkId": "4824a5",
+        "hash": "5ef78d2f",
+        "encoded": "##%20%E2%9C%A8%20Features",
+        "prevChunkIds": []
+      },
+      "7": {
+        "chunkId": "4824a5",
+        "hash": "b95b08c6",
+        "encoded": "-%20%E2%9C%85%20**Responsive%20Design**%20-%20Mobile-first%20layouts%20that%20work%20on%20all%20devices",
+        "prevChunkIds": []
+      },
+      "8": {
+        "chunkId": "4824a5",
+        "hash": "65146019",
+        "encoded": "-%20%E2%9C%85%20**Contact%20Form**%20-%20Fully%20functional%20form%20with%20email%20integration",
+        "prevChunkIds": []
+      },
+      "9": {
+        "chunkId": "4824a5",
+        "hash": "94f61aed",
+        "encoded": "-%20%E2%9C%85%20**Modern%20Stack**%20-%20Next.js%2016,%20React%2019,%20TypeScript,%20Tailwind%20CSS%204",
+        "prevChunkIds": []
+      },
+      "10": {
+        "chunkId": "4824a5",
+        "hash": "a10d3463",
+        "encoded": "-%20%E2%9C%85%20**Accessibility**%20-%20WCAG%20compliant%20with%20proper%20ARIA%20labels%20and%20keyboard%20navigation",
+        "prevChunkIds": []
+      },
+      "11": {
+        "chunkId": "4824a5",
+        "hash": "030c0a0a",
+        "encoded": "-%20%E2%9C%85%20**Dark%20Mode**%20-%20Automatic%20dark%20mode%20support",
+        "prevChunkIds": []
+      },
+      "12": {
+        "chunkId": "4824a5",
+        "hash": "06378940",
+        "encoded": "-%20%E2%9C%85%20**Form%20Validation**%20-%20Client-side%20and%20server-side%20validation",
+        "prevChunkIds": []
+      },
+      "13": {
+        "chunkId": "4824a5",
+        "hash": "fa8e619e",
+        "encoded": "-%20%E2%9C%85%20**Security**%20-%20Input%20sanitization,%20XSS%20protection,%20and%20secure%20API%20routes",
+        "prevChunkIds": []
+      },
+      "14": {
+        "chunkId": "4824a5",
+        "hash": "3330e36e",
+        "encoded": "-%20%F0%9F%9A%A7%20**Resume%20Download**%20-%20Coming%20soon",
+        "prevChunkIds": []
+      },
+      "15": {
+        "chunkId": "4824a5",
+        "hash": "ac77420d",
+        "encoded": "-%20%F0%9F%9A%A7%20**Performance%20Optimization**%20-%20Coming%20soon",
+        "prevChunkIds": []
+      },
+      "17": {
+        "chunkId": "4824a5",
+        "hash": "aca01bc8",
+        "encoded": "##%20%F0%9F%9A%80%20Getting%20Started",
+        "prevChunkIds": []
+      },
+      "19": {
+        "chunkId": "4824a5",
+        "hash": "8c84aa69",
+        "encoded": "###%20Prerequisites",
+        "prevChunkIds": []
+      },
+      "21": {
+        "chunkId": "4824a5",
+        "hash": "37988df1",
+        "encoded": "-%20Node.js%2020+%20installed",
+        "prevChunkIds": []
+      },
+      "22": {
+        "chunkId": "4824a5",
+        "hash": "33b6613b",
+        "encoded": "-%20npm,%20yarn,%20pnpm,%20or%20bun%20package%20manager",
+        "prevChunkIds": []
+      },
+      "24": {
+        "chunkId": "4824a5",
+        "hash": "651bfc75",
+        "encoded": "###%20Installation",
+        "prevChunkIds": []
+      },
+      "26": {
+        "chunkId": "4824a5",
+        "hash": "d6847a4d",
+        "encoded": "1.%20**Clone%20the%20repository**",
+        "prevChunkIds": []
+      },
+      "27": {
+        "chunkId": "4824a5",
+        "hash": "e2591a6d",
+        "encoded": "%60%60%60bash",
+        "prevChunkIds": []
+      },
+      "28": {
+        "chunkId": "4824a5",
+        "hash": "14db68ad",
+        "encoded": "git%20clone%20%3Cyour-repo-url%3E",
+        "prevChunkIds": []
+      },
+      "29": {
+        "chunkId": "4824a5",
+        "hash": "40072469",
+        "encoded": "cd%20portfolio-website",
+        "prevChunkIds": []
+      },
+      "30": {
+        "chunkId": "4824a5",
+        "hash": "72e57ca8",
+        "encoded": "%60%60%60",
+        "prevChunkIds": []
+      },
+      "32": {
+        "chunkId": "4824a5",
+        "hash": "7c125a11",
+        "encoded": "2.%20**Install%20dependencies**",
+        "prevChunkIds": []
+      },
+      "33": {
+        "chunkId": "4824a5",
+        "hash": "46ebfbf2",
+        "encoded": "%60%60%60bash",
+        "prevChunkIds": []
+      },
+      "34": {
+        "chunkId": "4824a5",
+        "hash": "cc121042",
+        "encoded": "npm%20install",
+        "prevChunkIds": []
+      },
+      "35": {
+        "chunkId": "4824a5",
+        "hash": "66098634",
+        "encoded": "#%20or",
+        "prevChunkIds": []
+      },
+      "36": {
+        "chunkId": "4824a5",
+        "hash": "63324c75",
+        "encoded": "yarn%20install",
+        "prevChunkIds": []
+      },
+      "37": {
+        "chunkId": "4824a5",
+        "hash": "9cdecf81",
+        "encoded": "#%20or",
+        "prevChunkIds": []
+      },
+      "38": {
+        "chunkId": "4824a5",
+        "hash": "490e45f8",
+        "encoded": "pnpm%20install",
+        "prevChunkIds": []
+      },
+      "39": {
+        "chunkId": "4824a5",
+        "hash": "ee3aeb44",
+        "encoded": "%60%60%60",
+        "prevChunkIds": []
+      },
+      "41": {
+        "chunkId": "4824a5",
+        "hash": "a915dc4e",
+        "encoded": "3.%20**Set%20up%20environment%20variables**",
+        "prevChunkIds": []
+      },
+      "42": {
+        "chunkId": "4824a5",
+        "hash": "37bd9c38",
+        "encoded": "%60%60%60bash",
+        "prevChunkIds": []
+      },
+      "43": {
+        "chunkId": "4824a5",
+        "hash": "c88b5e5a",
+        "encoded": "cp%20.env.local.example%20.env.local",
+        "prevChunkIds": []
+      },
+      "44": {
+        "chunkId": "4824a5",
+        "hash": "32bfda31",
+        "encoded": "%60%60%60",
+        "prevChunkIds": []
+      },
+      "46": {
+        "chunkId": "4824a5",
+        "hash": "d59df68c",
+        "encoded": "Edit%20%60.env.local%60%20and%20add%20your%20email%20service%20credentials.%20See%20%5BEMAIL_SETUP.md%5D(./EMAIL_SETUP.md)%20for%20detailed%20instructions.",
+        "prevChunkIds": []
+      },
+      "48": {
+        "chunkId": "4824a5",
+        "hash": "923677bd",
+        "encoded": "4.%20**Run%20the%20development%20server**",
+        "prevChunkIds": []
+      },
+      "49": {
+        "chunkId": "4824a5",
+        "hash": "81975a11",
+        "encoded": "%60%60%60bash",
+        "prevChunkIds": []
+      },
+      "50": {
+        "chunkId": "4824a5",
+        "hash": "b26bfd22",
+        "encoded": "npm%20run%20dev",
+        "prevChunkIds": []
+      },
+      "51": {
+        "chunkId": "4824a5",
+        "hash": "39aa81a9",
+        "encoded": "#%20or",
+        "prevChunkIds": []
+      },
+      "52": {
+        "chunkId": "4824a5",
+        "hash": "c7d6769b",
+        "encoded": "yarn%20dev",
+        "prevChunkIds": []
+      },
+      "53": {
+        "chunkId": "4824a5",
+        "hash": "f0856ed0",
+        "encoded": "#%20or",
+        "prevChunkIds": []
+      },
+      "54": {
+        "chunkId": "4824a5",
+        "hash": "b8dd97f5",
+        "encoded": "pnpm%20dev",
+        "prevChunkIds": []
+      },
+      "55": {
+        "chunkId": "4824a5",
+        "hash": "40e23bdf",
+        "encoded": "%60%60%60",
+        "prevChunkIds": []
+      },
+      "57": {
+        "chunkId": "4824a5",
+        "hash": "66ac7c44",
+        "encoded": "5.%20**Open%20your%20browser**",
+        "prevChunkIds": []
+      },
+      "59": {
+        "chunkId": "4824a5",
+        "hash": "e5ca9896",
+        "encoded": "Navigate%20to%20%5Bhttp://localhost:3000%5D(http://localhost:3000)",
+        "prevChunkIds": []
+      },
+      "61": {
+        "chunkId": "4824a5",
+        "hash": "104d43ee",
+        "encoded": "##%20%F0%9F%93%A7%20Email%20Setup",
+        "prevChunkIds": []
+      },
+      "63": {
+        "chunkId": "4824a5",
+        "hash": "51e93d7b",
+        "encoded": "The%20contact%20form%20requires%20an%20email%20service%20to%20function.%20We%20support%20multiple%20options:",
+        "prevChunkIds": []
+      },
+      "65": {
+        "chunkId": "4824a5",
+        "hash": "9fe427d7",
+        "encoded": "-%20**SendGrid**%20(Recommended%20for%20beginners%20-%20100%20emails/day%20free)",
+        "prevChunkIds": []
+      },
+      "66": {
+        "chunkId": "4824a5",
+        "hash": "3a2a2dd2",
+        "encoded": "-%20**Resend**%20(Modern%20alternative%20-%203,000%20emails/month%20free)",
+        "prevChunkIds": []
+      },
+      "67": {
+        "chunkId": "4824a5",
+        "hash": "9290f659",
+        "encoded": "-%20**Nodemailer%20with%20Gmail**%20(Use%20your%20Gmail%20account)",
+        "prevChunkIds": []
+      },
+      "68": {
+        "chunkId": "4824a5",
+        "hash": "8257be3d",
+        "encoded": "-%20**AWS%20SES**%20(For%20production%20use)",
+        "prevChunkIds": []
+      },
+      "70": {
+        "chunkId": "4824a5",
+        "hash": "49b9d47c",
+        "encoded": "**See%20%5BEMAIL_SETUP.md%5D(./EMAIL_SETUP.md)%20for%20complete%20setup%20instructions.**",
+        "prevChunkIds": []
+      },
+      "72": {
+        "chunkId": "4824a5",
+        "hash": "11b861a0",
+        "encoded": "###%20Quick%20Start%20with%20SendGrid",
+        "prevChunkIds": []
+      },
+      "74": {
+        "chunkId": "4824a5",
+        "hash": "d1535c00",
+        "encoded": "1.%20Sign%20up%20at%20%5Bsendgrid.com%5D(https://sendgrid.com)",
+        "prevChunkIds": []
+      },
+      "75": {
+        "chunkId": "4824a5",
+        "hash": "09295818",
+        "encoded": "2.%20Get%20your%20API%20key",
+        "prevChunkIds": []
+      },
+      "76": {
+        "chunkId": "4824a5",
+        "hash": "ed787618",
+        "encoded": "3.%20Install%20the%20package:",
+        "prevChunkIds": []
+      },
+      "77": {
+        "chunkId": "4824a5",
+        "hash": "7f0222be",
+        "encoded": "%60%60%60bash",
+        "prevChunkIds": []
+      },
+      "78": {
+        "chunkId": "4824a5",
+        "hash": "28a566c7",
+        "encoded": "npm%20install%20@sendgrid/mail",
+        "prevChunkIds": []
+      },
+      "79": {
+        "chunkId": "4824a5",
+        "hash": "3b0706cd",
+        "encoded": "%60%60%60",
+        "prevChunkIds": []
+      },
+      "80": {
+        "chunkId": "4824a5",
+        "hash": "ae562bf1",
+        "encoded": "4.%20Add%20to%20%60.env.local%60:",
+        "prevChunkIds": []
+      },
+      "81": {
+        "chunkId": "4824a5",
+        "hash": "585c46df",
+        "encoded": "%60%60%60env",
+        "prevChunkIds": []
+      },
+      "82": {
+        "chunkId": "4824a5",
+        "hash": "dee48922",
+        "encoded": "SENDGRID_API_KEY=your_api_key",
+        "prevChunkIds": []
+      },
+      "83": {
+        "chunkId": "4824a5",
+        "hash": "9138f52f",
+        "encoded": "CONTACT_EMAIL=your-email@example.com",
+        "prevChunkIds": []
+      },
+      "84": {
+        "chunkId": "4824a5",
+        "hash": "f696310b",
+        "encoded": "VERIFIED_SENDER_EMAIL=verified@example.com",
+        "prevChunkIds": []
+      },
+      "85": {
+        "chunkId": "4824a5",
+        "hash": "2e72b4ad",
+        "encoded": "%60%60%60",
+        "prevChunkIds": []
+      },
+      "86": {
+        "chunkId": "4824a5",
+        "hash": "b059a7e9",
+        "encoded": "5.%20Update%20%60/app/api/contact/route.ts%60%20with%20SendGrid%20code%20(see%20EMAIL_SETUP.md)",
+        "prevChunkIds": []
+      },
+      "88": {
+        "chunkId": "4824a5",
+        "hash": "b37b4954",
+        "encoded": "##%20%F0%9F%93%81%20Project%20Structure",
+        "prevChunkIds": []
+      },
+      "90": {
+        "chunkId": "4824a5",
+        "hash": "772559c5",
+        "encoded": "%60%60%60",
+        "prevChunkIds": []
+      },
+      "91": {
+        "chunkId": "4824a5",
+        "hash": "a9c2ade7",
+        "encoded": "portfolio-website/",
+        "prevChunkIds": []
+      },
+      "92": {
+        "chunkId": "4824a5",
+        "hash": "333839ba",
+        "encoded": "%E2%94%9C%E2%94%80%E2%94%80%20app/",
+        "prevChunkIds": []
+      },
+      "93": {
+        "chunkId": "4824a5",
+        "hash": "bc4f03bb",
+        "encoded": "%E2%94%82%20%20%20%E2%94%9C%E2%94%80%E2%94%80%20api/",
+        "prevChunkIds": []
+      },
+      "94": {
+        "chunkId": "4824a5",
+        "hash": "99eab529",
+        "encoded": "%E2%94%82%20%20%20%E2%94%82%20%20%20%E2%94%94%E2%94%80%E2%94%80%20contact/",
+        "prevChunkIds": []
+      },
+      "95": {
+        "chunkId": "4824a5",
+        "hash": "db6cfdfa",
+        "encoded": "%E2%94%82%20%20%20%E2%94%82%20%20%20%20%20%20%20%E2%94%94%E2%94%80%E2%94%80%20route.ts%20%20%20%20%20%20%20%20%20%20#%20Contact%20form%20API%20endpoint",
+        "prevChunkIds": []
+      },
+      "96": {
+        "chunkId": "4824a5",
+        "hash": "6db83600",
+        "encoded": "%E2%94%82%20%20%20%E2%94%9C%E2%94%80%E2%94%80%20components/",
+        "prevChunkIds": []
+      },
+      "97": {
+        "chunkId": "4824a5",
+        "hash": "44fc0f7e",
+        "encoded": "%E2%94%82%20%20%20%E2%94%82%20%20%20%E2%94%94%E2%94%80%E2%94%80%20ContactForm.tsx%20%20%20%20%20%20%20#%20Contact%20form%20component",
+        "prevChunkIds": []
+      },
+      "98": {
+        "chunkId": "4824a5",
+        "hash": "18a2c566",
+        "encoded": "%E2%94%82%20%20%20%E2%94%9C%E2%94%80%E2%94%80%20globals.css%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20#%20Global%20styles",
+        "prevChunkIds": []
+      },
+      "99": {
+        "chunkId": "4824a5",
+        "hash": "6f13d5ad",
+        "encoded": "%E2%94%82%20%20%20%E2%94%9C%E2%94%80%E2%94%80%20layout.tsx%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20#%20Root%20layout",
+        "prevChunkIds": []
+      },
+      "100": {
+        "chunkId": "4824a5",
+        "hash": "fe0a7e25",
+        "encoded": "%E2%94%82%20%20%20%E2%94%94%E2%94%80%E2%94%80%20page.tsx%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20#%20Homepage%20with%20all%20sections",
+        "prevChunkIds": []
+      },
+      "101": {
+        "chunkId": "4824a5",
+        "hash": "90274e66",
+        "encoded": "%E2%94%9C%E2%94%80%E2%94%80%20public/%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20#%20Static%20assets",
+        "prevChunkIds": []
+      },
+      "102": {
+        "chunkId": "4824a5",
+        "hash": "6e40868f",
+        "encoded": "%E2%94%9C%E2%94%80%E2%94%80%20.env.local.example%20%20%20%20%20%20%20%20%20%20%20%20#%20Environment%20variables%20template",
+        "prevChunkIds": []
+      },
+      "103": {
+        "chunkId": "4824a5",
+        "hash": "61fa443d",
+        "encoded": "%E2%94%9C%E2%94%80%E2%94%80%20EMAIL_SETUP.md%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20#%20Email%20configuration%20guide",
+        "prevChunkIds": []
+      },
+      "104": {
+        "chunkId": "4824a5",
+        "hash": "8646e3c1",
+        "encoded": "%E2%94%9C%E2%94%80%E2%94%80%20package.json",
+        "prevChunkIds": []
+      },
+      "105": {
+        "chunkId": "4824a5",
+        "hash": "167d0b72",
+        "encoded": "%E2%94%9C%E2%94%80%E2%94%80%20tsconfig.json",
+        "prevChunkIds": []
+      },
+      "106": {
+        "chunkId": "4824a5",
+        "hash": "1f9e07fa",
+        "encoded": "%E2%94%94%E2%94%80%E2%94%80%20README.md",
+        "prevChunkIds": []
+      },
+      "107": {
+        "chunkId": "4824a5",
+        "hash": "9bf4a2a0",
+        "encoded": "%60%60%60",
+        "prevChunkIds": []
+      },
+      "109": {
+        "chunkId": "4824a5",
+        "hash": "be32279b",
+        "encoded": "##%20%F0%9F%8E%A8%20Customization",
+        "prevChunkIds": []
+      },
+      "111": {
+        "chunkId": "4824a5",
+        "hash": "9785226e",
+        "encoded": "###%20Update%20Portfolio%20Content",
+        "prevChunkIds": []
+      },
+      "113": {
+        "chunkId": "4824a5",
+        "hash": "c583fad3",
+        "encoded": "Edit%20%60/app/page.tsx%60%20to%20customize:",
+        "prevChunkIds": []
+      },
+      "115": {
+        "chunkId": "4824a5",
+        "hash": "345a96d3",
+        "encoded": "-%20**Hero%20Section**%20-%20Your%20name%20and%20title",
+        "prevChunkIds": []
+      },
+      "116": {
+        "chunkId": "4824a5",
+        "hash": "5bc89c8b",
+        "encoded": "-%20**About%20Section**%20-%20Your%20bio%20and%20description",
+        "prevChunkIds": []
+      },
+      "117": {
+        "chunkId": "4824a5",
+        "hash": "95d40e62",
+        "encoded": "-%20**Skills%20Section**%20-%20Your%20technical%20skills",
+        "prevChunkIds": []
+      },
+      "118": {
+        "chunkId": "4824a5",
+        "hash": "03d8628c",
+        "encoded": "-%20**Projects%20Section**%20-%20Your%20featured%20projects",
+        "prevChunkIds": []
+      },
+      "120": {
+        "chunkId": "4824a5",
+        "hash": "9716cdae",
+        "encoded": "-%20**Contact%20Section**%20-%20Contact%20form%20and%20message",
+        "prevChunkIds": []
+      },
+      "123": {
+        "chunkId": "4824a5",
+        "hash": "9efddc81",
+        "encoded": "###%20Styling",
+        "prevChunkIds": []
+      },
+      "126": {
+        "chunkId": "4824a5",
+        "hash": "0982ad30",
+        "encoded": "The%20project%20uses%20Tailwind%20CSS%204.%20Customize:",
+        "prevChunkIds": []
+      },
+      "129": {
+        "chunkId": "4824a5",
+        "hash": "c34fb919",
+        "encoded": "-%20**Colors**%20-%20Edit%20%60/app/globals.css%60%20CSS%20variables",
+        "prevChunkIds": []
+      },
+      "130": {
+        "chunkId": "4824a5",
+        "hash": "ec0e10ad",
+        "encoded": "-%20**Components**%20-%20Modify%20Tailwind%20classes%20in%20components",
+        "prevChunkIds": []
+      },
+      "131": {
+        "chunkId": "4824a5",
+        "hash": "11b7a14e",
+        "encoded": "-%20**Theme**%20-%20Update%20the%20%60@theme%60%20section%20in%20%60globals.css%60",
+        "prevChunkIds": []
+      },
+      "133": {
+        "chunkId": "4824a5",
+        "hash": "a0f68a9e",
+        "encoded": "###%20Add%20Your%20Projects",
+        "prevChunkIds": []
+      },
+      "136": {
+        "chunkId": "4824a5",
+        "hash": "121f786d",
+        "encoded": "In%20%60/app/page.tsx%60,%20update%20the%20projects%20array:",
+        "prevChunkIds": []
+      },
+      "140": {
+        "chunkId": "4824a5",
+        "hash": "09f0e87b",
+        "encoded": "%60%60%60typescript",
+        "prevChunkIds": []
+      },
+      "141": {
+        "chunkId": "4824a5",
+        "hash": "6e0a595b",
+        "encoded": "const%20projects%20=%20%5B",
+        "prevChunkIds": []
+      },
+      "143": {
+        "chunkId": "4824a5",
+        "hash": "15a0ec37",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "144": {
+        "chunkId": "4824a5",
+        "hash": "ca565360",
+        "encoded": "title:%20'Your%20Project%20Name',",
+        "prevChunkIds": []
+      },
+      "145": {
+        "chunkId": "4824a5",
+        "hash": "bc44ed8f",
+        "encoded": "description:%20'Project%20description',",
+        "prevChunkIds": []
+      },
+      "146": {
+        "chunkId": "4824a5",
+        "hash": "61741527",
+        "encoded": "tech:%20%5B'Tech1',%20'Tech2',%20'Tech3'%5D",
+        "prevChunkIds": []
+      },
+      "148": {
+        "chunkId": "4824a5",
+        "hash": "c798d0c8",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "149": {
+        "chunkId": "4824a5",
+        "hash": "e8857027",
+        "encoded": "//%20Add%20more%20projects...",
+        "prevChunkIds": []
+      },
+      "151": {
+        "chunkId": "4824a5",
+        "hash": "fb0a84b2",
+        "encoded": "%5D;",
+        "prevChunkIds": []
+      },
+      "152": {
+        "chunkId": "4824a5",
+        "hash": "11e59bee",
+        "encoded": "%60%60%60",
+        "prevChunkIds": []
+      },
+      "155": {
+        "chunkId": "4824a5",
+        "hash": "4c1af925",
+        "encoded": "##%20%F0%9F%9B%A1%EF%B8%8F%20Security%20Features",
+        "prevChunkIds": []
+      },
+      "157": {
+        "chunkId": "4824a5",
+        "hash": "e4d6f65c",
+        "encoded": "-%20%E2%9C%85%20Input%20sanitization%20to%20prevent%20XSS%20attacks",
+        "prevChunkIds": []
+      },
+      "158": {
+        "chunkId": "4824a5",
+        "hash": "8d9753a7",
+        "encoded": "-%20%E2%9C%85%20Server-side%20validation",
+        "prevChunkIds": []
+      },
+      "159": {
+        "chunkId": "4824a5",
+        "hash": "3f41e592",
+        "encoded": "-%20%E2%9C%85%20Environment%20variables%20for%20sensitive%20data",
+        "prevChunkIds": []
+      },
+      "160": {
+        "chunkId": "4824a5",
+        "hash": "2621ac5a",
+        "encoded": "-%20%E2%9C%85%20Rate%20limiting%20ready%20(see%20EMAIL_SETUP.md)",
+        "prevChunkIds": []
+      },
+      "161": {
+        "chunkId": "4824a5",
+        "hash": "dc301fb8",
+        "encoded": "-%20%E2%9C%85%20Secure%20API%20routes",
+        "prevChunkIds": []
+      },
+      "162": {
+        "chunkId": "4824a5",
+        "hash": "dc56f4d6",
+        "encoded": "-%20%E2%9C%85%20No%20sensitive%20data%20in%20client-side%20code",
+        "prevChunkIds": []
+      },
+      "164": {
+        "chunkId": "4824a5",
+        "hash": "b112c85a",
+        "encoded": "##%20%E2%99%BF%20Accessibility",
+        "prevChunkIds": []
+      },
+      "166": {
+        "chunkId": "4824a5",
+        "hash": "a6a512ee",
+        "encoded": "-%20%E2%9C%85%20Semantic%20HTML",
+        "prevChunkIds": []
+      },
+      "167": {
+        "chunkId": "4824a5",
+        "hash": "d6ee63ac",
+        "encoded": "-%20%E2%9C%85%20ARIA%20labels%20and%20roles",
+        "prevChunkIds": []
+      },
+      "168": {
+        "chunkId": "4824a5",
+        "hash": "6690f4ea",
+        "encoded": "-%20%E2%9C%85%20Keyboard%20navigation%20support",
+        "prevChunkIds": []
+      },
+      "169": {
+        "chunkId": "4824a5",
+        "hash": "56c7b0cb",
+        "encoded": "-%20%E2%9C%85%20Screen%20reader%20friendly",
+        "prevChunkIds": []
+      },
+      "170": {
+        "chunkId": "4824a5",
+        "hash": "d339c4e8",
+        "encoded": "-%20%E2%9C%85%20Focus%20management",
+        "prevChunkIds": []
+      },
+      "171": {
+        "chunkId": "4824a5",
+        "hash": "efb36cc1",
+        "encoded": "-%20%E2%9C%85%20Error%20announcements",
+        "prevChunkIds": []
+      },
+      "173": {
+        "chunkId": "4824a5",
+        "hash": "df271cbd",
+        "encoded": "##%20%F0%9F%93%B1%20Responsive%20Design",
+        "prevChunkIds": []
+      },
+      "175": {
+        "chunkId": "4824a5",
+        "hash": "78cd603d",
+        "encoded": "The%20portfolio%20is%20fully%20responsive%20with%20breakpoints:",
+        "prevChunkIds": []
+      },
+      "177": {
+        "chunkId": "4824a5",
+        "hash": "40cf9062",
+        "encoded": "-%20**Mobile**:%20%3C%20640px",
+        "prevChunkIds": []
+      },
+      "178": {
+        "chunkId": "4824a5",
+        "hash": "c55b21f1",
+        "encoded": "-%20**Tablet**:%20640px%20-%201024px",
+        "prevChunkIds": []
+      },
+      "179": {
+        "chunkId": "4824a5",
+        "hash": "94dbeaf7",
+        "encoded": "-%20**Desktop**:%20%3E%201024px",
+        "prevChunkIds": []
+      },
+      "181": {
+        "chunkId": "4824a5",
+        "hash": "d9650190",
+        "encoded": "All%20sections%20adapt%20to%20different%20screen%20sizes%20with%20mobile-first%20approach.",
+        "prevChunkIds": []
+      },
+      "183": {
+        "chunkId": "4824a5",
+        "hash": "8a1e9a93",
+        "encoded": "##%20%F0%9F%A7%AA%20Testing%20the%20Contact%20Form",
+        "prevChunkIds": []
+      },
+      "185": {
+        "chunkId": "4824a5",
+        "hash": "837f9154",
+        "encoded": "1.%20Start%20the%20dev%20server:%20%60npm%20run%20dev%60",
+        "prevChunkIds": []
+      },
+      "186": {
+        "chunkId": "4824a5",
+        "hash": "973643db",
+        "encoded": "2.%20Navigate%20to%20the%20contact%20section",
+        "prevChunkIds": []
+      },
+      "187": {
+        "chunkId": "4824a5",
+        "hash": "adc9268a",
+        "encoded": "3.%20Fill%20out%20the%20form%20with%20test%20data",
+        "prevChunkIds": []
+      },
+      "188": {
+        "chunkId": "4824a5",
+        "hash": "a8318d05",
+        "encoded": "4.%20Submit%20and%20check:",
+        "prevChunkIds": []
+      },
+      "189": {
+        "chunkId": "4824a5",
+        "hash": "98497673",
+        "encoded": "-%20Browser%20console%20for%20client-side%20logs",
+        "prevChunkIds": []
+      },
+      "190": {
+        "chunkId": "4824a5",
+        "hash": "4f4cb902",
+        "encoded": "-%20Terminal%20for%20server-side%20logs",
+        "prevChunkIds": []
+      },
+      "191": {
+        "chunkId": "4824a5",
+        "hash": "38159058",
+        "encoded": "-%20Your%20email%20inbox%20for%20the%20message",
+        "prevChunkIds": []
+      },
+      "193": {
+        "chunkId": "4824a5",
+        "hash": "f5855930",
+        "encoded": "##%20%F0%9F%9A%80%20Deployment",
+        "prevChunkIds": []
+      },
+      "195": {
+        "chunkId": "4824a5",
+        "hash": "4d599fbf",
+        "encoded": "###%20Deploy%20to%20Vercel%20(Recommended)",
+        "prevChunkIds": []
+      },
+      "197": {
+        "chunkId": "4824a5",
+        "hash": "41295c61",
+        "encoded": "1.%20Push%20your%20code%20to%20GitHub",
+        "prevChunkIds": []
+      },
+      "198": {
+        "chunkId": "4824a5",
+        "hash": "dc4815c9",
+        "encoded": "2.%20Go%20to%20%5Bvercel.com%5D(https://vercel.com)",
+        "prevChunkIds": []
+      },
+      "199": {
+        "chunkId": "4824a5",
+        "hash": "572b7c00",
+        "encoded": "3.%20Import%20your%20repository",
+        "prevChunkIds": []
+      },
+      "200": {
+        "chunkId": "4824a5",
+        "hash": "9a319190",
+        "encoded": "4.%20Add%20environment%20variables%20in%20Vercel%20dashboard",
+        "prevChunkIds": []
+      },
+      "201": {
+        "chunkId": "4824a5",
+        "hash": "d0c398e9",
+        "encoded": "5.%20Deploy!",
+        "prevChunkIds": []
+      },
+      "203": {
+        "chunkId": "4824a5",
+        "hash": "8ac507f8",
+        "encoded": "###%20Environment%20Variables%20for%20Production",
+        "prevChunkIds": []
+      },
+      "205": {
+        "chunkId": "4824a5",
+        "hash": "b70aadf4",
+        "encoded": "In%20your%20Vercel/Netlify%20dashboard,%20add:",
+        "prevChunkIds": []
+      },
+      "207": {
+        "chunkId": "4824a5",
+        "hash": "de914e86",
+        "encoded": "-%20%60SENDGRID_API_KEY%60%20(or%20your%20chosen%20email%20service%20key)",
+        "prevChunkIds": []
+      },
+      "208": {
+        "chunkId": "4824a5",
+        "hash": "72c3e37e",
+        "encoded": "-%20%60CONTACT_EMAIL%60",
+        "prevChunkIds": []
+      },
+      "209": {
+        "chunkId": "4824a5",
+        "hash": "631f8280",
+        "encoded": "-%20%60VERIFIED_SENDER_EMAIL%60",
+        "prevChunkIds": []
+      },
+      "211": {
+        "chunkId": "4824a5",
+        "hash": "cb4ffd07",
+        "encoded": "##%20%F0%9F%93%9A%20Learn%20More",
+        "prevChunkIds": []
+      },
+      "213": {
+        "chunkId": "4824a5",
+        "hash": "b93076bf",
+        "encoded": "###%20Next.js%20Resources",
+        "prevChunkIds": []
+      },
+      "215": {
+        "chunkId": "4824a5",
+        "hash": "a1a48e47",
+        "encoded": "-%20%5BNext.js%20Documentation%5D(https://nextjs.org/docs)",
+        "prevChunkIds": []
+      },
+      "216": {
+        "chunkId": "4824a5",
+        "hash": "92937ef1",
+        "encoded": "-%20%5BLearn%20Next.js%5D(https://nextjs.org/learn)",
+        "prevChunkIds": []
+      },
+      "217": {
+        "chunkId": "4824a5",
+        "hash": "43d3285c",
+        "encoded": "-%20%5BNext.js%20GitHub%5D(https://github.com/vercel/next.js)",
+        "prevChunkIds": []
+      },
+      "219": {
+        "chunkId": "4824a5",
+        "hash": "fd928615",
+        "encoded": "###%20Tailwind%20CSS",
+        "prevChunkIds": []
+      },
+      "221": {
+        "chunkId": "4824a5",
+        "hash": "51269f75",
+        "encoded": "-%20%5BTailwind%20CSS%20Documentation%5D(https://tailwindcss.com/docs)",
+        "prevChunkIds": []
+      },
+      "222": {
+        "chunkId": "4824a5",
+        "hash": "e630f6fe",
+        "encoded": "-%20%5BTailwind%20CSS%20v4%20Beta%5D(https://tailwindcss.com/blog/tailwindcss-v4-beta)",
+        "prevChunkIds": []
+      },
+      "224": {
+        "chunkId": "4824a5",
+        "hash": "c8618d5c",
+        "encoded": "###%20TypeScript",
+        "prevChunkIds": []
+      },
+      "226": {
+        "chunkId": "4824a5",
+        "hash": "299e11d1",
+        "encoded": "-%20%5BTypeScript%20Documentation%5D(https://www.typescriptlang.org/docs)",
+        "prevChunkIds": []
+      },
+      "227": {
+        "chunkId": "4824a5",
+        "hash": "97c1c2f8",
+        "encoded": "-%20%5BReact%20TypeScript%20Cheatsheet%5D(https://react-typescript-cheatsheet.netlify.app)",
+        "prevChunkIds": []
+      },
+      "229": {
+        "chunkId": "4824a5",
+        "hash": "ea81d571",
+        "encoded": "##%20%F0%9F%A4%9D%20Contributing",
+        "prevChunkIds": []
+      },
+      "231": {
+        "chunkId": "4824a5",
+        "hash": "27160670",
+        "encoded": "Contributions%20are%20welcome!%20Please%20feel%20free%20to%20submit%20a%20Pull%20Request.",
+        "prevChunkIds": []
+      },
+      "233": {
+        "chunkId": "4824a5",
+        "hash": "bc8421b4",
+        "encoded": "##%20%F0%9F%93%9D%20License",
+        "prevChunkIds": []
+      },
+      "235": {
+        "chunkId": "4824a5",
+        "hash": "67503b7f",
+        "encoded": "This%20project%20is%20open%20source%20and%20available%20under%20the%20%5BMIT%20License%5D(LICENSE).",
+        "prevChunkIds": []
+      },
+      "237": {
+        "chunkId": "4824a5",
+        "hash": "d086de64",
+        "encoded": "##%20%F0%9F%86%98%20Troubleshooting",
+        "prevChunkIds": []
+      },
+      "239": {
+        "chunkId": "4824a5",
+        "hash": "29347d93",
+        "encoded": "###%20Contact%20form%20not%20sending%20emails?",
+        "prevChunkIds": []
+      },
+      "241": {
+        "chunkId": "4824a5",
+        "hash": "90faa895",
+        "encoded": "1.%20Check%20%60.env.local%60%20exists%20and%20has%20correct%20values",
+        "prevChunkIds": []
+      },
+      "242": {
+        "chunkId": "4824a5",
+        "hash": "b97094e2",
+        "encoded": "2.%20Restart%20dev%20server%20after%20changing%20%60.env.local%60",
+        "prevChunkIds": []
+      },
+      "243": {
+        "chunkId": "4824a5",
+        "hash": "a5f1dd9f",
+        "encoded": "3.%20Verify%20API%20key%20is%20valid",
+        "prevChunkIds": []
+      },
+      "244": {
+        "chunkId": "4824a5",
+        "hash": "97df40e7",
+        "encoded": "4.%20Check%20email%20service%20dashboard%20for%20errors",
+        "prevChunkIds": []
+      },
+      "245": {
+        "chunkId": "4824a5",
+        "hash": "b0e706f8",
+        "encoded": "5.%20See%20%5BEMAIL_SETUP.md%5D(./EMAIL_SETUP.md)%20for%20detailed%20troubleshooting",
+        "prevChunkIds": []
+      },
+      "247": {
+        "chunkId": "4824a5",
+        "hash": "164e0c63",
+        "encoded": "###%20Build%20errors?",
+        "prevChunkIds": []
+      },
+      "249": {
+        "chunkId": "4824a5",
+        "hash": "af93a492",
+        "encoded": "1.%20Delete%20%60.next%60%20folder%20and%20%60node_modules%60",
+        "prevChunkIds": []
+      },
+      "250": {
+        "chunkId": "4824a5",
+        "hash": "476e1da8",
+        "encoded": "2.%20Run%20%60npm%20install%60%20again",
+        "prevChunkIds": []
+      },
+      "251": {
+        "chunkId": "4824a5",
+        "hash": "648f5e6f",
+        "encoded": "3.%20Run%20%60npm%20run%20build%60",
+        "prevChunkIds": []
+      },
+      "253": {
+        "chunkId": "4824a5",
+        "hash": "641cd3d9",
+        "encoded": "###%20Styling%20issues?",
+        "prevChunkIds": []
+      },
+      "255": {
+        "chunkId": "4824a5",
+        "hash": "2688ab3d",
+        "encoded": "1.%20Make%20sure%20Tailwind%20CSS%20is%20properly%20configured",
+        "prevChunkIds": []
+      },
+      "256": {
+        "chunkId": "4824a5",
+        "hash": "ad5cbe5c",
+        "encoded": "2.%20Check%20%60postcss.config.mjs%60%20exists",
+        "prevChunkIds": []
+      },
+      "257": {
+        "chunkId": "4824a5",
+        "hash": "70883cea",
+        "encoded": "3.%20Verify%20%60globals.css%60%20is%20imported%20in%20%60layout.tsx%60",
+        "prevChunkIds": []
+      },
+      "259": {
+        "chunkId": "4824a5",
+        "hash": "02b270d3",
+        "encoded": "##%20%F0%9F%93%9E%20Support",
+        "prevChunkIds": []
+      },
+      "261": {
+        "chunkId": "4824a5",
+        "hash": "c700ba74",
+        "encoded": "If%20you%20have%20questions%20or%20need%20help:",
+        "prevChunkIds": []
+      },
+      "263": {
+        "chunkId": "4824a5",
+        "hash": "c5ceb81e",
+        "encoded": "1.%20Check%20%5BEMAIL_SETUP.md%5D(./EMAIL_SETUP.md)%20for%20email%20configuration",
+        "prevChunkIds": []
+      },
+      "264": {
+        "chunkId": "4824a5",
+        "hash": "37932513",
+        "encoded": "2.%20Review%20%5BNext.js%20Documentation%5D(https://nextjs.org/docs)",
+        "prevChunkIds": []
+      },
+      "265": {
+        "chunkId": "4824a5",
+        "hash": "5350e99f",
+        "encoded": "3.%20Open%20an%20issue%20on%20GitHub",
+        "prevChunkIds": []
+      },
+      "267": {
+        "chunkId": "4824a5",
+        "hash": "0115daf5",
+        "encoded": "---",
+        "prevChunkIds": []
+      },
+      "269": {
+        "chunkId": "4824a5",
+        "hash": "72e763fb",
+        "encoded": "Built%20with%20%E2%9D%A4%EF%B8%8F%20using%20Next.js,%20TypeScript,%20and%20Tailwind%20CSS",
+        "prevChunkIds": []
+      }
+    }
+  }
+}

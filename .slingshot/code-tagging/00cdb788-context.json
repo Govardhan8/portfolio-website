@@ -1,0 +1,49 @@
+{
+  "filename": "Footer.tsx",
+  "path": "components/Footer.tsx",
+  "version": "1.1",
+  "files": {
+    "cdd92a59": {
+      "value": [
+        {
+          "programming_language": "TypeScript",
+          "fileName": "page.tsx",
+          "relativeFilePath": "app/page.tsx",
+          "startLine": [
+            1
+          ],
+          "endLine": [
+            137
+          ]
+        }
+      ]
+    },
+    "8f910faa": {
+      "value": [
+        {
+          "programming_language": "TypeScript",
+          "fileName": "HeroSection.tsx",
+          "relativeFilePath": "components/HeroSection.tsx",
+          "startLine": [
+            1
+          ],
+          "endLine": [
+            38
+          ]
+        }
+      ]
+    }
+  },
+  "promptMessage": {
+    "5ec6c635": {
+      "value": "can split the code in this file per section into different components"
+    },
+    "10785a02": {
+      "value": "can you migrate from tailwind to scss/sass it looks to clumsy to edit later, start with footer.tsx for now"
+    }
+  },
+  "localPrompts": {},
+  "remotePrompts": {},
+  "figma": {},
+  "jira": {}
+}

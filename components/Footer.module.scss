@@ -1,0 +1,21 @@
+.footer {
+  padding: 2rem 1rem;
+  background-color: #0f172a; // Deep midnight blue
+  @media (min-width: 1024px) {
+    padding: 3rem 2rem;
+  }
+}
+
+.container {
+  max-width: 72rem;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.text {
+  font-size: 0.875rem;
+  color: #93c5fd; // Winter blue
+  @media (min-width: 640px) {
+    font-size: 1rem;
+  }
+}

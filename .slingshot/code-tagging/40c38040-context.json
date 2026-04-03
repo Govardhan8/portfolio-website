@@ -1,0 +1,103 @@
+{
+  "filename": "AnimatedVines.tsx",
+  "path": "components/AnimatedVines.tsx",
+  "version": "1.1",
+  "files": {
+    "ec6f0727": {
+      "value": [
+        {
+          "programming_language": "TypeScript",
+          "fileName": "HeroSection.tsx",
+          "relativeFilePath": "components/HeroSection.tsx",
+          "startLine": [
+            1
+          ],
+          "endLine": [
+            43
+          ]
+        }
+      ]
+    },
+    "846cb77f": {
+      "value": [
+        {
+          "programming_language": "TypeScript",
+          "fileName": "AnimatedVines.tsx",
+          "relativeFilePath": "components/AnimatedVines.tsx",
+          "startLine": [
+            1
+          ],
+          "endLine": [
+            129
+          ]
+        }
+      ]
+    },
+    "3b0b2689": {
+      "value": [
+        {
+          "programming_language": "TypeScript",
+          "fileName": "SocialLinks.tsx",
+          "relativeFilePath": "components/SocialLinks.tsx",
+          "startLine": [
+            1
+          ],
+          "endLine": [
+            33
+          ]
+        }
+      ]
+    },
+    "8f910faa": {
+      "value": [
+        {
+          "programming_language": "TypeScript",
+          "fileName": "HeroSection.tsx",
+          "relativeFilePath": "components/HeroSection.tsx",
+          "startLine": [
+            1
+          ],
+          "endLine": [
+            38
+          ]
+        }
+      ]
+    },
+    "13d1b537": {
+      "value": [
+        {
+          "programming_language": "Sass",
+          "fileName": "page.module.scss",
+          "relativeFilePath": "app/page.module.scss",
+          "startLine": [
+            1
+          ],
+          "endLine": [
+            48
+          ]
+        }
+      ]
+    }
+  },
+  "promptMessage": {
+    "99de5aa6": {
+      "value": "can you use some animation library for animation this isn't working with the animated vines and move that part into a different component so we can use here"
+    },
+    "b5450920": {
+      "value": "i can see two vines now from left to right till my name start, can you make it go till the right end and maybe like 4-5 vines instead of 2"
+    },
+    "f70ae872": {
+      "value": "sociallink/s both files need to be migrated and formfield, animatedvines too"
+    },
+    "6c9dbbfb": {
+      "value": "can you migrate the AnimatedVines into falling snow crystals theme instead of vines, just start with hero section and animated vines part only touch the sass since we dont have anything css in tsx files, convert into winter theme"
+    },
+    "32032a64": {
+      "value": "A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:\n- A server/client branch `if (typeof window !== 'undefined')`.\n- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.\n- Date formatting in a user's locale which doesn't match the server.\n- External changing data without sending a snapshot of it along with the HTML.\n- Invalid HTML tag"
+    }
+  },
+  "localPrompts": {},
+  "remotePrompts": {},
+  "figma": {},
+  "jira": {}
+}

@@ -1,0 +1,334 @@
+{
+  "components/FormField.module.scss": {
+    "filename": "FormField.module.scss",
+    "path": "components/FormField.module.scss",
+    "version": "1.2",
+    "contextFile": null,
+    "chunks": {
+      "740307": {
+        "user": "Govardhan N",
+        "model": "claude-sonnet-4-5@20250929",
+        "timestamp": 1775219090,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.3.1",
+        "source": "agent",
+        "type": "agentEditTool",
+        "extraContext": {
+          "promptMessage": "f92784c7",
+          "files": "32a5ef99"
+        },
+        "hash": "f8714fbc",
+        "messageId": "system_5095f0a0-2f57-11f1-8aa4-3548ffd01d1d",
+        "codeBlockId": null,
+        "isActive": true
+      },
+      "cdcf15": {
+        "user": "Govardhan N",
+        "model": "claude-sonnet-4-5@20250929",
+        "timestamp": 1775217431,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.3.1",
+        "source": "agent",
+        "type": "agentWriteTool",
+        "extraContext": {
+          "promptMessage": "f70ae872",
+          "files": "3b0b2689"
+        },
+        "hash": "ad010ea1",
+        "messageId": "system_b6fd2330-2f53-11f1-8aa4-3548ffd01d1d",
+        "codeBlockId": null,
+        "isActive": false
+      },
+      "b27aec": {
+        "user": "Govardhan N",
+        "model": "claude-sonnet-4-5@20250929",
+        "timestamp": 1775224704,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.3.1",
+        "source": "agent",
+        "type": "agentEditTool",
+        "extraContext": {
+          "promptMessage": "8fe52645",
+          "files": "d4506731"
+        },
+        "hash": "2d5c6508",
+        "messageId": "system_297b60f0-2f65-11f1-8aa4-3548ffd01d1d",
+        "codeBlockId": null,
+        "isActive": true
+      }
+    },
+    "lines": {
+      "0": {
+        "chunkId": "740307",
+        "hash": "1fca29fa",
+        "encoded": ".formField%20%7B",
+        "prevChunkIds": [
+          "740307"
+        ]
+      },
+      "1": {
+        "chunkId": "740307",
+        "hash": "4edf395f",
+        "encoded": "margin-bottom:%201rem;",
+        "prevChunkIds": [
+          "740307"
+        ]
+      },
+      "2": {
+        "chunkId": "740307",
+        "hash": "f070220d",
+        "encoded": "%7D",
+        "prevChunkIds": [
+          "740307"
+        ]
+      },
+      "4": {
+        "chunkId": "740307",
+        "hash": "afd9d29f",
+        "encoded": ".label%20%7B",
+        "prevChunkIds": [
+          "740307"
+        ]
+      },
+      "5": {
+        "chunkId": "740307",
+        "hash": "9beb27c8",
+        "encoded": "display:%20block;",
+        "prevChunkIds": [
+          "740307"
+        ]
+      },
+      "6": {
+        "chunkId": "740307",
+        "hash": "b133e3f2",
+        "encoded": "font-size:%200.875rem;",
+        "prevChunkIds": [
+          "740307"
+        ]
+      },
+      "7": {
+        "chunkId": "740307",
+        "hash": "f0f227d6",
+        "encoded": "font-weight:%20600;",
+        "prevChunkIds": [
+          "740307"
+        ]
+      },
+      "8": {
+        "chunkId": "740307",
+        "hash": "84b94e15",
+        "encoded": "color:%20#93c5fd;%20//%20Winter%20blue",
+        "prevChunkIds": [
+          "740307"
+        ]
+      },
+      "9": {
+        "chunkId": "740307",
+        "hash": "327b900c",
+        "encoded": "margin-bottom:%200.5rem;",
+        "prevChunkIds": [
+          "740307"
+        ]
+      },
+      "10": {
+        "chunkId": "740307",
+        "hash": "c2f1edd6",
+        "encoded": "%7D",
+        "prevChunkIds": [
+          "740307"
+        ]
+      },
+      "12": {
+        "chunkId": "b27aec",
+        "hash": "4d10e20a",
+        "encoded": ".field%20%7B",
+        "prevChunkIds": [
+          "740307"
+        ]
+      },
+      "13": {
+        "chunkId": "b27aec",
+        "hash": "c16ec575",
+        "encoded": "width:%20100%25;",
+        "prevChunkIds": [
+          "740307"
+        ]
+      },
+      "14": {
+        "chunkId": "b27aec",
+        "hash": "828ba11c",
+        "encoded": "padding:%200.75rem%201rem;",
+        "prevChunkIds": [
+          "740307"
+        ]
+      },
+      "15": {
+        "chunkId": "b27aec",
+        "hash": "4435e90b",
+        "encoded": "background:%20linear-gradient(135deg,%20#0f172a%200%25,%20#1e293b%20100%25);%20//%20Darker%20midnight%20blue%20gradient",
+        "prevChunkIds": []
+      },
+      "16": {
+        "chunkId": "b27aec",
+        "hash": "f178effd",
+        "encoded": "border:%202px%20solid%20rgba(147,%20197,%20253,%200.4);%20//%20Icy%20blue%20border",
+        "prevChunkIds": []
+      },
+      "17": {
+        "chunkId": "b27aec",
+        "hash": "74b31c26",
+        "encoded": "border-radius:%200.5rem;",
+        "prevChunkIds": [
+          "740307"
+        ]
+      },
+      "18": {
+        "chunkId": "b27aec",
+        "hash": "39cfa350",
+        "encoded": "color:%20#e0f2fe;%20//%20Icy%20white%20text",
+        "prevChunkIds": [
+          "740307"
+        ]
+      },
+      "19": {
+        "chunkId": "b27aec",
+        "hash": "d3b5bb1b",
+        "encoded": "transition:%20all%200.3s%20ease;",
+        "prevChunkIds": [
+          "740307"
+        ]
+      },
+      "21": {
+        "chunkId": "740307",
+        "hash": "e3e87e62",
+        "encoded": "&::placeholder%20%7B",
+        "prevChunkIds": []
+      },
+      "22": {
+        "chunkId": "740307",
+        "hash": "99ede799",
+        "encoded": "color:%20rgba(224,%20242,%20254,%200.4);%20//%20Faded%20icy%20white",
+        "prevChunkIds": [
+          "740307"
+        ]
+      },
+      "23": {
+        "chunkId": "740307",
+        "hash": "7b3531ab",
+        "encoded": "%7D",
+        "prevChunkIds": [
+          "740307"
+        ]
+      },
+      "25": {
+        "chunkId": "740307",
+        "hash": "aa869e46",
+        "encoded": "&:focus%20%7B",
+        "prevChunkIds": []
+      },
+      "26": {
+        "chunkId": "740307",
+        "hash": "a6670517",
+        "encoded": "outline:%20none;",
+        "prevChunkIds": [
+          "740307"
+        ]
+      },
+      "27": {
+        "chunkId": "740307",
+        "hash": "98cfd0e1",
+        "encoded": "border-color:%20#60a5fa;%20//%20Brighter%20blue",
+        "prevChunkIds": [
+          "740307"
+        ]
+      },
+      "28": {
+        "chunkId": "740307",
+        "hash": "e919c676",
+        "encoded": "box-shadow:%200%200%2015px%20rgba(147,%20197,%20253,%200.4);%20//%20Frosty%20glow",
+        "prevChunkIds": [
+          "740307"
+        ]
+      },
+      "29": {
+        "chunkId": "740307",
+        "hash": "7721e417",
+        "encoded": "%7D",
+        "prevChunkIds": [
+          "740307"
+        ]
+      },
+      "30": {
+        "chunkId": "740307",
+        "hash": "cfdac52c",
+        "encoded": "%7D",
+        "prevChunkIds": [
+          "740307"
+        ]
+      },
+      "32": {
+        "chunkId": "740307",
+        "hash": "21310410",
+        "encoded": ".textarea%20%7B",
+        "prevChunkIds": []
+      },
+      "33": {
+        "chunkId": "740307",
+        "hash": "e3d558db",
+        "encoded": "resize:%20none;",
+        "prevChunkIds": [
+          "740307"
+        ]
+      },
+      "34": {
+        "chunkId": "740307",
+        "hash": "b8d59d8e",
+        "encoded": "%7D",
+        "prevChunkIds": [
+          "740307"
+        ]
+      },
+      "36": {
+        "chunkId": "740307",
+        "hash": "75cc3665",
+        "encoded": ".error%20%7B",
+        "prevChunkIds": []
+      },
+      "37": {
+        "chunkId": "740307",
+        "hash": "0d3fce31",
+        "encoded": "color:%20#bae6fd;%20//%20Light%20icy%20blue%20for%20errors",
+        "prevChunkIds": [
+          "740307"
+        ]
+      },
+      "38": {
+        "chunkId": "740307",
+        "hash": "a9a83c20",
+        "encoded": "font-size:%200.75rem;",
+        "prevChunkIds": [
+          "740307"
+        ]
+      },
+      "39": {
+        "chunkId": "740307",
+        "hash": "09ca6bed",
+        "encoded": "margin-top:%200.25rem;",
+        "prevChunkIds": [
+          "740307"
+        ]
+      },
+      "40": {
+        "chunkId": "740307",
+        "hash": "792377b1",
+        "encoded": "%7D",
+        "prevChunkIds": [
+          "740307"
+        ]
+      }
+    }
+  }
+}

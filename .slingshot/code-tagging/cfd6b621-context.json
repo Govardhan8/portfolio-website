@@ -1,0 +1,133 @@
+{
+  "filename": "ContactForm.tsx",
+  "path": "components/ContactForm.tsx",
+  "version": "1.1",
+  "files": {
+    "f6ab0065": {
+      "value": [
+        {
+          "programming_language": "TypeScript",
+          "fileName": "ContactForm.tsx",
+          "relativeFilePath": "components/ContactForm.tsx",
+          "startLine": [
+            1
+          ],
+          "endLine": [
+            132
+          ]
+        }
+      ]
+    },
+    "40b443ba": {
+      "value": [
+        {
+          "programming_language": "TypeScript",
+          "fileName": "ContactForm.tsx",
+          "relativeFilePath": "components/ContactForm.tsx",
+          "startLine": [
+            1
+          ],
+          "endLine": [
+            117
+          ]
+        }
+      ]
+    },
+    "4e75d4c7": {
+      "value": [
+        {
+          "programming_language": "TypeScript",
+          "fileName": "ProjectsSection.tsx",
+          "relativeFilePath": "components/ProjectsSection.tsx",
+          "startLine": [
+            1
+          ],
+          "endLine": [
+            39
+          ]
+        }
+      ]
+    },
+    "a10f5ef9": {
+      "value": [
+        {
+          "programming_language": "TypeScript",
+          "fileName": "ContactForm.tsx",
+          "relativeFilePath": "components/ContactForm.tsx",
+          "startLine": [
+            1
+          ],
+          "endLine": [
+            124
+          ]
+        }
+      ]
+    },
+    "ca093129": {
+      "value": [
+        {
+          "programming_language": "TypeScript",
+          "fileName": "TextArea.tsx",
+          "relativeFilePath": "components/TextArea.tsx",
+          "startLine": [
+            1
+          ],
+          "endLine": [
+            30
+          ]
+        }
+      ]
+    },
+    "c89e07e2": {
+      "value": [
+        {
+          "programming_language": "TypeScript",
+          "fileName": "AboutSection.tsx",
+          "relativeFilePath": "components/AboutSection.tsx",
+          "startLine": [
+            1
+          ],
+          "endLine": [
+            27
+          ]
+        }
+      ]
+    }
+  },
+  "promptMessage": {
+    "45e7e575": {
+      "value": "Fix the corrupted page.tsx file (I can help with this)"
+    },
+    "01ceced5": {
+      "value": "i am thinking of changing the theme of the website to robotic, can you do the changes for it"
+    },
+    "bf4aea59": {
+      "value": "i reverted to the working version of page.tsx now only change the download resume and send message button to be less bright"
+    },
+    "844a02fd": {
+      "value": "nope i can still see them in playwrite"
+    },
+    "b524f27e": {
+      "value": "Fix both files together - Complete repair in one go"
+    },
+    "8d7fa1d7": {
+      "value": "the send message is messed up fix that"
+    },
+    "b8820b35": {
+      "value": "here also use react-icons"
+    },
+    "88ab90be": {
+      "value": "can you make the input into reusable component"
+    },
+    "6313c64b": {
+      "value": "the input and text area aren't that different can't we just use tagname from props to make use of a single component"
+    },
+    "b7f0825c": {
+      "value": "can you migrate the remaining components also to sass"
+    }
+  },
+  "localPrompts": {},
+  "remotePrompts": {},
+  "figma": {},
+  "jira": {}
+}

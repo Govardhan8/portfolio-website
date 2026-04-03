@@ -1,0 +1,120 @@
+{
+  "components/SkillsSection.tsx": {
+    "filename": "SkillsSection.tsx",
+    "path": "components/SkillsSection.tsx",
+    "version": "1.2",
+    "contextFile": null,
+    "chunks": {
+      "998fdd": {
+        "user": "Govardhan N",
+        "model": "claude-sonnet-4-5@20250929",
+        "timestamp": 1775212890,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.3.1",
+        "source": "agent",
+        "type": "agentWriteTool",
+        "extraContext": {
+          "promptMessage": "5ec6c635",
+          "files": "cdd92a59"
+        },
+        "hash": "0f937669",
+        "messageId": "system_fd988ce0-2f48-11f1-8aa4-3548ffd01d1d",
+        "codeBlockId": null,
+        "isActive": false
+      },
+      "a1fa1f": {
+        "user": "Govardhan N",
+        "model": "claude-sonnet-4-5@20250929",
+        "timestamp": 1775217081,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.3.1",
+        "source": "agent",
+        "type": "agentEditTool",
+        "extraContext": {
+          "promptMessage": "b7f0825c",
+          "files": "c89e07e2"
+        },
+        "hash": "feea1f83",
+        "messageId": "system_c38d7f10-2f52-11f1-8aa4-3548ffd01d1d",
+        "codeBlockId": null,
+        "isActive": true
+      }
+    },
+    "lines": {
+      "3": {
+        "chunkId": "a1fa1f",
+        "hash": "cbf42262",
+        "encoded": "export%20default%20function%20SkillsSection()%20%7B",
+        "prevChunkIds": []
+      },
+      "4": {
+        "chunkId": "a1fa1f",
+        "hash": "4cf3ee79",
+        "encoded": "return%20(",
+        "prevChunkIds": []
+      },
+      "6": {
+        "chunkId": "a1fa1f",
+        "hash": "d3a6da55",
+        "encoded": "%3Cdiv%20className=%7Bstyles.container%7D%3E",
+        "prevChunkIds": []
+      },
+      "10": {
+        "chunkId": "a1fa1f",
+        "hash": "b14aaee5",
+        "encoded": "%3Cdiv%20key=%7Bskill%7D%20className=%7Bstyles.skillCard%7D%3E",
+        "prevChunkIds": []
+      },
+      "11": {
+        "chunkId": "a1fa1f",
+        "hash": "453b47e1",
+        "encoded": "%3Cp%20className=%7Bstyles.skillName%7D%3E%7Bskill%7D%3C/p%3E",
+        "prevChunkIds": []
+      },
+      "12": {
+        "chunkId": "a1fa1f",
+        "hash": "0f7cef31",
+        "encoded": "%3C/div%3E",
+        "prevChunkIds": []
+      },
+      "13": {
+        "chunkId": "a1fa1f",
+        "hash": "22e43619",
+        "encoded": "))%7D",
+        "prevChunkIds": []
+      },
+      "14": {
+        "chunkId": "a1fa1f",
+        "hash": "0926e51b",
+        "encoded": "%3C/div%3E",
+        "prevChunkIds": []
+      },
+      "15": {
+        "chunkId": "a1fa1f",
+        "hash": "8bd17227",
+        "encoded": "%3C/div%3E",
+        "prevChunkIds": []
+      },
+      "16": {
+        "chunkId": "a1fa1f",
+        "hash": "e0f83c5e",
+        "encoded": "%3C/section%3E",
+        "prevChunkIds": []
+      },
+      "17": {
+        "chunkId": "a1fa1f",
+        "hash": "dfc04fa8",
+        "encoded": ");",
+        "prevChunkIds": []
+      },
+      "18": {
+        "chunkId": "a1fa1f",
+        "hash": "ee20bc2a",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      }
+    }
+  }
+}

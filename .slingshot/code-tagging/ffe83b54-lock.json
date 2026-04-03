@@ -1,0 +1,28 @@
+{
+  ".env.local": {
+    "filename": ".env.local",
+    "path": ".env.local",
+    "version": "1.2",
+    "contextFile": "ffe83b54-context.json",
+    "chunks": {
+      "98bd3c": {
+        "user": "Govardhan N",
+        "model": "claude-sonnet-4-5@20250929",
+        "timestamp": 1775201290,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.3.1",
+        "source": "agent",
+        "type": "agentWriteTool",
+        "extraContext": {
+          "promptMessage": "c2d26787"
+        },
+        "hash": "f168ce2c",
+        "messageId": "system_ddd5dbd0-2f2d-11f1-8aa4-3548ffd01d1d",
+        "codeBlockId": null,
+        "isActive": false
+      }
+    },
+    "lines": {}
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "filename": "layout.module.scss",
+  "path": "app/layout.module.scss",
+  "version": "1.1",
+  "files": {
+    "0fb054d9": {
+      "value": [
+        {
+          "programming_language": "TypeScript",
+          "fileName": "page.tsx",
+          "relativeFilePath": "app/page.tsx",
+          "startLine": [
+            1
+          ],
+          "endLine": [
+            20
+          ]
+        }
+      ]
+    }
+  },
+  "promptMessage": {
+    "e739210d": {
+      "value": "can you also migrate the page.tsx and layout,tsx file"
+    }
+  },
+  "localPrompts": {},
+  "remotePrompts": {},
+  "figma": {},
+  "jira": {}
+}

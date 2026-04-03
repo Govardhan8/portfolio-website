@@ -1,0 +1,331 @@
+{
+  "app/page.module.scss": {
+    "filename": "page.module.scss",
+    "path": "app/page.module.scss",
+    "version": "1.2",
+    "contextFile": null,
+    "chunks": {
+      "b5db98": {
+        "user": "Govardhan N",
+        "model": "claude-sonnet-4-5@20250929",
+        "timestamp": 1775217765,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.3.1",
+        "source": "agent",
+        "type": "agentWriteTool",
+        "extraContext": {
+          "promptMessage": "e739210d",
+          "files": "0fb054d9"
+        },
+        "hash": "b9c2287f",
+        "messageId": "system_a6ea5750-2f54-11f1-8aa4-3548ffd01d1d",
+        "codeBlockId": null,
+        "isActive": false
+      },
+      "90f131": {
+        "user": "Govardhan N",
+        "model": "claude-sonnet-4-5@20250929",
+        "timestamp": 1775219310,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.3.1",
+        "source": "agent",
+        "type": "agentWriteTool",
+        "extraContext": {
+          "promptMessage": "63bfad09",
+          "files": "e3a76630"
+        },
+        "hash": "1d23c8a7",
+        "messageId": "system_57802740-2f58-11f1-8aa4-3548ffd01d1d",
+        "codeBlockId": null,
+        "isActive": true
+      },
+      "1bf31b": {
+        "user": "Govardhan N",
+        "model": "claude-sonnet-4-5@20250929",
+        "timestamp": 1775220726,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.3.1",
+        "source": "agent",
+        "type": "agentEditTool",
+        "extraContext": {
+          "promptMessage": "fcd73607",
+          "files": "e7f403b9"
+        },
+        "hash": "7ed131dc",
+        "messageId": "system_6e4e7140-2f5b-11f1-8aa4-3548ffd01d1d",
+        "codeBlockId": null,
+        "isActive": true
+      },
+      "d5a48a": {
+        "user": "Govardhan N",
+        "model": "claude-sonnet-4-5@20250929",
+        "timestamp": 1775221601,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.3.1",
+        "source": "agent",
+        "type": "agentEditTool",
+        "extraContext": {
+          "promptMessage": "ce70fb48",
+          "files": "4fc83234"
+        },
+        "hash": "fcb069f7",
+        "messageId": "system_9f2349b0-2f5d-11f1-8aa4-3548ffd01d1d",
+        "codeBlockId": null,
+        "isActive": true
+      }
+    },
+    "lines": {
+      "0": {
+        "chunkId": "1bf31b",
+        "hash": "de239f92",
+        "encoded": ".main%20%7B",
+        "prevChunkIds": [
+          "1bf31b",
+          "90f131"
+        ]
+      },
+      "2": {
+        "chunkId": "1bf31b",
+        "hash": "f3ab5598",
+        "encoded": "background:%20linear-gradient(135deg,%20#0f172a%200%25,%20#1e293b%2050%25,%20#334155%20100%25);",
+        "prevChunkIds": [
+          "1bf31b",
+          "90f131"
+        ]
+      },
+      "3": {
+        "chunkId": "1bf31b",
+        "hash": "6d4442d5",
+        "encoded": "position:%20relative;",
+        "prevChunkIds": [
+          "1bf31b",
+          "90f131"
+        ]
+      },
+      "6": {
+        "chunkId": "90f131",
+        "hash": "ddc12230",
+        "encoded": "//%20Winter%20theme%20background%20effects",
+        "prevChunkIds": [
+          "90f131"
+        ]
+      },
+      "7": {
+        "chunkId": "90f131",
+        "hash": "96ca7992",
+        "encoded": "&::before%20%7B",
+        "prevChunkIds": [
+          "90f131"
+        ]
+      },
+      "8": {
+        "chunkId": "90f131",
+        "hash": "ab51a4c5",
+        "encoded": "content:%20'';",
+        "prevChunkIds": [
+          "90f131"
+        ]
+      },
+      "9": {
+        "chunkId": "90f131",
+        "hash": "12140119",
+        "encoded": "position:%20absolute;",
+        "prevChunkIds": [
+          "90f131"
+        ]
+      },
+      "10": {
+        "chunkId": "90f131",
+        "hash": "947b9373",
+        "encoded": "top:%200;",
+        "prevChunkIds": [
+          "90f131"
+        ]
+      },
+      "11": {
+        "chunkId": "90f131",
+        "hash": "65e2668b",
+        "encoded": "left:%200;",
+        "prevChunkIds": [
+          "90f131"
+        ]
+      },
+      "12": {
+        "chunkId": "90f131",
+        "hash": "bca39441",
+        "encoded": "right:%200;",
+        "prevChunkIds": [
+          "90f131"
+        ]
+      },
+      "13": {
+        "chunkId": "90f131",
+        "hash": "a854a88e",
+        "encoded": "bottom:%200;",
+        "prevChunkIds": [
+          "90f131"
+        ]
+      },
+      "14": {
+        "chunkId": "90f131",
+        "hash": "8e732cc0",
+        "encoded": "background:%20radial-gradient(circle%20at%2020%25%2030%25,%20rgba(96,%20165,%20250,%200.1)%200%25,%20transparent%2050%25),",
+        "prevChunkIds": [
+          "90f131"
+        ]
+      },
+      "15": {
+        "chunkId": "90f131",
+        "hash": "6af48db5",
+        "encoded": "radial-gradient(circle%20at%2080%25%2070%25,%20rgba(147,%20197,%20253,%200.08)%200%25,%20transparent%2050%25);",
+        "prevChunkIds": [
+          "90f131"
+        ]
+      },
+      "16": {
+        "chunkId": "90f131",
+        "hash": "835df0d2",
+        "encoded": "pointer-events:%20none;",
+        "prevChunkIds": [
+          "90f131"
+        ]
+      },
+      "17": {
+        "chunkId": "90f131",
+        "hash": "76477189",
+        "encoded": "%7D",
+        "prevChunkIds": [
+          "90f131"
+        ]
+      },
+      "19": {
+        "chunkId": "90f131",
+        "hash": "d6ac0a08",
+        "encoded": "//%20Frosted%20glass%20overlay%20effect",
+        "prevChunkIds": [
+          "90f131"
+        ]
+      },
+      "20": {
+        "chunkId": "90f131",
+        "hash": "170fb6b6",
+        "encoded": "&::after%20%7B",
+        "prevChunkIds": [
+          "90f131"
+        ]
+      },
+      "21": {
+        "chunkId": "90f131",
+        "hash": "01a88a3a",
+        "encoded": "content:%20'';",
+        "prevChunkIds": [
+          "90f131"
+        ]
+      },
+      "22": {
+        "chunkId": "90f131",
+        "hash": "c30e6236",
+        "encoded": "position:%20absolute;",
+        "prevChunkIds": [
+          "90f131"
+        ]
+      },
+      "23": {
+        "chunkId": "90f131",
+        "hash": "cabdb50b",
+        "encoded": "top:%200;",
+        "prevChunkIds": [
+          "90f131"
+        ]
+      },
+      "24": {
+        "chunkId": "90f131",
+        "hash": "829bdef6",
+        "encoded": "left:%200;",
+        "prevChunkIds": [
+          "90f131"
+        ]
+      },
+      "25": {
+        "chunkId": "90f131",
+        "hash": "d38dc6e1",
+        "encoded": "right:%200;",
+        "prevChunkIds": [
+          "90f131"
+        ]
+      },
+      "26": {
+        "chunkId": "90f131",
+        "hash": "df6110c1",
+        "encoded": "bottom:%200;",
+        "prevChunkIds": [
+          "90f131"
+        ]
+      },
+      "27": {
+        "chunkId": "90f131",
+        "hash": "651d50b9",
+        "encoded": "background:%20linear-gradient(180deg,",
+        "prevChunkIds": [
+          "90f131"
+        ]
+      },
+      "28": {
+        "chunkId": "90f131",
+        "hash": "009abe1b",
+        "encoded": "rgba(255,%20255,%20255,%200.02)%200%25,",
+        "prevChunkIds": [
+          "90f131"
+        ]
+      },
+      "29": {
+        "chunkId": "90f131",
+        "hash": "bf374595",
+        "encoded": "rgba(255,%20255,%20255,%200)%20100%25);",
+        "prevChunkIds": [
+          "90f131"
+        ]
+      },
+      "30": {
+        "chunkId": "90f131",
+        "hash": "6d33b2b6",
+        "encoded": "pointer-events:%20none;",
+        "prevChunkIds": [
+          "90f131"
+        ]
+      },
+      "31": {
+        "chunkId": "90f131",
+        "hash": "43353d17",
+        "encoded": "%7D",
+        "prevChunkIds": [
+          "90f131"
+        ]
+      },
+      "35": {
+        "chunkId": "d5a48a",
+        "hash": "eab0173d",
+        "encoded": "position:%20relative;",
+        "prevChunkIds": []
+      },
+      "37": {
+        "chunkId": "d5a48a",
+        "hash": "880eeeff",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "39": {
+        "chunkId": "90f131",
+        "hash": "4771cdac",
+        "encoded": "%7D",
+        "prevChunkIds": [
+          "90f131"
+        ]
+      }
+    }
+  }
+}

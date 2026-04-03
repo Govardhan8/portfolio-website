@@ -1,0 +1,767 @@
+{
+  "app/api/contact/route.ts": {
+    "filename": "route.ts",
+    "path": "app/api/contact/route.ts",
+    "version": "1.2",
+    "contextFile": "78ce9f24-context.json",
+    "chunks": {
+      "d9aa2a": {
+        "user": "Govardhan N",
+        "model": "claude-sonnet-4-5@20250929",
+        "timestamp": 1775201070,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.3.1",
+        "source": "agent",
+        "type": "agentWriteTool",
+        "extraContext": {
+          "promptMessage": "c2d26787"
+        },
+        "hash": "9300141e",
+        "messageId": "system_ddd5dbd0-2f2d-11f1-8aa4-3548ffd01d1d",
+        "codeBlockId": null,
+        "isActive": true
+      }
+    },
+    "lines": {
+      "0": {
+        "chunkId": "d9aa2a",
+        "hash": "570d9e7c",
+        "encoded": "import%20%7B%20NextRequest,%20NextResponse%20%7D%20from%20'next/server';",
+        "prevChunkIds": []
+      },
+      "2": {
+        "chunkId": "d9aa2a",
+        "hash": "f9cb1ff0",
+        "encoded": "interface%20ContactFormData%20%7B",
+        "prevChunkIds": []
+      },
+      "3": {
+        "chunkId": "d9aa2a",
+        "hash": "f43fd5fd",
+        "encoded": "name:%20string;",
+        "prevChunkIds": []
+      },
+      "4": {
+        "chunkId": "d9aa2a",
+        "hash": "c8c71cb6",
+        "encoded": "email:%20string;",
+        "prevChunkIds": []
+      },
+      "5": {
+        "chunkId": "d9aa2a",
+        "hash": "dca1e533",
+        "encoded": "subject:%20string;",
+        "prevChunkIds": []
+      },
+      "6": {
+        "chunkId": "d9aa2a",
+        "hash": "93c4cece",
+        "encoded": "message:%20string;",
+        "prevChunkIds": []
+      },
+      "7": {
+        "chunkId": "d9aa2a",
+        "hash": "102658a5",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "9": {
+        "chunkId": "d9aa2a",
+        "hash": "0882f245",
+        "encoded": "//%20Email%20validation%20regex",
+        "prevChunkIds": []
+      },
+      "10": {
+        "chunkId": "d9aa2a",
+        "hash": "61f8183a",
+        "encoded": "const%20EMAIL_REGEX%20=%20/%5E%5B%5E%5Cs@%5D+@%5B%5E%5Cs@%5D+%5C.%5B%5E%5Cs@%5D+$/;",
+        "prevChunkIds": []
+      },
+      "12": {
+        "chunkId": "d9aa2a",
+        "hash": "3b2045ba",
+        "encoded": "//%20Sanitize%20input%20to%20prevent%20XSS",
+        "prevChunkIds": []
+      },
+      "13": {
+        "chunkId": "d9aa2a",
+        "hash": "abb4246e",
+        "encoded": "function%20sanitizeInput(input:%20string):%20string%20%7B",
+        "prevChunkIds": []
+      },
+      "14": {
+        "chunkId": "d9aa2a",
+        "hash": "31e26875",
+        "encoded": "return%20input",
+        "prevChunkIds": []
+      },
+      "15": {
+        "chunkId": "d9aa2a",
+        "hash": "4de4eae7",
+        "encoded": ".trim()",
+        "prevChunkIds": []
+      },
+      "16": {
+        "chunkId": "d9aa2a",
+        "hash": "c60dff86",
+        "encoded": ".replace(/%5B%3C%3E%5D/g,%20'')%20//%20Remove%20potential%20HTML%20tags",
+        "prevChunkIds": []
+      },
+      "17": {
+        "chunkId": "d9aa2a",
+        "hash": "b2950b23",
+        "encoded": ".substring(0,%201000);%20//%20Limit%20length",
+        "prevChunkIds": []
+      },
+      "18": {
+        "chunkId": "d9aa2a",
+        "hash": "ee20bc2a",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "20": {
+        "chunkId": "d9aa2a",
+        "hash": "ead79562",
+        "encoded": "//%20Validate%20form%20data",
+        "prevChunkIds": []
+      },
+      "21": {
+        "chunkId": "d9aa2a",
+        "hash": "dc7b4246",
+        "encoded": "function%20validateFormData(data:%20Partial%3CContactFormData%3E):%20%7B",
+        "prevChunkIds": []
+      },
+      "22": {
+        "chunkId": "d9aa2a",
+        "hash": "04200f0c",
+        "encoded": "isValid:%20boolean;",
+        "prevChunkIds": []
+      },
+      "23": {
+        "chunkId": "d9aa2a",
+        "hash": "6ac0e70f",
+        "encoded": "errors:%20string%5B%5D;",
+        "prevChunkIds": []
+      },
+      "24": {
+        "chunkId": "d9aa2a",
+        "hash": "122b82b7",
+        "encoded": "sanitizedData?:%20ContactFormData",
+        "prevChunkIds": []
+      },
+      "25": {
+        "chunkId": "d9aa2a",
+        "hash": "23f1156c",
+        "encoded": "%7D%20%7B",
+        "prevChunkIds": []
+      },
+      "26": {
+        "chunkId": "d9aa2a",
+        "hash": "186d9898",
+        "encoded": "const%20errors:%20string%5B%5D%20=%20%5B%5D;",
+        "prevChunkIds": []
+      },
+      "28": {
+        "chunkId": "d9aa2a",
+        "hash": "e69b7d2f",
+        "encoded": "if%20(!data.name%20%7C%7C%20data.name.trim().length%20%3C%202)%20%7B",
+        "prevChunkIds": []
+      },
+      "29": {
+        "chunkId": "d9aa2a",
+        "hash": "5df6c66b",
+        "encoded": "errors.push('Name%20must%20be%20at%20least%202%20characters');",
+        "prevChunkIds": []
+      },
+      "30": {
+        "chunkId": "d9aa2a",
+        "hash": "cfdac52c",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "32": {
+        "chunkId": "d9aa2a",
+        "hash": "97f08127",
+        "encoded": "if%20(!data.email%20%7C%7C%20!EMAIL_REGEX.test(data.email))%20%7B",
+        "prevChunkIds": []
+      },
+      "33": {
+        "chunkId": "d9aa2a",
+        "hash": "179e23b7",
+        "encoded": "errors.push('Valid%20email%20is%20required');",
+        "prevChunkIds": []
+      },
+      "34": {
+        "chunkId": "d9aa2a",
+        "hash": "b8d59d8e",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "36": {
+        "chunkId": "d9aa2a",
+        "hash": "70db2437",
+        "encoded": "if%20(!data.subject%20%7C%7C%20data.subject.trim().length%20%3C%203)%20%7B",
+        "prevChunkIds": []
+      },
+      "37": {
+        "chunkId": "d9aa2a",
+        "hash": "a0bce7ff",
+        "encoded": "errors.push('Subject%20must%20be%20at%20least%203%20characters');",
+        "prevChunkIds": []
+      },
+      "38": {
+        "chunkId": "d9aa2a",
+        "hash": "1b754c76",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "40": {
+        "chunkId": "d9aa2a",
+        "hash": "ed1e8fc0",
+        "encoded": "if%20(!data.message%20%7C%7C%20data.message.trim().length%20%3C%2010)%20%7B",
+        "prevChunkIds": []
+      },
+      "41": {
+        "chunkId": "d9aa2a",
+        "hash": "16bdc79c",
+        "encoded": "errors.push('Message%20must%20be%20at%20least%2010%20characters');",
+        "prevChunkIds": []
+      },
+      "42": {
+        "chunkId": "d9aa2a",
+        "hash": "5663967b",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "44": {
+        "chunkId": "d9aa2a",
+        "hash": "27bed73a",
+        "encoded": "if%20(errors.length%20%3E%200)%20%7B",
+        "prevChunkIds": []
+      },
+      "45": {
+        "chunkId": "d9aa2a",
+        "hash": "e2940c51",
+        "encoded": "return%20%7B%20isValid:%20false,%20errors%20%7D;",
+        "prevChunkIds": []
+      },
+      "46": {
+        "chunkId": "d9aa2a",
+        "hash": "f9b2449c",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "48": {
+        "chunkId": "d9aa2a",
+        "hash": "6bd3d4b4",
+        "encoded": "return%20%7B",
+        "prevChunkIds": []
+      },
+      "49": {
+        "chunkId": "d9aa2a",
+        "hash": "fd98d058",
+        "encoded": "isValid:%20true,",
+        "prevChunkIds": []
+      },
+      "50": {
+        "chunkId": "d9aa2a",
+        "hash": "ed22a6cd",
+        "encoded": "errors:%20%5B%5D,",
+        "prevChunkIds": []
+      },
+      "51": {
+        "chunkId": "d9aa2a",
+        "hash": "4a989353",
+        "encoded": "sanitizedData:%20%7B",
+        "prevChunkIds": []
+      },
+      "52": {
+        "chunkId": "d9aa2a",
+        "hash": "7abf1067",
+        "encoded": "name:%20sanitizeInput(data.name!),",
+        "prevChunkIds": []
+      },
+      "53": {
+        "chunkId": "d9aa2a",
+        "hash": "d8085f82",
+        "encoded": "email:%20sanitizeInput(data.email!),",
+        "prevChunkIds": []
+      },
+      "54": {
+        "chunkId": "d9aa2a",
+        "hash": "10aaa0bb",
+        "encoded": "subject:%20sanitizeInput(data.subject!),",
+        "prevChunkIds": []
+      },
+      "55": {
+        "chunkId": "d9aa2a",
+        "hash": "e4ad60e8",
+        "encoded": "message:%20sanitizeInput(data.message!)",
+        "prevChunkIds": []
+      },
+      "56": {
+        "chunkId": "d9aa2a",
+        "hash": "cdb7b2a0",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "57": {
+        "chunkId": "d9aa2a",
+        "hash": "7930ae6f",
+        "encoded": "%7D;",
+        "prevChunkIds": []
+      },
+      "58": {
+        "chunkId": "d9aa2a",
+        "hash": "f4e179c9",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "60": {
+        "chunkId": "d9aa2a",
+        "hash": "1fd9cd31",
+        "encoded": "export%20async%20function%20POST(request:%20NextRequest)%20%7B",
+        "prevChunkIds": []
+      },
+      "61": {
+        "chunkId": "d9aa2a",
+        "hash": "27735a90",
+        "encoded": "try%20%7B",
+        "prevChunkIds": []
+      },
+      "62": {
+        "chunkId": "d9aa2a",
+        "hash": "4f9028d0",
+        "encoded": "//%20Parse%20request%20body",
+        "prevChunkIds": []
+      },
+      "63": {
+        "chunkId": "d9aa2a",
+        "hash": "bc760993",
+        "encoded": "const%20body%20=%20await%20request.json();",
+        "prevChunkIds": []
+      },
+      "65": {
+        "chunkId": "d9aa2a",
+        "hash": "cfdb4fa4",
+        "encoded": "//%20Validate%20and%20sanitize%20input",
+        "prevChunkIds": []
+      },
+      "66": {
+        "chunkId": "d9aa2a",
+        "hash": "30d99895",
+        "encoded": "const%20validation%20=%20validateFormData(body);",
+        "prevChunkIds": []
+      },
+      "68": {
+        "chunkId": "d9aa2a",
+        "hash": "efc892d9",
+        "encoded": "if%20(!validation.isValid)%20%7B",
+        "prevChunkIds": []
+      },
+      "69": {
+        "chunkId": "d9aa2a",
+        "hash": "6662fd61",
+        "encoded": "return%20NextResponse.json(",
+        "prevChunkIds": []
+      },
+      "70": {
+        "chunkId": "d9aa2a",
+        "hash": "2500178d",
+        "encoded": "%7B%20error:%20'Validation%20failed',%20details:%20validation.errors%20%7D,",
+        "prevChunkIds": []
+      },
+      "71": {
+        "chunkId": "d9aa2a",
+        "hash": "c116e00e",
+        "encoded": "%7B%20status:%20400%20%7D",
+        "prevChunkIds": []
+      },
+      "72": {
+        "chunkId": "d9aa2a",
+        "hash": "047e4b94",
+        "encoded": ");",
+        "prevChunkIds": []
+      },
+      "73": {
+        "chunkId": "d9aa2a",
+        "hash": "3654c6d8",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "75": {
+        "chunkId": "d9aa2a",
+        "hash": "e196db5f",
+        "encoded": "const%20%7B%20name,%20email,%20subject,%20message%20%7D%20=%20validation.sanitizedData!;",
+        "prevChunkIds": []
+      },
+      "77": {
+        "chunkId": "d9aa2a",
+        "hash": "f347f14f",
+        "encoded": "//%20TODO:%20Implement%20your%20email%20sending%20logic%20here",
+        "prevChunkIds": []
+      },
+      "78": {
+        "chunkId": "d9aa2a",
+        "hash": "d9edae19",
+        "encoded": "//%20Options:",
+        "prevChunkIds": []
+      },
+      "79": {
+        "chunkId": "d9aa2a",
+        "hash": "1082be77",
+        "encoded": "//%201.%20Use%20a%20service%20like%20SendGrid,%20Mailgun,%20or%20AWS%20SES",
+        "prevChunkIds": []
+      },
+      "80": {
+        "chunkId": "d9aa2a",
+        "hash": "2c7a9ed1",
+        "encoded": "//%202.%20Use%20nodemailer%20with%20SMTP",
+        "prevChunkIds": []
+      },
+      "81": {
+        "chunkId": "d9aa2a",
+        "hash": "778ada34",
+        "encoded": "//%203.%20Use%20a%20serverless%20email%20service",
+        "prevChunkIds": []
+      },
+      "83": {
+        "chunkId": "d9aa2a",
+        "hash": "2c36b09a",
+        "encoded": "//%20Example%20with%20console%20log%20(replace%20with%20actual%20email%20service)",
+        "prevChunkIds": []
+      },
+      "84": {
+        "chunkId": "d9aa2a",
+        "hash": "e7fd1b7a",
+        "encoded": "console.log('Contact%20Form%20Submission:',%20%7B",
+        "prevChunkIds": []
+      },
+      "85": {
+        "chunkId": "d9aa2a",
+        "hash": "979bb968",
+        "encoded": "name,",
+        "prevChunkIds": []
+      },
+      "86": {
+        "chunkId": "d9aa2a",
+        "hash": "b0408b32",
+        "encoded": "email,",
+        "prevChunkIds": []
+      },
+      "87": {
+        "chunkId": "d9aa2a",
+        "hash": "638c3e04",
+        "encoded": "subject,",
+        "prevChunkIds": []
+      },
+      "88": {
+        "chunkId": "d9aa2a",
+        "hash": "8992c201",
+        "encoded": "message,",
+        "prevChunkIds": []
+      },
+      "89": {
+        "chunkId": "d9aa2a",
+        "hash": "23559403",
+        "encoded": "timestamp:%20new%20Date().toISOString()",
+        "prevChunkIds": []
+      },
+      "90": {
+        "chunkId": "d9aa2a",
+        "hash": "79e71f8b",
+        "encoded": "%7D);",
+        "prevChunkIds": []
+      },
+      "92": {
+        "chunkId": "d9aa2a",
+        "hash": "a069fa88",
+        "encoded": "//%20For%20now,%20we'll%20simulate%20successful%20email%20sending",
+        "prevChunkIds": []
+      },
+      "93": {
+        "chunkId": "d9aa2a",
+        "hash": "4df242be",
+        "encoded": "//%20In%20production,%20you%20would%20integrate%20with%20an%20email%20service:",
+        "prevChunkIds": []
+      },
+      "94": {
+        "chunkId": "d9aa2a",
+        "hash": "4d908703",
+        "encoded": "/*",
+        "prevChunkIds": []
+      },
+      "95": {
+        "chunkId": "d9aa2a",
+        "hash": "82e23149",
+        "encoded": "//%20Example%20with%20SendGrid:",
+        "prevChunkIds": []
+      },
+      "96": {
+        "chunkId": "d9aa2a",
+        "hash": "60e95ec4",
+        "encoded": "const%20sgMail%20=%20require('@sendgrid/mail');",
+        "prevChunkIds": []
+      },
+      "97": {
+        "chunkId": "d9aa2a",
+        "hash": "71899adb",
+        "encoded": "sgMail.setApiKey(process.env.SENDGRID_API_KEY);",
+        "prevChunkIds": []
+      },
+      "99": {
+        "chunkId": "d9aa2a",
+        "hash": "e0e4ed13",
+        "encoded": "const%20msg%20=%20%7B",
+        "prevChunkIds": []
+      },
+      "100": {
+        "chunkId": "d9aa2a",
+        "hash": "3a11f289",
+        "encoded": "to:%20process.env.CONTACT_EMAIL,",
+        "prevChunkIds": []
+      },
+      "101": {
+        "chunkId": "d9aa2a",
+        "hash": "50130a07",
+        "encoded": "from:%20process.env.VERIFIED_SENDER_EMAIL,",
+        "prevChunkIds": []
+      },
+      "102": {
+        "chunkId": "d9aa2a",
+        "hash": "21f8822e",
+        "encoded": "replyTo:%20email,",
+        "prevChunkIds": []
+      },
+      "103": {
+        "chunkId": "d9aa2a",
+        "hash": "37dbc2b7",
+        "encoded": "subject:%20%60Portfolio%20Contact:%20$%7Bsubject%7D%60,",
+        "prevChunkIds": []
+      },
+      "104": {
+        "chunkId": "d9aa2a",
+        "hash": "cac1c4d0",
+        "encoded": "text:%20%60Name:%20$%7Bname%7D%5CnEmail:%20$%7Bemail%7D%5Cn%5CnMessage:%5Cn$%7Bmessage%7D%60,",
+        "prevChunkIds": []
+      },
+      "105": {
+        "chunkId": "d9aa2a",
+        "hash": "2969f217",
+        "encoded": "html:%20%60",
+        "prevChunkIds": []
+      },
+      "106": {
+        "chunkId": "d9aa2a",
+        "hash": "8599fb1c",
+        "encoded": "%3Ch3%3ENew%20Contact%20Form%20Submission%3C/h3%3E",
+        "prevChunkIds": []
+      },
+      "107": {
+        "chunkId": "d9aa2a",
+        "hash": "92d86ed1",
+        "encoded": "%3Cp%3E%3Cstrong%3EName:%3C/strong%3E%20$%7Bname%7D%3C/p%3E",
+        "prevChunkIds": []
+      },
+      "108": {
+        "chunkId": "d9aa2a",
+        "hash": "0260bfd3",
+        "encoded": "%3Cp%3E%3Cstrong%3EEmail:%3C/strong%3E%20$%7Bemail%7D%3C/p%3E",
+        "prevChunkIds": []
+      },
+      "109": {
+        "chunkId": "d9aa2a",
+        "hash": "e2c13206",
+        "encoded": "%3Cp%3E%3Cstrong%3ESubject:%3C/strong%3E%20$%7Bsubject%7D%3C/p%3E",
+        "prevChunkIds": []
+      },
+      "110": {
+        "chunkId": "d9aa2a",
+        "hash": "8caf2293",
+        "encoded": "%3Cp%3E%3Cstrong%3EMessage:%3C/strong%3E%3C/p%3E",
+        "prevChunkIds": []
+      },
+      "111": {
+        "chunkId": "d9aa2a",
+        "hash": "062767ed",
+        "encoded": "%3Cp%3E$%7Bmessage.replace(/%5Cn/g,%20'%3Cbr%3E')%7D%3C/p%3E",
+        "prevChunkIds": []
+      },
+      "112": {
+        "chunkId": "d9aa2a",
+        "hash": "abf94e30",
+        "encoded": "%60",
+        "prevChunkIds": []
+      },
+      "113": {
+        "chunkId": "d9aa2a",
+        "hash": "2c9a3740",
+        "encoded": "%7D;",
+        "prevChunkIds": []
+      },
+      "115": {
+        "chunkId": "d9aa2a",
+        "hash": "8afccc3f",
+        "encoded": "await%20sgMail.send(msg);",
+        "prevChunkIds": []
+      },
+      "116": {
+        "chunkId": "d9aa2a",
+        "hash": "19d2819b",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "118": {
+        "chunkId": "d9aa2a",
+        "hash": "390ac854",
+        "encoded": "return%20NextResponse.json(",
+        "prevChunkIds": []
+      },
+      "119": {
+        "chunkId": "d9aa2a",
+        "hash": "7f286b8e",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "120": {
+        "chunkId": "d9aa2a",
+        "hash": "17fb61f4",
+        "encoded": "success:%20true,",
+        "prevChunkIds": []
+      },
+      "121": {
+        "chunkId": "d9aa2a",
+        "hash": "569b93f7",
+        "encoded": "message:%20'Message%20sent%20successfully'",
+        "prevChunkIds": []
+      },
+      "122": {
+        "chunkId": "d9aa2a",
+        "hash": "243de320",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "123": {
+        "chunkId": "d9aa2a",
+        "hash": "f2e11192",
+        "encoded": "%7B%20status:%20200%20%7D",
+        "prevChunkIds": []
+      },
+      "124": {
+        "chunkId": "d9aa2a",
+        "hash": "8fe9eb72",
+        "encoded": ");",
+        "prevChunkIds": []
+      },
+      "126": {
+        "chunkId": "d9aa2a",
+        "hash": "ade53bd4",
+        "encoded": "%7D%20catch%20(error)%20%7B",
+        "prevChunkIds": []
+      },
+      "127": {
+        "chunkId": "d9aa2a",
+        "hash": "31a52364",
+        "encoded": "console.error('Contact%20form%20error:',%20error);",
+        "prevChunkIds": []
+      },
+      "129": {
+        "chunkId": "d9aa2a",
+        "hash": "1b43abea",
+        "encoded": "return%20NextResponse.json(",
+        "prevChunkIds": []
+      },
+      "130": {
+        "chunkId": "d9aa2a",
+        "hash": "af48940d",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "131": {
+        "chunkId": "d9aa2a",
+        "hash": "4fa80ec9",
+        "encoded": "error:%20'Failed%20to%20send%20message',",
+        "prevChunkIds": []
+      },
+      "132": {
+        "chunkId": "d9aa2a",
+        "hash": "301e8bb8",
+        "encoded": "message:%20'An%20unexpected%20error%20occurred.%20Please%20try%20again%20later.'",
+        "prevChunkIds": []
+      },
+      "133": {
+        "chunkId": "d9aa2a",
+        "hash": "ed83c39e",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "134": {
+        "chunkId": "d9aa2a",
+        "hash": "7da2d883",
+        "encoded": "%7B%20status:%20500%20%7D",
+        "prevChunkIds": []
+      },
+      "135": {
+        "chunkId": "d9aa2a",
+        "hash": "49eddb80",
+        "encoded": ");",
+        "prevChunkIds": []
+      },
+      "136": {
+        "chunkId": "d9aa2a",
+        "hash": "dc65d51e",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "137": {
+        "chunkId": "d9aa2a",
+        "hash": "1dc2599e",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "139": {
+        "chunkId": "d9aa2a",
+        "hash": "a1194b15",
+        "encoded": "//%20Handle%20unsupported%20methods",
+        "prevChunkIds": []
+      },
+      "140": {
+        "chunkId": "d9aa2a",
+        "hash": "b7f5bce7",
+        "encoded": "export%20async%20function%20GET()%20%7B",
+        "prevChunkIds": []
+      },
+      "141": {
+        "chunkId": "d9aa2a",
+        "hash": "b6d3dd8d",
+        "encoded": "return%20NextResponse.json(",
+        "prevChunkIds": []
+      },
+      "142": {
+        "chunkId": "d9aa2a",
+        "hash": "ae71857d",
+        "encoded": "%7B%20error:%20'Method%20not%20allowed'%20%7D,",
+        "prevChunkIds": []
+      },
+      "143": {
+        "chunkId": "d9aa2a",
+        "hash": "21e9420f",
+        "encoded": "%7B%20status:%20405%20%7D",
+        "prevChunkIds": []
+      },
+      "144": {
+        "chunkId": "d9aa2a",
+        "hash": "4eb88c4f",
+        "encoded": ");",
+        "prevChunkIds": []
+      },
+      "145": {
+        "chunkId": "d9aa2a",
+        "hash": "48cab207",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      }
+    }
+  }
+}

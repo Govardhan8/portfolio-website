@@ -1,0 +1,554 @@
+{
+  "lib/portfolio-data.ts": {
+    "filename": "portfolio-data.ts",
+    "path": "lib/portfolio-data.ts",
+    "version": "1.2",
+    "contextFile": "e828b7e9-context.json",
+    "chunks": {
+      "8837e5": {
+        "user": "Govardhan N",
+        "model": "claude-sonnet-4-5@20250929",
+        "timestamp": 1775202127,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.3.1",
+        "source": "agent",
+        "type": "agentWriteTool",
+        "extraContext": {
+          "promptMessage": "3da4639a"
+        },
+        "hash": "9ffc2b7a",
+        "messageId": "system_11cb98c0-2f2f-11f1-8aa4-3548ffd01d1d",
+        "codeBlockId": null,
+        "isActive": true
+      },
+      "a278a2": {
+        "user": "Govardhan N",
+        "model": "claude-sonnet-4-5@20250929",
+        "timestamp": 1775204067,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.3.1",
+        "source": "agent",
+        "type": "agentEditTool",
+        "extraContext": {
+          "promptMessage": "85f9d122"
+        },
+        "hash": "284c3033",
+        "messageId": "system_d9399330-2f34-11f1-8aa4-3548ffd01d1d",
+        "codeBlockId": null,
+        "isActive": true
+      }
+    },
+    "lines": {
+      "0": {
+        "chunkId": "8837e5",
+        "hash": "29028272",
+        "encoded": "export%20const%20personalInfo%20=%20%7B",
+        "prevChunkIds": [
+          "8837e5"
+        ]
+      },
+      "1": {
+        "chunkId": "8837e5",
+        "hash": "b87cd9e3",
+        "encoded": "name:%20%22Govardhan%20N%22,",
+        "prevChunkIds": [
+          "8837e5"
+        ]
+      },
+      "2": {
+        "chunkId": "8837e5",
+        "hash": "c81c9507",
+        "encoded": "title:%20%22Frontend%20/%20UI%20Developer%22,",
+        "prevChunkIds": [
+          "8837e5"
+        ]
+      },
+      "3": {
+        "chunkId": "8837e5",
+        "hash": "c379ab54",
+        "encoded": "email:%20%22govardhannmurthy@gmail.com%22,",
+        "prevChunkIds": [
+          "8837e5"
+        ]
+      },
+      "4": {
+        "chunkId": "8837e5",
+        "hash": "193f99a4",
+        "encoded": "bio:%20%22I'm%20a%20Senior%20Frontend%20Engineer%20with%206+%20years%20of%20experience%20building%20scalable,%20production-grade%20web%20applications%20using%20React.js%20and%20Next.js.%22,",
+        "prevChunkIds": [
+          "8837e5"
+        ]
+      },
+      "5": {
+        "chunkId": "8837e5",
+        "hash": "8823bf92",
+        "encoded": "description:%20%60I%20specialize%20in%20modern%20frontend%20architecture,%20performance%20optimization,%20and%20enterprise-level%20automation.%20Recently,%20I've%20been%20leading%20the%20migration%20of%20large%20React%20applications%20to%20Next.js%20while%20architecting%20a%20Playwright%20+%20TypeScript%20automation%20framework%20that%20covers%2095%25%20of%20application%20flows%20%E2%80%94%20including%20production%20probers%20used%20by%20SRE%20teams%20to%20monitor%20critical%20user%20journeys.",
+        "prevChunkIds": [
+          "8837e5"
+        ]
+      },
+      "7": {
+        "chunkId": "8837e5",
+        "hash": "da35d932",
+        "encoded": "I%20enjoy%20solving%20complex%20UI%20and%20system%20reliability%20challenges,%20building%20reusable%20component%20systems,%20and%20improving%20developer%20experience%20through%20clean%20architecture%20and%20strong%20testing%20foundations.%60,",
+        "prevChunkIds": [
+          "8837e5"
+        ]
+      },
+      "8": {
+        "chunkId": "8837e5",
+        "hash": "eb2c40f7",
+        "encoded": "coreStrengths:%20%5B",
+        "prevChunkIds": [
+          "8837e5"
+        ]
+      },
+      "9": {
+        "chunkId": "8837e5",
+        "hash": "840c93f7",
+        "encoded": "%22React.js%20/%20Next.js%20architecture%22,",
+        "prevChunkIds": [
+          "8837e5"
+        ]
+      },
+      "10": {
+        "chunkId": "8837e5",
+        "hash": "bd251601",
+        "encoded": "%22TypeScript-first%20development%22,",
+        "prevChunkIds": [
+          "8837e5"
+        ]
+      },
+      "11": {
+        "chunkId": "8837e5",
+        "hash": "3a807cc6",
+        "encoded": "%22Playwright%20E2E%20automation%20&%20test%20architecture%22,",
+        "prevChunkIds": [
+          "8837e5"
+        ]
+      },
+      "12": {
+        "chunkId": "8837e5",
+        "hash": "41ce171e",
+        "encoded": "%22Design%20systems%20&%20modular%20component%20libraries%22,",
+        "prevChunkIds": [
+          "8837e5"
+        ]
+      },
+      "13": {
+        "chunkId": "8837e5",
+        "hash": "e959d853",
+        "encoded": "%22Performance%20optimization%20&%20SSR%22,",
+        "prevChunkIds": [
+          "8837e5"
+        ]
+      },
+      "14": {
+        "chunkId": "8837e5",
+        "hash": "6180fabb",
+        "encoded": "%22Cross-team%20collaboration%20with%20Product,%20Backend%20&%20SRE%22",
+        "prevChunkIds": [
+          "8837e5"
+        ]
+      },
+      "15": {
+        "chunkId": "8837e5",
+        "hash": "f4330357",
+        "encoded": "%5D",
+        "prevChunkIds": [
+          "8837e5"
+        ]
+      },
+      "16": {
+        "chunkId": "8837e5",
+        "hash": "fdcc0195",
+        "encoded": "%7D;",
+        "prevChunkIds": [
+          "8837e5"
+        ]
+      },
+      "18": {
+        "chunkId": "8837e5",
+        "hash": "0b9fe617",
+        "encoded": "export%20const%20skills%20=%20%5B",
+        "prevChunkIds": [
+          "8837e5"
+        ]
+      },
+      "19": {
+        "chunkId": "8837e5",
+        "hash": "cec93069",
+        "encoded": "%22React.js%22,",
+        "prevChunkIds": [
+          "8837e5"
+        ]
+      },
+      "20": {
+        "chunkId": "8837e5",
+        "hash": "b1f85cfa",
+        "encoded": "%22Next.js%22,",
+        "prevChunkIds": [
+          "8837e5"
+        ]
+      },
+      "21": {
+        "chunkId": "8837e5",
+        "hash": "594f1ae8",
+        "encoded": "%22TypeScript%22,",
+        "prevChunkIds": [
+          "8837e5"
+        ]
+      },
+      "22": {
+        "chunkId": "8837e5",
+        "hash": "53160ec6",
+        "encoded": "%22JavaScript%22,",
+        "prevChunkIds": [
+          "8837e5"
+        ]
+      },
+      "23": {
+        "chunkId": "8837e5",
+        "hash": "51c766e9",
+        "encoded": "%22Playwright%22,",
+        "prevChunkIds": [
+          "8837e5"
+        ]
+      },
+      "24": {
+        "chunkId": "8837e5",
+        "hash": "4c574a34",
+        "encoded": "%22Tailwind%20CSS%22,",
+        "prevChunkIds": [
+          "8837e5"
+        ]
+      },
+      "25": {
+        "chunkId": "8837e5",
+        "hash": "f57f3fd0",
+        "encoded": "%22HTML5%22,",
+        "prevChunkIds": [
+          "8837e5"
+        ]
+      },
+      "26": {
+        "chunkId": "8837e5",
+        "hash": "2b2793c7",
+        "encoded": "%22CSS3%22,",
+        "prevChunkIds": [
+          "8837e5"
+        ]
+      },
+      "27": {
+        "chunkId": "8837e5",
+        "hash": "b1775951",
+        "encoded": "%22Git%22,",
+        "prevChunkIds": [
+          "8837e5"
+        ]
+      },
+      "28": {
+        "chunkId": "8837e5",
+        "hash": "e6b1b213",
+        "encoded": "%22Performance%20Optimization%22,",
+        "prevChunkIds": [
+          "8837e5"
+        ]
+      },
+      "29": {
+        "chunkId": "8837e5",
+        "hash": "1354a9ce",
+        "encoded": "%22SSR/SSG%22,",
+        "prevChunkIds": [
+          "8837e5"
+        ]
+      },
+      "30": {
+        "chunkId": "8837e5",
+        "hash": "0bca0730",
+        "encoded": "%22E2E%20Testing%22,",
+        "prevChunkIds": [
+          "8837e5"
+        ]
+      },
+      "31": {
+        "chunkId": "8837e5",
+        "hash": "a3c97c79",
+        "encoded": "%22Design%20Systems%22,",
+        "prevChunkIds": [
+          "8837e5"
+        ]
+      },
+      "32": {
+        "chunkId": "8837e5",
+        "hash": "8763d889",
+        "encoded": "%22Component%20Architecture%22",
+        "prevChunkIds": [
+          "8837e5"
+        ]
+      },
+      "33": {
+        "chunkId": "8837e5",
+        "hash": "d050be9d",
+        "encoded": "%5D;",
+        "prevChunkIds": [
+          "8837e5"
+        ]
+      },
+      "35": {
+        "chunkId": "8837e5",
+        "hash": "a14f7ea3",
+        "encoded": "export%20const%20projects%20=%20%5B",
+        "prevChunkIds": [
+          "8837e5"
+        ]
+      },
+      "36": {
+        "chunkId": "8837e5",
+        "hash": "0a549f58",
+        "encoded": "%7B",
+        "prevChunkIds": [
+          "8837e5"
+        ]
+      },
+      "37": {
+        "chunkId": "8837e5",
+        "hash": "05d96d24",
+        "encoded": "id:%201,",
+        "prevChunkIds": [
+          "8837e5"
+        ]
+      },
+      "38": {
+        "chunkId": "8837e5",
+        "hash": "61d0d14f",
+        "encoded": "title:%20%22Car%20Rental%20Platform%22,",
+        "prevChunkIds": [
+          "8837e5"
+        ]
+      },
+      "39": {
+        "chunkId": "8837e5",
+        "hash": "9ae01353",
+        "encoded": "description:%20%22Web-based%20platform%20that%20allows%20users%20to%20search,%20book,%20and%20manage%20car%20rentals%20from%20various%20providers,%20providing%20a%20convenient%20and%20efficient%20solution%20for%20transportation%20needs.%22,",
+        "prevChunkIds": [
+          "8837e5"
+        ]
+      },
+      "40": {
+        "chunkId": "8837e5",
+        "hash": "afd18258",
+        "encoded": "technologies:%20%5B%22React%22,%20%22JavaScript%22,%20%22CSS%22%5D,",
+        "prevChunkIds": [
+          "8837e5"
+        ]
+      },
+      "41": {
+        "chunkId": "8837e5",
+        "hash": "dd9baa9f",
+        "encoded": "githubUrl:%20%22https://github.com/Govardhan8/car-rental%22,",
+        "prevChunkIds": [
+          "8837e5"
+        ]
+      },
+      "42": {
+        "chunkId": "8837e5",
+        "hash": "7d2c06db",
+        "encoded": "liveUrl:%20null,",
+        "prevChunkIds": [
+          "8837e5"
+        ]
+      },
+      "43": {
+        "chunkId": "8837e5",
+        "hash": "f2004d3e",
+        "encoded": "image:%20%22/projects/car-rental.jpg%22",
+        "prevChunkIds": [
+          "8837e5"
+        ]
+      },
+      "44": {
+        "chunkId": "8837e5",
+        "hash": "82c8ca80",
+        "encoded": "%7D,",
+        "prevChunkIds": [
+          "8837e5"
+        ]
+      },
+      "45": {
+        "chunkId": "8837e5",
+        "hash": "592e621a",
+        "encoded": "%7B",
+        "prevChunkIds": [
+          "8837e5"
+        ]
+      },
+      "46": {
+        "chunkId": "8837e5",
+        "hash": "e10f1393",
+        "encoded": "id:%202,",
+        "prevChunkIds": [
+          "8837e5"
+        ]
+      },
+      "47": {
+        "chunkId": "8837e5",
+        "hash": "5833d9c8",
+        "encoded": "title:%20%22Nike%20Landing%20Page%20Clone%22,",
+        "prevChunkIds": [
+          "8837e5"
+        ]
+      },
+      "48": {
+        "chunkId": "8837e5",
+        "hash": "85c6e6d8",
+        "encoded": "description:%20%22This%20is%20a%20clone%20of%20the%20Nike%20Landing%20page%20it%20helped%20in%20learning%20how%20they%20might%20have%20done%20it.%20Gives%20a%20good%20understanding%20of%20how%20website%20works%20and%20how%20to%20use%20tailwindcss.%22,",
+        "prevChunkIds": [
+          "8837e5"
+        ]
+      },
+      "49": {
+        "chunkId": "8837e5",
+        "hash": "54bbb36b",
+        "encoded": "technologies:%20%5B%22React%22,%20%22Tailwind%20CSS%22,%20%22JavaScript%22%5D,",
+        "prevChunkIds": [
+          "8837e5"
+        ]
+      },
+      "50": {
+        "chunkId": "8837e5",
+        "hash": "9d794dd4",
+        "encoded": "githubUrl:%20%22https://github.com/Govardhan8/Nike_LandingPage%22,",
+        "prevChunkIds": [
+          "8837e5"
+        ]
+      },
+      "51": {
+        "chunkId": "8837e5",
+        "hash": "8a8a6e7c",
+        "encoded": "liveUrl:%20null,",
+        "prevChunkIds": [
+          "8837e5"
+        ]
+      },
+      "52": {
+        "chunkId": "8837e5",
+        "hash": "f1ed8500",
+        "encoded": "image:%20%22/projects/nike-page.jpg%22",
+        "prevChunkIds": [
+          "8837e5"
+        ]
+      },
+      "53": {
+        "chunkId": "8837e5",
+        "hash": "e392f376",
+        "encoded": "%7D",
+        "prevChunkIds": [
+          "8837e5"
+        ]
+      },
+      "54": {
+        "chunkId": "8837e5",
+        "hash": "8541f3e3",
+        "encoded": "%5D;",
+        "prevChunkIds": [
+          "8837e5"
+        ]
+      },
+      "56": {
+        "chunkId": "a278a2",
+        "hash": "1d512f5d",
+        "encoded": "export%20const%20socialLinks%20=%20%7B",
+        "prevChunkIds": [
+          "8837e5"
+        ]
+      },
+      "57": {
+        "chunkId": "a278a2",
+        "hash": "c71f6ebf",
+        "encoded": "github:%20%22https://github.com/Govardhan8%22,",
+        "prevChunkIds": [
+          "8837e5"
+        ]
+      },
+      "58": {
+        "chunkId": "a278a2",
+        "hash": "111f381d",
+        "encoded": "linkedin:%20%22https://www.linkedin.com/in/govardhann/%22,",
+        "prevChunkIds": [
+          "8837e5"
+        ]
+      },
+      "60": {
+        "chunkId": "a278a2",
+        "hash": "b5464d98",
+        "encoded": "email:%20%22mailto:govardhannmurthy@gmail.com%22,",
+        "prevChunkIds": []
+      },
+      "61": {
+        "chunkId": "a278a2",
+        "hash": "569f1844",
+        "encoded": "resume:%20%22/resume.pdf%22",
+        "prevChunkIds": []
+      },
+      "62": {
+        "chunkId": "a278a2",
+        "hash": "d9e6891f",
+        "encoded": "%7D;",
+        "prevChunkIds": [
+          "8837e5"
+        ]
+      },
+      "64": {
+        "chunkId": "8837e5",
+        "hash": "6f7d41a3",
+        "encoded": "export%20const%20navigation%20=%20%5B",
+        "prevChunkIds": [
+          "8837e5"
+        ]
+      },
+      "65": {
+        "chunkId": "8837e5",
+        "hash": "5dfee7e2",
+        "encoded": "%7B%20name:%20%22About%22,%20href:%20%22#about%22%20%7D,",
+        "prevChunkIds": [
+          "8837e5"
+        ]
+      },
+      "66": {
+        "chunkId": "8837e5",
+        "hash": "a3d42e5d",
+        "encoded": "%7B%20name:%20%22Skills%22,%20href:%20%22#skills%22%20%7D,",
+        "prevChunkIds": [
+          "8837e5"
+        ]
+      },
+      "67": {
+        "chunkId": "8837e5",
+        "hash": "30b1c800",
+        "encoded": "%7B%20name:%20%22Projects%22,%20href:%20%22#projects%22%20%7D,",
+        "prevChunkIds": [
+          "8837e5"
+        ]
+      },
+      "68": {
+        "chunkId": "8837e5",
+        "hash": "d455096c",
+        "encoded": "%7B%20name:%20%22Contact%22,%20href:%20%22#contact%22%20%7D",
+        "prevChunkIds": [
+          "8837e5"
+        ]
+      },
+      "69": {
+        "chunkId": "8837e5",
+        "hash": "ece9fe71",
+        "encoded": "%5D;",
+        "prevChunkIds": [
+          "8837e5"
+        ]
+      }
+    }
+  }
+}

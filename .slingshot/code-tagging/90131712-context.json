@@ -1,0 +1,40 @@
+{
+  "filename": "layout.tsx",
+  "path": "app/layout.tsx",
+  "version": "1.1",
+  "files": {
+    "0fb054d9": {
+      "value": [
+        {
+          "programming_language": "TypeScript",
+          "fileName": "page.tsx",
+          "relativeFilePath": "app/page.tsx",
+          "startLine": [
+            1
+          ],
+          "endLine": [
+            20
+          ]
+        }
+      ]
+    }
+  },
+  "promptMessage": {
+    "334a0e07": {
+      "value": "can you use google fonts poppins  as the font style"
+    },
+    "e210412b": {
+      "value": "can you change it to Saira Stencil, i want to see how it looks"
+    },
+    "844a02fd": {
+      "value": "nope i can still see them in playwrite"
+    },
+    "e739210d": {
+      "value": "can you also migrate the page.tsx and layout,tsx file"
+    }
+  },
+  "localPrompts": {},
+  "remotePrompts": {},
+  "figma": {},
+  "jira": {}
+}

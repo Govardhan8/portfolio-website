@@ -1,0 +1,49 @@
+{
+  "filename": "FormField.tsx",
+  "path": "components/FormField.tsx",
+  "version": "1.1",
+  "files": {
+    "ca093129": {
+      "value": [
+        {
+          "programming_language": "TypeScript",
+          "fileName": "TextArea.tsx",
+          "relativeFilePath": "components/TextArea.tsx",
+          "startLine": [
+            1
+          ],
+          "endLine": [
+            30
+          ]
+        }
+      ]
+    },
+    "3b0b2689": {
+      "value": [
+        {
+          "programming_language": "TypeScript",
+          "fileName": "SocialLinks.tsx",
+          "relativeFilePath": "components/SocialLinks.tsx",
+          "startLine": [
+            1
+          ],
+          "endLine": [
+            33
+          ]
+        }
+      ]
+    }
+  },
+  "promptMessage": {
+    "6313c64b": {
+      "value": "the input and text area aren't that different can't we just use tagname from props to make use of a single component"
+    },
+    "f70ae872": {
+      "value": "sociallink/s both files need to be migrated and formfield, animatedvines too"
+    }
+  },
+  "localPrompts": {},
+  "remotePrompts": {},
+  "figma": {},
+  "jira": {}
+}
