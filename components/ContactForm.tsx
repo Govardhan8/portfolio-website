@@ -14,11 +14,33 @@ export default function ContactForm() {
   const [status, setStatus] = useState<
     "idle" | "sending" | "success" | "error"
   >("idle");
+  const [errors, setErrors] = useState<{
+    name?: string;
+    email?: string;
+    message?: string;
+  }>({});
+
+  function validate() {
+    const errs: { name?: string; email?: string; message?: string } = {};
+    if (!formData.name.trim()) errs.name = "Name is required.";
+    if (!formData.email.trim()) {
+      errs.email = "Email is required.";
+    } else if (!/^\S+@\S+\.\S+$/.test(formData.email)) {
+      errs.email = "Please enter a valid email.";
+    }
+    if (!formData.message.trim()) errs.message = "Message is required.";
+    return errs;
+  }
 
   const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
+    const validationErrors = validate();
+    setErrors(validationErrors);
+    if (Object.keys(validationErrors).length) {
+      setStatus("idle");
+      return;
+    }
     setStatus("sending");
-
     try {
       await emailjs.send(
         process.env.NEXT_PUBLIC_SERVICE_ID || "",
@@ -35,10 +57,9 @@ export default function ContactForm() {
         },
         process.env.NEXT_PUBLIC_PUBLIC_KEY || "",
       );
-
       setStatus("success");
       setFormData({ name: "", email: "", message: "" });
-
+      setErrors({});
       setTimeout(() => setStatus("idle"), 3000);
     } catch (error) {
       console.error("Error sending message:", error);
@@ -53,10 +74,14 @@ export default function ContactForm() {
       ...prev,
       [e.target.name]: e.target.value,
     }));
+    // Clear error for that field
+    if (errors[e.target.name as keyof typeof errors]) {
+      setErrors((prev) => ({ ...prev, [e.target.name]: undefined }));
+    }
   };
 
   return (
-    <form onSubmit={handleSubmit} className={styles.form}>
+    <form onSubmit={handleSubmit} className={styles.form} noValidate>
       <FormField
         id='name'
         name='name'
@@ -64,6 +89,7 @@ export default function ContactForm() {
         type='text'
         value={formData.name}
         onChange={handleChange}
+        error={errors.name}
       />
       <FormField
         id='email'
@@ -72,6 +98,7 @@ export default function ContactForm() {
         type='email'
         value={formData.email}
         onChange={handleChange}
+        error={errors.email}
       />
       <FormField
         id='message'
@@ -81,6 +108,7 @@ export default function ContactForm() {
         rows={6}
         value={formData.message}
         onChange={handleChange}
+        error={errors.message}
       />
       <button
         type='submit'
